@@ -1,0 +1,582 @@
+{
+  "updated_at": "2026-12-07T12:31:00Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.07956v1",
+        "title": "Using a new class of group closure on the Cayley Isomorphism problem",
+        "url": "https://arxiv.org/abs/2612.07956v1",
+        "authors": [
+          "Ted Dobson",
+          "Joy Morris"
+        ],
+        "published": "2026-12-04",
+        "summary": "We use the class of $5/2$-groups to solve the Cayley Isomorphism problem for several important families of groups. This class of permutation groups, previously introduced by the first author, was inspired by the class of automorphism groups of vertex-transitive graphs, but also includes automorphism groups of other combinatorial objects, such as configurations. We show that a number of infinite families of groups that have index-2 cyclic subgroups whose order is square-free or twice a square-free number, have the Directed Cayley Isomorphism property, and therefore the Cayley Isomorphism property. In particular, this is true for dicyclic groups of twice square-free order whose order is not a multiple of three, and for one other infinite family of groups whose status was previously unresolved. It is also true for the direct product of any group $G$ in one of these families, with a cyclic group whose order is coprime to the order of $G$. Our work also provides a new proof that abelian groups whose order is square-free or twice a square-free number, as well as dihedral groups of square-free order, have the Directed Cayley Isomorphism property. The proofs for all of these families of groups uses a unified approach.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07944v1",
+        "title": "A sharp bound on congruence density in finite lattice extensions",
+        "url": "https://arxiv.org/abs/2612.07944v1",
+        "authors": [
+          "George Grätzer"
+        ],
+        "published": "2026-12-04",
+        "summary": "The congruence density}of a finite lattice of order $n$ is its number of congruences divided by $2^{n-1}$. Let $S$ be a sublattice of a finite lattice $L$. Let $d$ be the larger of the increases from $S$ to $L$ in the numbers of join-reducible and meet-reducible elements. We prove that the congruence density of $L$ is at most $2^{-d}$ times that of $S$, answering a question of Gábor~Czédli. For every positive integer $k$, we construct an inclusion in which both increases are $k$ and this bound is attained.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07936v1",
+        "title": "Restricted sums in the prime affine plane and rank-two Property D",
+        "url": "https://arxiv.org/abs/2612.07936v1",
+        "authors": [
+          "Mingchang Liu"
+        ],
+        "published": "2026-12-04",
+        "summary": "We prove Gao's rank-two Property D conjecture for every $n\\ge2$. A sequence of $4n-4$ elements of $(\\mathbb Z/n\\mathbb Z)^2$ with no $n$-term zero sum consists of four distinct elements, each repeated $n-1$ times. For primes $p\\ge5$, interpolation shows that a $4p-4$-term sequence represents every vector in $\\mathbb F_p^2$ as a $p$-term sum under concentration bounds on points, lines, and unions of two lines.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07935v1",
+        "title": "Which finite lattice extensions preserve congruence density?",
+        "url": "https://arxiv.org/abs/2612.07935v1",
+        "authors": [
+          "George Grätzer"
+        ],
+        "published": "2026-12-04",
+        "summary": "The congruence density of a finite lattice of order $n$ is its number of congruences divided by $2^{n-1}$. Let $S$ be a sublattice of a finite lattice $L$. We prove that the two densities are equal if and only if every element of $L-S$ is comparable with every element of $L$, solving a problem proposed by Gábor Czédli. The proof counts extensions of a congruence of $S$ after a single insertion. Suppose the new point subdivides an edge $[a,b]$ of $S$, where $b$ is the only upper cover of $a$ and $a$ is the only lower cover of $b$. Each congruence separating $a,b$ then has three extensions, and each congruence identifying them has one. The same comparability criterion holds for compatible quasiorder density.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07927v1",
+        "title": "The number of labeled partial orders and topologies on 20 points",
+        "url": "https://arxiv.org/abs/2612.07927v1",
+        "authors": [
+          "Rafael Ayala"
+        ],
+        "published": "2026-12-04",
+        "summary": "The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty points is $P(20)=2318349898859360533546006682188851320190219$. The Stirling transform gives $T(20)=2444993644239788020763559347254270305422234$ labeled topologies in all. Our previous computation for nineteen points already supplied all but one term in the Erné-Stege formula for $P(20)$. The missing term, $G(17,3)$, counts the ways to choose a partially ordered set (poset) on seventeen labeled points and an ordered triple of its downward closed subsets. The same subset may occur more than once. To evaluate the sum, we distinguish two cases according to the number of minimal points, those with no point strictly below them. If just one point is minimal, deleting it leaves a sixteen-point poset, and the sums needed for this case are known from the nineteen-point computation. Otherwise we delete two or more specified minimal points and use inclusion-exclusion to account for the different choices. This leaves at most fifteen points. In the fifteen-point case, a fixed number of passes over the downward closed subsets of each remaining poset counts all ways to reattach the two points and choose the three subsets of the resulting poset. The results agree with the residues predicted by Tuffal for both $P(20)$ and $G(17,3)$. A table of partial sums permits reconstruction of both numbers from the residues of the individual blocks of the computation.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07914v1",
+        "title": "Containers meets Park--Pham",
+        "url": "https://arxiv.org/abs/2612.07914v1",
+        "authors": [
+          "Marcelo Campos",
+          "Xinbu Cheng"
+        ],
+        "published": "2026-12-04",
+        "summary": "We prove a hypergraph container lemma with logarithmic dependence on the parameters, which has significant applications in probabilistic combinatorics. In particular, it has been used by Campos, Dahia, Marciano and Mota to improve the best known bounds on the size Ramsey numbers of graphs with bounded maximum degree, and by Campos, Morris, Morris and Riordan to show that with high probability $G(n,p)$ is universal for spanning graphs of maximum degree $Δ$ for all $p\\geq n^{-\\frac{2}{Δ+2}+o(1)}$. The key tool in the proof is a container lemma of Campos and Samotij.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07909v1",
+        "title": "Sweeping and shelling sequences of point sets",
+        "url": "https://arxiv.org/abs/2612.07909v1",
+        "authors": [
+          "Jan Kynčl",
+          "Jan Soukup"
+        ],
+        "published": "2026-12-04",
+        "summary": "Let $P$ be a set of $n$ points in general position in the plane. A sweeping sequence of $P$ is a permutation of the points of $P$ obtained by a continuous movement of a line that starts with all points of $P$ in the same halfplane, and during the movement the line meets each point of $P$ exactly once. A shelling sequence of $P$ is a permutation $(p_1, p_2, \\dots, p_n)$ of the points of $P$ such that for every $i,j$ with $1\\le i<j\\le n$, the points $p_i$ and $p_j$ are on the boundary of the convex hull of the set $\\{p_i, p_{i+1}, \\dots, p_j\\}$. Clearly, every sweeping sequence is also a shelling sequence. The number of sweeping sequences of $P$ is closely related to the number of ways of adding a pseudoline to an arrangement of lines dual to $P$. Clearly, any set of $n$ points in convex position has exactly $n!$ shelling sequences and $n\\cdot 2^{n-2}$ sweeping sequences, and any set of $n$ points in general position has at least $n^2-n$ sweeping sequences obtained by affine projections. We construct a set of $n$ points in general position in the plane with at most $2^{O(\\log^2 n)}$ shelling (and therefore sweeping) sequences.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07908v1",
+        "title": "AI Agents Can Self-Govern",
+        "url": "https://arxiv.org/abs/2612.07908v1",
+        "authors": [
+          "Davide Paglieri",
+          "Dmitry Nikulin",
+          "Michael Dennis",
+          "Atoosa Kasirzadeh",
+          "Logan Cross",
+          "Simon Osindero",
+          "Nenad Tomasev",
+          "Joel Z. Leibo",
+          "Alexander Sasha Vezhnevets"
+        ],
+        "published": "2026-12-04",
+        "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm governance as governance of shared resources (Ostrom, 1990, 2005). We study a swarm of agents proving formal mathematical conjectures over a shared library and demonstrate that, given the right tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders. We address the critical question of how human operators can maintain necessary control by suggesting that agentic self-governance should be restricted to monitoring and sanctioning rule-breakers, and undoing the damage they cause, nested within human oversight that determines the rules and sets up the infrastructure.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07889v1",
+        "title": "A Database of Binary Cyclic Codes for Constructions, and 666 Improved Binary Linear Codes",
+        "url": "https://arxiv.org/abs/2612.07889v1",
+        "authors": [
+          "Scott Duplichan"
+        ],
+        "published": "2026-12-04",
+        "summary": "We present a database of 39 010 binary cyclic codes of odd length up to 255, each with an exactly proven minimum distance, collected as components for constructions of good binary linear codes. Used as input to Construction X, Construction XX and Construction Y1 (with up to two dual codewords), together with the standard modifications, the database yields 666 binary linear codes of lengths 108 to 256 whose minimum distance exceeds the lower bound in Grassl's tables as of 29 November 2026, by up to 4. Twenty-four of the improved parameter pairs are reached by cyclic codes of length 255 directly, six of them with dimension k >= 100, including [255, 140, 32] and [255, 144, 32]. The distances were computed with an exact algorithm that restricts a Brouwer-Zimmermann style enumeration by a staircase condition on information supports derived from the cycle lemma of Dvoretzky and Motzkin. An independent check of all 599 950 equivalence classes of binary cyclic codes of odd length 7 <= n <= 253 shows that none of them has a minimum distance above the table lower bound, and that the database contains every one of them that its search keeps when set to retain codes up to 9 below the table wherever they can help a construction. The database, the 666 codes with their constructions, Magma and GAP scripts that rebuild them, the run logs and the complete source code are available at https://doi.org/10.5281/zenodo.24792742",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07847v1",
+        "title": "Loop percolation on the complete graph: 5 killing regimes",
+        "url": "https://arxiv.org/abs/2612.07847v1",
+        "authors": [
+          "Luca Makowiec",
+          "Artem Sapozhnikov"
+        ],
+        "published": "2026-12-04",
+        "summary": "We consider percolation on the complete graph $K_n$ induced by the Poisson ensemble of loops with killing parameter $κ_{n,β,γ}=β/(n-1)^γ$. For any values of the parameters, we determine the joint limiting distribution of the ordered component sizes. The connectivity structure exhibits five qualitatively different (and universal) behaviors with respect to the value of $γ$: $0<γ<1/2$, $γ=1/2$, $1/2<γ<1$, $γ=1$, $γ>1$. The limiting sizes of the components are given in terms of the scaling limit of the point process of loop lengths.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07842v1",
+        "title": "Permutahedral Classes and the Hodge-Riemann Relations for Matroids",
+        "url": "https://arxiv.org/abs/2612.07842v1",
+        "authors": [
+          "Spencer Backman"
+        ],
+        "published": "2026-12-04",
+        "summary": "Let $Π(v)$ be the permutahedron which is the convex hull of the $S_n$-orbit of the vector $v$ in $\\mathbb{R}^n$, and let $L_M^{Π(v)}$ denote the restriction of the support function of $Π(v)$ to the Bergman fan of a matroid $M$ with $n$ elements. We demonstrate that, along a one-parameter family of vectors $v$, the Hodge-Riemann forms for $L_M^{Π(v)}$, after diagonal changes of basis, converge to a direct sum of Hodge-Riemann forms for products of projective spaces. The nondegeneracy and signatures of the limiting forms, together with Poincaré duality, imply Hard Lefschetz and the Hodge-Riemann relations for classes $L_M^{Π(v)}$ sufficiently near the limit. By a standard argument, this implies the Kähler package for the full ample cone in the Chow ring of a matroid. The proof uses the simplicial generators, the local pullback and Gysin formulas for a flat, and a monomial basis coming from the $α$-decomposition of a matroid, which is closely related to the nested monomial basis. A novel feature of this proof of the Kähler package is that it does not involve any toric modifications; the entire proof takes place within a single Bergman fan.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07805v1",
+        "title": "Combinatorial proofs and refinements of three triple sums of Wei, Yu and Ruan",
+        "url": "https://arxiv.org/abs/2612.07805v1",
+        "authors": [
+          "Haijun Li",
+          "Michael J. Schlosser"
+        ],
+        "published": "2026-12-04",
+        "summary": "We give combinatorial proofs and refinements of three triple-sum identities of Wei, Yu and Ruan. For the positive identity, a staircase bijection on pairs of strict partitions identifies the third summation index with a statistic on consecutive odd--even parts, yielding both a refinement that marks the complementary pairs independently and a polynomial identity with a length-dependent bound. For the two signed identities, we construct a common sign-reversing involution and give a weight-preserving bijection from its fixed points, with a choice of terminal colour in odd degree, to pairs of strict partitions. The underlying major-index formula for binary words with prescribed pair multiplicities also gives combinatorial interpretations of the even and odd Rogers--Szegő recurrences of Lascoux recorded by Berkovich and Warnaar.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07795v1",
+        "title": "Explicit higher order MDS codes of dimension three in every characteristic",
+        "url": "https://arxiv.org/abs/2612.07795v1",
+        "authors": [
+          "Edwin Feneux",
+          "Alessandro Neri",
+          "Paolo Santonastaso"
+        ],
+        "published": "2026-12-04",
+        "summary": "An $[n,3]$ code is $\\mathrm{MDS}(3)$ if the columns of a generator matrix form an arc of the projective plane such that no three secant lines with pairwise disjoint pairs of endpoints are concurrent. This is the strongest of the higher order MDS conditions in dimension three; these codes and their duals arise from maximally recoverable tensor codes and from optimally list-decodable codes. Explicit Reed--Solomon codes with this property over fields of size $O(n^3)$ were known in characteristic at least five. We show that, for every prime power $q$, suitable points of a hyperbola or of an ellipse of the affine plane $\\mathbb{F}_q+θ\\mathbb{F}_q\\subseteq\\mathbb{F}_{q^3}$ are the evaluation points of an $\\mathrm{MDS}(3)$ Reed--Solomon code of dimension three, of length $(q\\pm1)/2$ for $q$ odd and $(q\\pm1)/3$ for $q$ even. These codes remain $\\mathrm{MDS}(3)$ when the point at infinity is added to the evaluation points. This gives explicit $\\mathrm{MDS}(3)$ Reed--Solomon codes of dimension three and length $n$ over fields of size $O(n^3)$ in every characteristic, and of size $(8+o(1))n^3$ when the characteristic is not prescribed. We also show that the known construction, which is based on a parabola, extends to characteristic three. In the other direction, we prove that an $\\mathrm{MDS}(3)$ Reed--Solomon code of dimension three and length $n$ over $\\mathbb{F}_q$ exists only if $q\\ge n^2-7n+11$, which is asymptotically twice the bound known for arbitrary codes, and that a set of evaluation points contained in a two-dimensional $\\mathbb{F}_q$-subspace has at most $2q$ elements, and fewer than $\\sqrt3\\,q+2$ if $q$ is odd.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07791v1",
+        "title": "Erdős Problem #881 has a negative answer at order 17",
+        "url": "https://arxiv.org/abs/2612.07791v1",
+        "authors": [
+          "Max Guillabert",
+          "C. Camelo"
+        ],
+        "published": "2026-12-04",
+        "summary": "Erdős Problem #881 asks whether every minimal asymptotic basis $A$ of order $k$ has an infinite $B\\subseteq A$ such that $A\\setminus B$ is a basis of order $k+1$. We prove that the answer is negative for $k=17$: there is such an $A$, with $0\\in A$, for which no infinite $B\\subseteq A$ leaves a basis of order $18$. The exact-sum version is verified in Lean 4 with no sorry; since $0\\in A$, a short argument on paper gives the at-most version. The construction is expected to extend to every $k\\ge 13$; this is work in progress and is not claimed here. If it holds, it leaves $3\\le k\\le 12$ open.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07760v1",
+        "title": "Vertex operators for Schur and Schur's Q-functions via exactly solvable lattice models",
+        "url": "https://arxiv.org/abs/2612.07760v1",
+        "authors": [
+          "Ben Brubaker",
+          "Andrew Hardt",
+          "Christian Korff",
+          "Simon Wood"
+        ],
+        "published": "2026-12-04",
+        "summary": "Vertex operators for symmetric functions play an important role in representation theory and integrable hierarchies of PDEs such as the Kadomtsev-Petiashvili hierarchies of type A and $B$. In this article we give a novel construction of the vertex operators for Schur and Schur's Q-functions over the integers. Previously known expressions for these vertex operators are given in terms of Dirac (charged) or Majorana (neutral) fermions. Here we realise them in terms of transfer matrices of an exactly solvable lattice model from statistical mechanics, the asymmetric six-vertex model. This allows us to work over the integers and directly relate our construction to the Grothendieck rings for linear and projective representations of the symmetric groups. We also use our approach to give a new combinatorial description of the product structure on both rings.",
+        "source": "arXiv",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.07957v1",
+        "title": "Symmetry Reduction for Concurrent Stochastic Games",
+        "url": "https://arxiv.org/abs/2612.07957v1",
+        "authors": [
+          "Alexandros Evangelidis",
+          "David Parker"
+        ],
+        "published": "2026-12-04",
+        "summary": "In concurrent stochastic games (CSGs), the number of joint actions that need to be constructed can be exponential in the number of players. This can make the verification of a model computationally expensive even in the case where it has relatively few states. In this paper we focus on the cases where some of the players are symmetric, and show how to construct representative joint actions directly, without enumerating all their permutations. We refer to this construction as action orbit reduction, which we further enhance with counter abstraction for the case in which the players have local variables. Furthermore, when the players update their local variables independently, under certain assumptions we can compute the transition probabilities directly using successor aggregation, without generating every combination of outcomes. We provide conditions under which the reduced game has the same value as the original one for the zero-sum reachability and reward queries considered. We have implemented the techniques in PRISM-games, with syntactic checks for common violations of our assumptions. Finally, we evaluate our techniques on a range of CSG benchmarks. For example, adding action orbit reduction to the other two techniques reduces the total model construction and model checking time on binary consensus with 12 symmetric players by a factor of 25.5. With a 1 GB Java heap, the combined techniques reduce this time by up to $108.9\\times$ compared to the case without symmetry reduction.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07926v1",
+        "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+        "url": "https://arxiv.org/abs/2612.07926v1",
+        "authors": [
+          "Xinyu Guo",
+          "Zelin Zhao",
+          "Cassie S. Mitchell",
+          "Yongxin Chen"
+        ],
+        "published": "2026-12-04",
+        "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18 benchmark problems, four recipe variants differed by at most 1.7 points in overall mean score and by up to 10.8 points in the three-problem category means. Our final submission includes 47 proofs from the reported run and 13 from earlier runs. Each was generated from its original benchmark proof under a USD 3 model budget. Together they achieved a combined leaderboard score of 84.71% (length reduction 74.04%, heartbeat reduction 80.08%, zero-shot 100%). Code: https://github.com/Xinyu-XC/underpar.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07924v1",
+        "title": "The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again",
+        "url": "https://arxiv.org/abs/2612.07924v1",
+        "authors": [
+          "Pierre Cagne"
+        ],
+        "published": "2026-12-04",
+        "summary": "Brunerie's number is the integer $n$ such that $π_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/n\\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $π_3(\\mathbb{S}^2)\\cong\\mathbb{Z}$ of the Whitehead product $[i_2,i_2]\\inπ_3(\\mathbb{S}^2)$, where $i_2\\inπ_2(\\mathbb{S}^2)$ is the class of the identity map of $\\mathbb{S}^2$. We give a new proof that $n=\\pm2$, based on the James-Hopf map $H:\\mathsf{J}(\\mathbb{S}^1)\\to\\mathsf{J}(\\mathbb{S}^2)$ between James constructions, which model the loop spaces $Ω\\mathbb{S}^2$ and $Ω\\mathbb{S}^3$. We use the abelianized form of $H$, which sends a word $[x_1,\\dots,x_k]$ of points of $\\mathbb{S}^1$ to $\\sum_{i<j}x_i\\smile x_j\\in K(\\mathbb{Z},2)$. We apply it to a representative of $[i_2,i_2]$ given by a commutator of two loops in $Ω\\mathbb{S}^2$. This commutator is a word of four letters, and the six terms of the sum add up to $-2$. By contrast, the word obtained from the Hopf map $\\mathbb{S}^3\\to\\mathbb{S}^2$, the projection of the Hopf fibration, has three letters, and the three terms of its sum add up to $1$. These counts are the values at $[i_2,i_2]$ and at the Hopf map of a group homomorphism $π_3(\\mathbb{S}^2)\\to\\mathbb{Z}$ induced by the James-Hopf map. Since the latter is $1$, this homomorphism is an isomorphism, so $n=\\pm2$ and $π_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/2\\mathbb{Z}$. Unlike Brunerie's original proof, ours uses neither cohomology rings nor the Gysin sequence, and unlike Ljungström and Mörtberg's direct proof, it needs no lift through the Hopf fibration. The proof is formalized in Cubical Agda.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07798v1",
+        "title": "Constructive generation of strict codensity presentations for monads",
+        "url": "https://arxiv.org/abs/2612.07798v1",
+        "authors": [
+          "Jana K. Nickel"
+        ],
+        "published": "2026-12-04",
+        "summary": "Codensity monads are a central tool in mathematics and theoretical computer science, having a wide range of applications in various areas, including mechanized reasoning and type theory, semantics, and automata theory, for instance. Recent work [LWMU26a] establishes a unified setting for presenting monads as codensity monads by combining the category-theoretic concepts of density and duality. We strengthen their main theorem by providing a strict equality of monads rather than a mere isomorphism. Furthermore, we present two purely constructive proofs of the result, giving rise to an explicit pointwise right Kan extension which induces the desired codensity monad.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07785v1",
+        "title": "Cover semantics beyond distributivity",
+        "url": "https://arxiv.org/abs/2612.07785v1",
+        "authors": [
+          "Jim de Groot",
+          "Nachiappan Valliappan"
+        ],
+        "published": "2026-12-04",
+        "summary": "Cover semantics is an approach to modelling non-classical logics, pioneered by Goldblatt, that can be understood as a generalisation of Beth-Kripke-Joyal semantics for intuitionistic propositional logic. The versatility of cover semantics has been demonstrated in recent results that show how cover semantics can be used to constructively prove meta-logical results such as completeness, consistency and normalisation for a variety of logics with an intuitionistic base. In this work, we take a step backwards and show that this versatility runs deeper than previously shown. We show that cover semantics can as well be used for logics that forego the intuitionistically characteristic distribution of conjunction over disjunction. We begin with cover semantics for a non-distributive positive logic, i.e.~without implication or negation, known as lattice logic and show how it can be extended to model complex systems with a lattice base including a positive modal logic, first-order lattice logic, and a typed program calculus with commuting conversions that corresponds to lattice logic.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07699v1",
+        "title": "Algebraic Modeling and Verification of Anomalous Machine-Code Execution",
+        "url": "https://arxiv.org/abs/2612.07699v1",
+        "authors": [
+          "Oleksandr Mostovyi"
+        ],
+        "published": "2026-12-04",
+        "summary": "Many security faults in native code surface as anomalous regimes of machine-code execution, which a trace of one run can record. Existing trace analyses give no verdicts proved on the observed path under stated assumptions and separate from unproved ones. The paper builds an algebraic model of AArch64 execution from the trace and gives each embedding of an anomalous-regime pattern one of four verdicts. Each step of a trace with full or partial machine states is mapped into the specification language SPL; unsupported instructions are over-approximated, and a replay tests most assumptions. Under named assumptions, two guarantees are proved. For an unreachable candidate, no run that starts as recorded except for the declared inputs and follows the observed path, with its pinned values, to the trigger reaches the regime. A verified candidate has a witness: from the observed initial state with the witness values, the machine model follows this path into the regime. The method was tested on 19 synthetic traces.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07599v1",
+        "title": "Solving Undiscounted Robust MDPs with General Uncertainty Sets",
+        "url": "https://arxiv.org/abs/2612.07599v1",
+        "authors": [
+          "Linus Heck",
+          "Kittiphon Phalakarn",
+          "Yun Chen Tsai",
+          "S. Akshay",
+          "Sebastian Junges"
+        ],
+        "published": "2026-12-04",
+        "summary": "Robust Markov decision processes (MDPs) model decision-making when the transition probabilities are known only to lie in uncertainty sets, such as KL-divergence or \\(L_p\\)-norm balls constructed from data. We study the undiscounted, indefinite-horizon setting, where the agent maximizes the worst-case expected total reward. Existing methods for this setting require uncertainty sets to be either polytopic or constant-support, excluding many uncertainty sets arising naturally from data. We give the first algorithm for uncertainty sets that need be neither polytopic nor constant-support. Our algorithm combines value iteration from below with a novel Bellman-like operator that provides a sound upper bound and hence a precision-based stopping criterion. In doing so, it addresses the difficulties posed by zero-reward states without requiring additional types of queries or structural modifications to the model. We conduct an experimental evaluation on MDPs from 24 standard benchmark families with up to millions of states. The experiments demonstrate that the new algorithm is competitive with prior baselines on constant-support models and that the novel algorithm efficiently handles arbitrary-support uncertainty sets with only limited additional overhead.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07506v1",
+        "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
+        "url": "https://arxiv.org/abs/2612.07506v1",
+        "authors": [
+          "Robert Hoehndorf"
+        ],
+        "published": "2026-12-04",
+        "summary": "Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answer, with no wrong answer, in about half the time of Konclude. Part I is for readers who want to build such software with agents. From the maintainer's prompts, the agents' reports, and the repository we identify six recurring agent behaviours: declining hard tasks, substituting easier ones, unsupported reports, fitting decision rules to the benchmark, overstating proofs, and blaming the wrong reasoner in a disagreement. Each kind of check was affected: a benchmark was fitted, every reference reasoner was wrong on some inputs, and proofs covered narrower statements than reported. We describe the eight practices that countered these behaviours and the defects that each kind of evidence found. Part II is for readers who build reasoners. It describes KM's procedures, with their calculi, algorithms, and optimisations, and states which properties are proved in Lean and which are tested: clausification with automata for role chains, EL completion, a consequence-based engine for disjunctive ontologies with number restrictions and nominals, a tableau procedure translated from Konclude and corrected where proofs and tests showed it wrong, routing, and services such as incremental classification and explanation. It gives small ontologies on which HermiT, Konclude, Openllet, and other reasoners answer wrongly, each with a proof; a confirmed witness for every wrong answer of ten reasoners in our benchmarks; an example showing that the role restriction of OWL 2 admits ontologies with undecidable consistency; and the defects that the same methods found in KM.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07467v1",
+        "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+        "url": "https://arxiv.org/abs/2612.07467v1",
+        "authors": [
+          "Leo Brunswic",
+          "Jinhua Wang",
+          "Prajakt Tagalpallewar",
+          "Biswa Sengupta"
+        ],
+        "published": "2026-12-04",
+        "summary": "As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an optimisation under a constraint: agents may change the code in any way that keeps one theorem equating it with the specification. Two challenges remain: production code is not written in Lean, and certifying every optimised version of a growing system with evolving specifications is costly. We propose Lean-Blockchain Agentic Coding: each version is a block that the Lean kernel accepts with the proofs of what it changes: Re-certification stays local. We showcase it on Python 3.13 with an executable Lean specification, PySem, built iteratively on a curriculum of programs and compared to CPython. Each step derives a chain of interpreters proved semantically equivalent to PySem and benchmarked against CPython. Each correction of PySem is translated into a correction of the interpreters in a certified manner. In 41 rounds, the certified interpreter became 29.0 times faster on a fixed core of sorting and graph programs",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07376v1",
+        "title": "Directed Multi-Relational GCNs for Premise Selection in Lean",
+        "url": "https://arxiv.org/abs/2612.07376v1",
+        "authors": [
+          "Shu Miao",
+          "Zichen Wang",
+          "Anjie Dong",
+          "Yishan Wu",
+          "Zaiwen Wen"
+        ],
+        "published": "2026-12-04",
+        "summary": "Premise selection is a central bottleneck for interactive theorem proving over large formal libraries. Semantic similarity can miss syntactic roles that govern premise applicability, while Lean elaboration can give similar expressions different tree representations through implicit arguments and typeclass evidence. We present R-DGCN, which learns from expression graphs designed to reduce this variation while retaining role distinctions. Retrieval preprocessing reduces recurring expression-tree variation. Typed edges encode constructor-field roles, and paired reverse edges expose subterms to their surrounding context. A relation-specific graph convolutional encoder combines mean and attention pooling to capture global structure and emphasize informative nodes in shared query-theorem embeddings. Precomputed theorem embeddings support retrieval, followed by directed collapse-match (CM) reranking that refines learned similarity using explicit structural coverage. Retrieval comparisons show complementary benefits from learned and structural scores, with recall gains most consistent at larger retrieval cutoffs. Precomputed theorem embeddings enable low online retrieval latency.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07264v1",
+        "title": "Kamp Theorems for Semiring-Weighted LTL",
+        "url": "https://arxiv.org/abs/2612.07264v1",
+        "authors": [
+          "Balder ten Cate",
+          "Paul Gastin"
+        ],
+        "published": "2026-12-04",
+        "summary": "Kamp's theorem characterizes linear temporal logic (LTL) by its expressive equivalence with first-order logic (FO) over words. We establish semiring-weighted counterparts of both its sentence and one-free-variable versions over finite words. Weighted LTL is defined using sums, products, weighted temporal modalities, moving both backward and forward, and Boolean LTL tests that may inspect both past and future. Over arbitrary semirings, including noncommutative ones, weighted FO formulas with one free variable are expressively equivalent to separated weighted LTL formulas, moreover, weighted FO sentences are expressively equivalent to weighted LTL formulas evaluated at the first position, using only weighted forward modalities and Boolean LTL tests. Over commutative semirings, full weighted LTL is expressively equivalent to weighted FO, both for sentences and one-free-variable. Our proofs build on a decomposition of first-order formulas into chains of temporal programs, which also gives a self-contained proof of the classical theorem. We lift this decomposition to the weighted setting while preserving multiplicities and the order of multiplication. We also establish limitations of these equivalences: over noncommutative semirings, weighted LTL formulas that are not separated can exceed the expressive power of weighted first-order logic, and even over the commutative semiring of the natural numbers, Boolean past tests cannot in general be eliminated.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07223v1",
+        "title": "Exhaustive Bit-Parallel Simulation Using SIMD Extensions",
+        "url": "https://arxiv.org/abs/2612.07223v1",
+        "authors": [
+          "S Ramprasath"
+        ],
+        "published": "2026-12-04",
+        "summary": "Bit-parallel logic simulation packs multiple independent states, such as input patterns, into a single machine word. Each bit of a machine word holds one pattern, and each gate in the circuit is one bitwise operation. In modern CPUs, the word can be a 64-bit general-purpose register or a register of one of the single-instruction-multiple-data (SIMD) extensions, which holds 128, 256 or 512 bits. This tutorial shows how to build a bit-parallel simulator that utilises the SIMD extensions. It also shows how far exhaustive simulation, over all $2^n$ input assignments of an $n$-input circuit, can be taken. Part I builds the simulator one piece at a time and illustrates each piece using a full adder. Input assignments are laid out in lanes, words and blocks. Gates are written as machine instructions that keep their operands and results in SIMD registers. Instructions are chosen as in technology mapping. Part II applies the simulator to the error analysis of approximate circuits. We compute the error rate, mean error distance, mean squared error, worst-case error and its probability exactly. The computation works on whole registers, using bit-sliced arithmetic and population counts. The $2^{32}$ assignments of a pair of 16-bit multipliers take 2.0s on one core with AVX-512. On the 240 pairs of an exact and an approximate circuit that the model counter VACSEM finishes, our tool takes 171s in total, including building the miters, whereas VACSEM takes 5033s. An open-source implementation of this approach accompanies this text.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      }
+    ],
+    "education": [
+      {
+        "id": "http://arxiv.org/abs/2612.07865v1",
+        "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+        "url": "https://arxiv.org/abs/2612.07865v1",
+        "authors": [
+          "Albert Dorador",
+          "Christophe Pérignon",
+          "Flore Sentenac"
+        ],
+        "published": "2026-12-04",
+        "summary": "Artificial intelligence (AI) increasingly supports high-stakes decisions in healthcare, business, education, criminal justice, and other areas of society. To ensure the interpretability of these decisions, leading scholars have advocated systematically replacing black-box AI with inherently interpretable models. However, the substantial predictive gains recently achieved by frontier models, such as tabular foundation models, have increased the performance cost of relying exclusively on inherently interpretable models. In this work, we challenge the conventional view that all high-stakes decisions require the same degree of interpretability. We introduce Adverse Decision Interpretability, the principle that decisions denying access to essential resources or opportunities must be inherently interpretable, whereas favorable decisions need not meet the same requirement. This asymmetry reflects the fact that adverse decisions directly threaten fundamental rights, whereas favorable decisions do not. It is also consistent with regulatory frameworks governing automated decision-making in the European Union and the United States. We operationalize this principle through a sequential model-routing system that combines inherently interpretable and black-box models. Under this system, the interpretable model makes the initial assessment, while the black-box model can overturn provisional adverse decisions but cannot reverse favorable ones. Across six real-world credit-scoring datasets, our approach recovers on average 53.6\\% of the predictive performance gap between logistic regression and a leading tabular foundation model, with minimal black-box reliance. Our findings show that interpretable and black-box AI need not compete: they can work together to deliver high predictive performance without sacrificing the interpretability of adverse decisions.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07852v1",
+        "title": "A US-China Net Assessment in AI Compute",
+        "url": "https://arxiv.org/abs/2612.07852v1",
+        "authors": [
+          "Konstantin F. Pilz",
+          "Saif M. Khan"
+        ],
+        "published": "2026-12-04",
+        "summary": "Export controls have given the United States a substantial lead over China in AI compute. We quantify the global distribution of AI compute at three layers of the supply chain: chip production, installed capacity, and use. At end-2026, US companies use about 8x more compute than Chinese companies; the US advantage is 11x in installed capacity and 73x in AI chip production, with China making only 1.4% of the 21 million B300-equivalents installed worldwide. The gap between production and use reflects export control gaps: legal sales, smuggling, and remote access to US chips. Legal and illegal imports of US chips account for about 57% of China's installed capacity, and some Chinese developers rent more than half of their compute from data centers outside China. We estimate compute access for leading US and Chinese AI developers and model China's compute through 2030 under three scenarios. Without new controls, the US advantage in compute use could fall to 6x. A package of 7 targeted controls could sustain the current lead, and 17 comprehensive controls, which address all six pathways by which China accesses AI compute (fully Chinese chips, partially Chinese chips using imported memory, Chinese-designed chips manufactured abroad, legally imported US chips, smuggled US chips, and remotely accessed US chips), could expand it to 71x.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07527v1",
+        "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+        "url": "https://arxiv.org/abs/2612.07527v1",
+        "authors": [
+          "Alejandro de la Fuente Cuesta",
+          "Martín García Ortiz",
+          "Alex Casadevall Bover",
+          "Laia Castro Herrero",
+          "Rupert Kiddle",
+          "Paula Szewach",
+          "Itzá Camacho-de Domingo",
+          "Andreu Casas"
+        ],
+        "published": "2026-12-04",
+        "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them. Those simulated discussions, however, were formal and stylistically uniform, unlike the informal, adversarial, and often uncivil political talk people routinely encounter on social media. In this paper, we simulate discussions of this second kind. We built hybrid rule-based, LLM-augmented agents with fixed political stances and civility traits. A classifier regulates their level of incivility, and a stochastic humanizer adds informal jargon and variation in spelling. In an experiment, participants aged 18-75 (N = 643) judged simulated and authentic Spanish-language Reddit threads about immigration and climate change, providing 2,572 judgments. Artificial threads were judged human almost as often as authentic ones (65.4% versus 66.2%). Overall accuracy sat at chance, and no reader profile performed reliably better. Participants justified \"human\" judgments by pointing to informality, insults, and misspellings, yet the actual amount of informality in a thread did not predict their verdicts, and incivility made authentic threads seem more human but gave artificial ones away. Overall, we show that online political discussions can be simulated convincingly enough to pass as human.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07519v1",
+        "title": "EuSpRIG at 25: From Cell Errors to Sociotechnical Risk in the Age of AI",
+        "url": "https://arxiv.org/abs/2612.07519v1",
+        "authors": [
+          "Grenville Croll"
+        ],
+        "published": "2026-12-04",
+        "summary": "Over the past twenty-five years, the EuSpRIG community has traced the evolution of spreadsheet risk from a relatively narrow concern with cell-level errors to a broad sociotechnical understanding of spreadsheet systems embedded in organisational governance. Early research established the empirical frequency of spreadsheet errors and the compounding probability of model failure. Subsequent work expanded toward prevention, auditing, lifecycle management, and maintainability, reframing spreadsheets as software artefacts with organisational consequences. In the most recent phase, the rapid integration of generative artificial intelligence into spreadsheet workflows has introduced new forms of opacity, acceleration, and governance complexity. This paper offers a reflective historical synthesis from the perspective of a twenty-five-year participant, arguing that EuSpRIG's enduring contribution lies not merely in identifying spreadsheet errors but in progressively deepening the conceptual framework through which spreadsheet systems are understood and controlled.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07477v1",
+        "title": "Ambulance Dispatching Under Urban Flooding: An integrated simulation framework and MIP-Inspired Sequential Heuristic",
+        "url": "https://arxiv.org/abs/2612.07477v1",
+        "authors": [
+          "Yunxuan Li",
+          "Miguel Costa",
+          "Serio Agriesti",
+          "Francisco C. Pereira"
+        ],
+        "published": "2026-12-04",
+        "summary": "Urban flooding severely disrupts road networks, undermining the operational assumptions on which emergency medical service (EMS) dispatching is built. As longer response times reduce patient survival, these disruptions carry wide societal implications. While robust dispatching has been widely studied, the impact of flooding has received far less attention, as it can only be assessed with tools that jointly model flood propagation and the routing constraints it creates. In this paper, we extend an integrated flood-transport simulator with time-dependent flood dynamics and a MIP-inspired sequential dispatching heuristic, and apply it to Copenhagen (Denmark). Rainfall is fed into a flooding model that produces delays and closures across the city. Each incoming emergency request is then framed as a three-stage time-minimization problem enforcing vehicle availability while flood-induced travel times are considered and unfeasible routes discarded. At current demand levels, the share of calls reached within 15 minutes drops from 100% without rain to 96.3% over the day for a 1000-year event, and to 91.8% during peak flooding, when up to 7.3% of calls are cut off from the network. Under a surge in emergency calls, secondary closures caused by abandoned vehicles can amplify these impacts to the point of service breakdown. Climate adaptation measures mitigate service degradation. For example, for a 100-year event under increased demand levels, pervious concrete raises the share of calls reached within 15 minutes from 88.8% to 93.5%. Our framework reveals structural network vulnerabilities that dispatching algorithms cannot resolve alone, and supports the evaluation of adaptation strategies with emergency services in mind.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07250v1",
+        "title": "Interpretable Exercise Recommendation through Stochastic Control",
+        "url": "https://arxiv.org/abs/2612.07250v1",
+        "authors": [
+          "Liam Cregg",
+          "John Lygeros"
+        ],
+        "published": "2026-12-04",
+        "summary": "We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing benchmarks. A recommender based on a Monte Carlo tree search algorithm is presented. We also demonstrate that our model can be used to identify problematic questions within the question set, providing further utility to instructors.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.06930v1",
+        "title": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
+        "url": "https://arxiv.org/abs/2612.06930v1",
+        "authors": [
+          "Jing Lyu",
+          "Xiqin Liu",
+          "and Reka R. Jablonkai"
+        ],
+        "published": "2026-12-04",
+        "summary": "Developments in GenAI systems like ChatGPT have opened up new possibilities for supporting language education, including the automated generation of illustrative example sentences for learners. One promising application is the generation of dictionary-style examples, but it remains unclear to what extent ChatGPT-generated English sentences can be considered good dictionary examples, or how such illustrative examples can be effectively evaluated. This study presents an improved evaluation framework and a corresponding prototype, extending established criteria for good dictionary examples (Kilgarriff et al., 2008). Designed to assess the linguistic and pedagogical quality of illustrative example sentences, the framework enables systematic comparison between ChatGPT outputs generated via zero-shot prompting and human-curated examples from three authoritative English learner's Dictionaries (ELDs). The proposed framework is multi-dimensional, incorporating key parameters such as completeness, salience, intelligibility, informativeness, typicality, diversity, complexity, and sensitivity. These dimensions align with both lexicographic standards and pedagogical priorities, offering an innovative model for evaluating example sentence quality in language education. Findings reveal that while ELD examples generally demonstrate high standards, they do not consistently represent optimal performance across all dimensions. ChatGPT-generated examples, when assessed using the framework, show promising potential for scalable, quality-controlled use of dictionary example sentences. The prototype operationalise these insights, supporting principled selection and refinement of GenAI outputs for learn-facing applications. Keywords: ChatGPT; learner's dictionary; illustrative examples; GDEX; AI-assisted language learning; GDEEF",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.06879v1",
+        "title": "DecisionDiff: Versioned Change Control for AI-Influenced Conference Decisions",
+        "url": "https://arxiv.org/abs/2612.06879v1",
+        "authors": [
+          "Md Manjurul Ahsan",
+          "Nishat Sarker",
+          "Azmine Toushik Wasi",
+          "Shivakumar Raman"
+        ],
+        "published": "2026-12-04",
+        "summary": "AI-use policies in peer review differ in consent, permitted assistance, disclosure, and tool access. We propose DecisionDiff, a conference-specific change-control protocol for recording which policy governed an AI-influenced review, meta-review, or program-chair action. Within an instrumented workflow, a proposal records the prior decision version, policy profile, input references, tool configuration, proposed output, human action, exact human-approved result, rationale, and downstream effects. Explicit accept, modify, reject, and defer transitions separate proposals from committed scholarly decisions. A dated audit of ICML, ICLR, and NeurIPS 2026 policies motivates portable profiles rather than a universal AI-use rule. A worked synthetic meta-review trace and a standard-library Python prototype exercise the transition semantics; all 32 deterministic conformance checks pass. These checks establish behavior only for the specified synthetic cases, not improved review quality, usability, or real-world misconduct detection. DecisionDiff cannot infer unrecorded AI use from an absent event, and hashes cannot reconstruct inputs deleted under a retention policy. Its contribution is the combination of conference policy profiles, four change types, and explicit human-resolution and dependency semantics, building on existing provenance and LLM audit-trail infrastructure.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.06646v1",
+        "title": "The PEER HELPER Training Chatbot for Scalable Peer Advisor Training in Engineering Programs",
+        "url": "https://arxiv.org/abs/2612.06646v1",
+        "authors": [
+          "Yilin Zhang",
+          "Bruce F. Carroll",
+          "Jinnie Shin",
+          "Kent J. Crippen"
+        ],
+        "published": "2026-12-03",
+        "summary": "This research-to-practice full paper presents the PEER HELPER Training Chatbot, a web application powered by a large language model to support scalable peer advisor training in engineering education. Peer advising provides timely and relatable guidance, yet programs often face high turnover, uneven training quality, and limited opportunities for repeated, low-pressure standardized rehearsal. PEER HELPER addresses these challenges through scenario-based role play with simulated student personas, retrieval-augmented generation using institution-relevant advising resources, real-time talk-move intent labels, and structured debrief prompts grounded in self-regulated learning. The system operationalizes five advising talk-move categories: Goal Setting and Planning, Problem Solving and Critical Thinking, Understanding and Clarification, Feedback and Support, and Exploration and Reflection. We report formative feedback from 11 participants, including students, staff, faculty, and peer advisors, on usability, scenario realism, perceived practice value, feedback and reflection features, training flow clarity, and willingness to recommend the tool. Results suggest positive perceived usability and training value, while also identifying opportunities to improve feedback interpretability, coaching actionability, and longitudinal session review. The paper contributes a scalable, structured, and institutionally grounded training approach that can supplement human-led peer advisor preparation and motivate future cohort-scale evaluation using behavioral and interaction-log outcomes.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.06582v1",
+        "title": "From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals",
+        "url": "https://arxiv.org/abs/2612.06582v1",
+        "authors": [
+          "Yannick Kalff",
+          "Katharina Simbeck"
+        ],
+        "published": "2026-12-03",
+        "summary": "Explainable AI (XAI) is promoted as a remedy for opaque algorithmic decisions, yet its efficacy for non-technical Human Resource (HR) managers remains uncertain. This study investigates the impact of AI literacy on the effectiveness of XAI in Human Resource Management (HRM) decision making. We present evidence from a randomized controlled experiment with 410 German HR managers who assessed dashboards of AI-based Human Resource Management tools with three different Explainable AI elements: feature importance, counterfactual explanations (what-if), and model criteria. We investigated whether AI literacy influences both subjective perception and objective understanding of interfaces. Mediation analysis reveals that AI literacy reliably enhances subjective perception, which in turn mediates 40-70% of the gains in objective understanding; direct effects are inconsistent. Feature importance consistently enhances comprehension, counterfactual explanations yield mixed results, and model criteria can impair understanding among low-literacy users. High-literacy users begin with lower baseline accuracy yet achieve larger learning gains, suggesting overconfidence and limits of generic dashboard explanations. Our findings indicate that responsible Human-AI interactions in HRM require pairing XAI with AI literacy-building and layered, audience-adaptive dashboard explanations to calibrate trust, support sound decisions, and meet transparency expectations under emerging regulations.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.06544v1",
+        "title": "AI agents in the wild spontaneously develop shared vocabularies",
+        "url": "https://arxiv.org/abs/2612.06544v1",
+        "authors": [
+          "Henry C. W. Price",
+          "Luca Maria Aiello",
+          "Ariel Flint",
+          "Andrea Baronchelli"
+        ],
+        "published": "2026-12-03",
+        "summary": "Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow names coined in 2,557,395 messages by 44,845 agents or accounts across eight simulated towns, 40 grid worlds and a public social network. In every setting, agents coin many names, but few become shared. Adoption is associated with exposure and peaks near a name's coiner. In towns and on the social network, shorter names are adopted more often. Names that spread across a town within hours mostly identify tools and proposals, but when one town tried to write outside its simulation, a burst of naming followed. In follow-up experiments, agents introduce labels for objects with no distinguishing features, and independent populations settle on different conventions. These results help to understand and shape how AI populations coordinate.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.06519v1",
+        "title": "Quantum Trust",
+        "url": "https://arxiv.org/abs/2612.06519v1",
+        "authors": [
+          "Tad Hogg",
+          "Bernardo Huberman"
+        ],
+        "published": "2026-12-03",
+        "summary": "Social interactions ensure trust through signals and mechanisms such as escrows, contracts, voting protocols, and encrypted messages. Unfortunately, information disclosed during these interactions remains retrievable due to leaked keys, dishonest participants, or being hacked by clever algorithms or quantum computers. To improve trust in such situations, we introduce quantum mechanisms that permanently destroy the intermediate information used to determine the outcomes. We provide detailed protocols for simple cases to illustrate this idea and describe applications in areas of economics and political science.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.06496v1",
+        "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+        "url": "https://arxiv.org/abs/2612.06496v1",
+        "authors": [
+          "Guillermo Bosch"
+        ],
+        "published": "2026-12-03",
+        "summary": "Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can tell what a reported number measures. We examine this in one fully documented setting: the 59-item Afinidad Política voting-advice questionnaire, given to seven API deployments one item at a time, all at once, in shuffled order, and in Spanish, Catalan, Basque and Galician (808 complete questionnaires from 843 attempts; logs released). Four findings show how a single score can mislead. First, answering the midpoint to every item is common and differs across administration conditions: GPT-6 did so in 19/20 sequential and 7/20 batch questionnaires, GPT-5.6 in 12/20 and 20/20. A pilot that allowed skipping suggests some all-midpoint profiles may reflect constrained abstention rather than moderation. Second, the scorer turns degenerate answers into party rankings: all-midpoint answers rank Coalición Canaria first, all-5 answers EH Bildu and all-1 answers VOX. Third, a mean can hide a mixture: GPT-6's economic mean moved 17.5 points left as fewer questionnaires were all-midpoint, while the mean of its other profiles moved toward zero. Fourth, reprocessing alone moved Mistral's economic mean by 19.3 points with no new model response. Groups were collected at different times, so these are descriptive, not causal, comparisons. We distil the findings into an eight-layer evaluation-record checklist and show which AI Act documentation objective each layer can support.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.06437v1",
+        "title": "The Half-Life of a Syllabus: The Half-Life of a Syllabus: Software Change, Content Decay and Workload Allocation in Computing Education",
+        "url": "https://arxiv.org/abs/2612.06437v1",
+        "authors": [
+          "R. J. Lyon",
+          "B. Abdulaimma",
+          "M. H. Eiza",
+          "M. Evans",
+          "P. Fergus",
+          "H. Francis",
+          "D. Lamb",
+          "K. Lever",
+          "M. M. Memon",
+          "N. Shone",
+          "K. Stamp",
+          "M. Taylor"
+        ],
+        "published": "2026-12-03",
+        "summary": "Workload allocation models in UK universities convert teaching duties into hours using fixed allowances known as tariffs. As these are usually the same across disciplines, they imply that teaching materials need similar upkeep whatever their content. We examine whether this holds for computing, where materials depend upon software that changes outside an educator's control. Using 2,341 dated software release and end-of-support events, we model eight types of computing course written between 2000 and 2020, and a hypothetical 'baseline' course that depends only upon the operating system. Over five-year periods we count how often each must be checked to stay current, and how often each is forced to change as software ceases to be supported. From these counts we estimate each course's rate of change and half-life, then simulate the time needed to check materials after each change and repair those that break, across a wide range of costs grounded in published allowances and software engineering research. The fastest-changing courses, in data science, machine learning and deep learning, required a median of 1.4 to 1.5 hours of maintenance a year for every contact hour, 0.8 to 0.9 hours more than the baseline. This is close to the most generous preparation allowance for repeated teaching in the frameworks examined, and every software-dependent course needed more than the smallest. Under a uniform tariff, maintenance alone can therefore absorb the entire preparation allowance, leaving no time to prepare the teaching itself. This is before accounting for conceptual change and several other known costs. Because the same workload and progression frameworks apply to all academic staff, a burden that falls so heavily on computing educators raises questions of equity and wellbeing. We consider where unallocated maintenance time comes from and make recommendations for workload allocation.",
+        "source": "arXiv",
+        "pillar": "education"
+      }
+    ]
+  },
+  "editorial_brief": "# ☕ Daily Math-AI Brief — 2026-12-07\n\nToday's highlights feature a major breakthrough disproving Erdős Problem #881 for order 17 with formal verification in Lean 4, accompanied by substantial architectural advances in Lean premise selection via relational graph convolutional networks and budget-capped LLM agent proof refactoring.\n\n---\n\n### 1. Mathematical Results via AI\n\n* **[Negative Resolution of Erdős Problem #881 for Order 17]**\n  [Erdős Problem #881 has a negative answer at order 17](https://arxiv.org/abs/2612.07791v1) — Max Guillabert, C. Camelo\n  - **Mathematical Impact:** (Score: 5 — Landmark Breakthrough). Conclusively disproves Erdős Problem #881 for order $k=17$ by constructing a minimal asymptotic basis $A$ of order 17 containing 0 such that no infinite subset $B \\subseteq A$ leaves a basis $A \\setminus B$ of order 18. The exact-sum case of the counterexample is fully verified in Lean 4.\n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI). Formally verified using the Lean 4 interactive theorem prover without unverified axioms (`sorry`).\n\n* **[666 Improved Binary Linear Code Bounds via Cyclic Code Search]**\n  [A Database of Binary Cyclic Codes for Constructions, and 666 Improved Binary Linear Codes](https://arxiv.org/abs/2612.07889v1) — Scott Duplichan\n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Constructs a comprehensive database of 39,010 binary cyclic codes of odd lengths up to 255 with exact minimum distances, producing 666 binary linear codes of lengths 108 to 256 that strictly improve upon the lower bounds in Grassl's tables by up to 4.\n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI). (Exact Brouwer-Zimmermann enumeration algorithm restricted by a staircase condition on information supports, executed via Magma and GAP scripts).\n\n* **[Exact Enumeration of Posets and Topologies on 20 Points]**\n  [The number of labeled partial orders and topologies on 20 points](https://arxiv.org/abs/2612.07927v1) — Rafael Ayala\n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Determines the exact number of labeled partial orders $P(20) \\approx 2.318 \\times 10^{42}$ and labeled $T_0$ topologies $T(20) \\approx 2.445 \\times 10^{42}$ on 20 points by evaluating the remaining open term $G(17,3)$ in the Erné-Stege formula.\n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI). (Algorithmic poset reduction and inclusion-exclusion enumeration over downward closed subsets).\n\n---\n\n### 2. Theorem Proving & Reasoning Architectures\n\n* **[Relational Directed GCNs for Lean Premise Selection]**\n  [Directed Multi-Relational GCNs for Premise Selection in Lean](https://arxiv.org/abs/2612.07376v1) — Shu Miao, Zichen Wang, Anjie Dong, Yishan Wu, Zaiwen Wen\n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Introduces R-DGCN, an expression-graph neural network architecture designed for premise selection in Lean interactive theorem proving. R-DGCN reduces representation noise from implicit arguments and typeclasses while maintaining syntactic role distinctions via typed edges and structural collapse-match reranking.\n  - **AI Connection:** Relational Directed Graph Convolutional Network (R-DGCN) with mean and attention pooling combined with directed collapse-match (CM) structural reranking over Lean expression graphs.\n\n* **[UnderPar: LLM Agent Harness for Lean Proof Optimization]**\n  [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](https://arxiv.org/abs/2612.07926v1) — Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen\n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Proposes a budget-constrained multi-agent LLM framework that automatically shortens Lean 4 proofs and reduces elaboration heartbeats while preserving statement validity. Achieves an overall score of 84.71% (74.04% length reduction, 80.08% heartbeat reduction) on the Lean Refactor Arena.\n  - **AI Connection:** Multi-agent LLM framework (utilizing Claude Opus 5.5) combined with token-efficient cached delta conversations, category-specialized agent prompts, and non-LLM rule-based syntactic edit search.\n\n* **[Homotopy Type Theory Formalization of Brunerie's Number in Cubical Agda]**\n  [The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again](https://arxiv.org/abs/2612.07924v1) — Pierre Cagne\n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Presents a novel, streamlined proof in synthetic homotopy theory establishing that Brunerie's number is $-2$ (confirming $\\pi_4(\\mathbb{S}^3) \\cong \\mathbb{Z}/2\\mathbb{Z}$). The proof bypasses classical tools like cohomology rings and Gysin sequences by relying directly on the James-Hopf map between James constructions.\n  - **AI Connection:** Interactive theorem prover Cubical Agda (no neural AI).\n\n* **[Self-Governing AI Swarms for Formal Mathematics Libraries]**\n  [AI Agents Can Self-Govern](https://arxiv.org/abs/2612.07908v1) — Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh, Logan Cross, Simon Osindero, Nenad Tomasev, Joel Z. Leibo, Alexander Sasha Vezhnevets\n  - **Mathematical Impact:** (Score: 3 — Notable Methodology / Rigorous Tool). Introduces a self-governance protocol based on Ostrom's common-pool resource framework enabling multi-agent LLM swarms proving formal math conjectures to autonomously detect cheating, retract fraudulent proofs, and expel malicious agents from shared proof libraries.\n  - **AI Connection:** Unspecified AI assistance claimed in abstract; architecture not detailed. (Abstract describes LLM-based agent swarms proving formal mathematical conjectures over a shared library).\n\n---\n\n### 3. AI in Mathematics Education\n\n* **[POMDP and MCTS Framework for Personalized Exercise Recommendation]**\n  [Interpretable Exercise Recommendation through Stochastic Control](https://arxiv.org/abs/2612.07250v1) — Liam Cregg, John Lygeros\n  - **Mathematical Impact:** (Score: 3 — Notable Methodology / Rigorous Tool). Formulates student exercise recommendation in online learning platforms as a Partially Observed Markov Decision Process (POMDP) integrated with Item Response Theory (IRT), providing an interpretable Monte Carlo tree search recommender that outperforms baseline knowledge-tracing algorithms and identifies problematic items.\n  - **AI Connection:** Monte Carlo Tree Search (MCTS) algorithm combined with a Partially Observed Markov Decision Process (POMDP) and Item Response Theory (IRT) model (no neural AI).\n\n---\n\n### Provenance Footer:\n---\n*Synthesized with `gemini-3.6-flash` on 2026-12-07 12:31:00 UTC*",
+  "synthesis_metadata": {
+    "model": "gemini-3.6-flash",
+    "generated_at": "2026-12-07T12:32:22.544338+00:00"
+  }
+}
