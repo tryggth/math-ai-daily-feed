@@ -1,0 +1,743 @@
+{
+  "updated_at": "2026-12-09T12:30:28Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.13631v1",
+        "title": "Asymptotically optimal edge placement for algebraic connectivity in cycle graphs",
+        "url": "https://arxiv.org/abs/2612.13631v1",
+        "authors": [
+          "Javier Perez Alvaro",
+          "Jianru Shen"
+        ],
+        "published": "2026-12-08",
+        "summary": "We ask where to add $p$ edges to the cycle $C_n$ to maximize its algebraic connectivity. Each new edge adds a positive semidefinite matrix of rank one to the Laplacian, so Weyl's interlacing inequalities bound the resulting algebraic connectivity by the $(p+1)$st positive Laplacian eigenvalue of the cycle, counting multiplicity. We first solve the corresponding placement problem on the unit circle, where we attain the interlacing bound for every $p$. We then use the continuum solution to construct placements on $C_n$ that, for fixed $p$, come within $O(n^{-3})$ of the interlacing bound. Setting $k=\\lfloor p/2\\rfloor+1$, we prove that the maximum algebraic connectivity is $4π^2k^2/n^2+O(n^{-3})$ as $n\\to\\infty$. For even $p$ and $2k\\mid n$, we compute the coefficient of $n^{-3}$ for each placement in our construction. We also obtain two exact results for finite cycles. When $4\\mid n$ and $n\\geq8$, two perpendicular diameters form the unique optimal pair up to symmetry. When $6\\mid n$, three equally spaced diameters attain the interlacing bound.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13569v1",
+        "title": "The View-Obstruction Problem for Spheres in Dimensions Eight Through Sixteen",
+        "url": "https://arxiv.org/abs/2612.13569v1",
+        "authors": [
+          "Vineet Kahlon"
+        ],
+        "published": "2026-12-08",
+        "summary": "Place closed Euclidean balls of radius $r$ at every point of the shifted lattice $c + \\mathbb{Z}^n$, where $c = (1/2, \\dots, 1/2)$. The view-obstruction problem for spheres asks for the least $r$ such that every ray from the origin into the open positive orthant meets a ball; equivalently, it asks for $Δ_n = \\sup_{v \\in \\mathbb{Z}_{>0}^n} \\min_{t \\in \\mathbb{R}} \\sum_{i=1}^n \\|t v_i - 1/2\\|^2$, where $\\|x\\|$ is the distance from $x$ to the nearest integer. Starting from the author's earlier determination of $Δ_6$ and $Δ_7$, we combine Tan and Zhang's primal Korkine-Zolotarev (KZ) projected-lattice framework with Allikvere's modular prime-divisibility and binary-lifting sieve to determine $Δ_n$ and prove uniqueness of the primitive attaining direction (up to coordinate permutation, with an explicit isolation gap of $10^{-6}$) for all nine dimensions $n = 8, \\dots, 16$. For $n = 8, \\dots, 15$ the proof uses only classical KZ height inequalities. It independently recovers Tan and Zhang's values for $n = 8, 9, 10$, establishing uniqueness, and resolves five new dimensions: $Δ_{11} = 83/119$, $Δ_{12} = 109/141$, $Δ_{13} = 205/241$, $Δ_{14} = 7589/8180$, and $Δ_{15} = 343/338$. For $n = 16$, adjoining the published KZ inequalities of Pendavingh and van Zwam yields $Δ_{16} = 1007/924$, uniquely attained by permutations of $(1,2,3,4,5,6,7,8,9,10,11,13,15,17,19,23)$. The method avoids enumerating vectors of bounded norm: exact rational Farkas certificates bound the covolume of every rational subspace of dimension at most three that could exceed the threshold, and a modular sieve over primes in exact integer arithmetic then excludes all such subspaces of dimension two and three and pins down the one-dimensional maximizer.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13526v1",
+        "title": "Uniform bounds for singularities of curves in abelian varieties",
+        "url": "https://arxiv.org/abs/2612.13526v1",
+        "authors": [
+          "Paolo Dolce",
+          "Francesco Zucconi"
+        ],
+        "published": "2026-12-08",
+        "summary": "Let $C$ be a reduced irreducible curve of geometric genus $g\\ge2$ and degree $N=L\\cdot C$ in a polarized complex abelian variety $(A,L)$. We prove that its maximum multiplicity $M(C)$ and its maximum local $δ$-invariant grow at most polylogarithmically in $N$, with constants and exponents depending only on $g$, uniformly over all ambient dimensions and polarizations. We obtain these bounds using the point-counting theorem of Binyamini, Novikov and Zak in the o-minimal structure $\\mathbb R_{\\mathrm{rPfaff}}$. The dependence of the constants and exponents on $g$ is unspecified. Using a Wronskian on the normalization, we also prove the explicit inequality $M(C)^3\\leq (243/2)N^2(g-1)$. The singularity bounds and the point-counting method yield several arithmetic applications. Over complex function fields, we prove a polylogarithmic GCD inequality for maps of bounded source genus whose image has geometric genus at least two, and an effective Vojta inequality for the blow-up, at any constant point, of a constant abelian variety containing no elliptic curves. On a fixed abelian variety over a number field, we give polylogarithmic bounds in $N$ for torsion orders and total torsion multiplicity on curves of bounded genus and bounded field-of-definition degree. For an arithmetic progression of length $r$ in $A(\\mathbb C)$, the sum of the multiplicities of its distinct points lying on $C$ is $\\ll_g(1+\\log N+\\log r)^{κ(g)}$, uniformly in the starting point and the step.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13484v1",
+        "title": "Mixing Time of a Random Transpositions Chain on Dyck Paths",
+        "url": "https://arxiv.org/abs/2612.13484v1",
+        "authors": [
+          "Gabriel Najmias",
+          "Prasad Tetali"
+        ],
+        "published": "2026-12-08",
+        "summary": "We prove that the lazy version of the random-transposition chain on Dyck paths of length $2n$ mixes in $Θ(n\\log n)$ steps in total variation. At each step the chain chooses an unordered pair of positions uniformly and swaps the two steps, rejecting the swap if the path would go below the horizontal axis, hence the term \"lazy.\" This answers a question of Cohen, Tetali and Yeliussizov, who proved an $O(n^2\\log n)$ upper bound for this chain. The upper bound comes from revealing the path from both ends. Legal swaps control the entropy left after revealing either end, while a count of the possible middle segments bounds the dependence between them. The resulting entropy estimate reduces the problem to mixing from a warm start; the spectral-gap bound then completes the mixing argument. Tracking the midpoint height shows that at least $(1/2-o(1))n\\log n$ steps are needed to mix to distance $1/4$. The bounds on the spectral gap of the unnormalized exchange Laplacian $L_n$ are as follows: $(n+6)/3 \\le \\mathrm{gap}(L_n) \\le n$ for $n\\ge3$. An explicit eigenfunction gives the upper bound, and we conjecture that $\\mathrm{gap}(L_n)=n$ for every $n\\ge2$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13463v1",
+        "title": "Substitution Decomposition Trees, Z-Integrals, and the Planar Packing Problem",
+        "url": "https://arxiv.org/abs/2612.13463v1",
+        "authors": [
+          "Freddy Cachazo",
+          "Matteus Froese",
+          "Bruno Giménez Umbert",
+          "Rowan Yeats"
+        ],
+        "published": "2026-12-08",
+        "summary": "The substitution decomposition of permutations, as studied by Albert and Atkinson, represents any permutation as a tree, the substitution decomposition tree (SDT), built from simple and monotone permutations. We show that the leading order in $α'$ of $Z$-integrals of the form $Z_{\\rm id}(γ)$ is fully determined by the SDT associated to the ordering $γ$. Monotone nodes and internal edges give field-theory amplitudes and propagators respectively, while simple nodes give finite $Z$-integrals, which are multiple zeta values. The leading power of $α'$ in the $Z$-integral expansion is controlled by a separation distance $d_γ$, which we propose as a new statistic on the set of orderings. Motivated by the physics of scattering amplitudes, we also introduce a packing problem in the space of orderings such that the distance between orderings is non-zero, and obtain a greedy lower bound for the size of the packing.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13459v1",
+        "title": "A Counterexample to the Persistence Conjecture for Non-2-Colorable Clutters",
+        "url": "https://arxiv.org/abs/2612.13459v1",
+        "authors": [
+          "Mehrdad Nasernejad",
+          "Stephen Stern"
+        ],
+        "published": "2026-12-08",
+        "summary": "The persistence property for monomial ideals asserts that the sets of associated prime ideals of successive powers form an ascending chain. A conjecture proposed by Stern states that the edge ideal of every non-2-colorable hypergraph satisfies this property. In this paper, we disprove this conjecture by constructing an explicit non-2-colorable clutter on seven vertices whose edge ideal fails to satisfy the persistence property. We also investigate the behavior of non-2-colorability under the expansion operation for clutters. In particular, we establish the existence of non-2-colorable clutters on exactly $n$ vertices, for every integer $n\\geq 7$, whose edge ideals fail to satisfy the persistence property.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13457v1",
+        "title": "The field of rational numbers has finite existential rank",
+        "url": "https://arxiv.org/abs/2612.13457v1",
+        "authors": [
+          "Arno Fehm",
+          "Guang Hu"
+        ],
+        "published": "2026-12-08",
+        "summary": "We show that the field of rational numbers has finite existential rank: there is $N$ such that for every $n$, every diophantine subset of $\\mathbb{Q}^n$ has a definition with at most $N$ existential quantifiers.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13440v1",
+        "title": "Random Perturbations of Data Graphs: A Spectral Approach to Robust Data Embedding",
+        "url": "https://arxiv.org/abs/2612.13440v1",
+        "authors": [
+          "Keshav Acharya",
+          "Pitambar Acharya",
+          "Deepak Bastola"
+        ],
+        "published": "2026-12-08",
+        "summary": "We study finite random Schrödinger operators obtained by adding an independent random diagonal potential to the combinatorial Laplacian of a weighted data graph. The resulting operator models node-level heterogeneity and provides a framework for analyzing the robustness of spectral embedding and clustering under random perturbations. We establish deterministic and high-probability bounds for the simultaneous displacement of the eigenvalues and show that, for Gaussian and more generally sub-Gaussian disorder, the perturbation scale is of order $σ\\sqrt{\\log n}$. Assuming that the Fiedler eigenvalue of the clean graph Laplacian is simple, we derive quantitative bounds for the corresponding perturbed eigendirection using its spectral separation. These estimates are combined with coordinate margins of the Fiedler vector to obtain high-probability bounds on clustering disagreement and a sufficient condition for exact preservation of the clean two-way spectral partition. Numerical experiments on a synthetic data graph and on Zachary's Karate Club network illustrate the theoretical estimates and examine eigenvalue displacement, eigenvector stability, clustering robustness, and finite-dimensional eigenvector concentration under increasing disorder.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13430v1",
+        "title": "The spectral bound is sharp for the chromatic number of $E_8$",
+        "url": "https://arxiv.org/abs/2612.13430v1",
+        "authors": [
+          "Tobias Metzlaff"
+        ],
+        "published": "2026-12-08",
+        "summary": "The Weyl group of a crystallographic root system has a multiplicative action on the compact torus. The orbit space of this action is a compact basic semi-algebraic set. We extend the unified and explicit polynomial description in terms of Hermite quadratic forms to the Weyl groups associated to root systems of type $F_4$, $E_6$, $E_7$, and $E_8$. This enables a proof for sharpness of the spectral bound for the chromatic number of the $E_8$ lattice.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13418v1",
+        "title": "On the Complexity of Forcing and Anti-Forcing Parameters of Graphs",
+        "url": "https://arxiv.org/abs/2612.13418v1",
+        "authors": [
+          "Huazhong Lü",
+          "Kai Deng",
+          "Tingzeng Wu"
+        ],
+        "published": "2026-12-08",
+        "summary": "For a perfect matching $M$ of a graph $G$, a forcing set consists of edges of $M$ that determine $M$ uniquely, whereas an anti-forcing set consists of edges outside $M$ whose deletion makes $M$ unique. Taking the maximum (resp. minimum), over all perfect matchings of $G$, of the sizes of their smallest forcing and anti-forcing sets gives $F(G)$ and $\\Af(G)$ (resp. $f(G)$ and $\\af(G)$). The global forcing number $\\gf(G)$ is the minimum size of an edge set that distinguishes all perfect matchings. The complete forcing number $\\cf(G)$ is the minimum size of an edge set whose intersection with each perfect matching forces that matching. The decision problems $f(G)\\le K$ and $\\af(G)\\le K$ are known to be NP-complete. Afshani et al. asked about the complexity of computing $F(G)$. Zhang et al. included this question in their survey and posed the corresponding complexity questions for $\\gf(G)$, $\\cf(G)$, and $\\Af(G)$. In this paper, we prove that the decision problems $\\gf(G)\\le K$ and $\\cf(G)\\le K$ are $\\STwo$-complete even for connected matchable bipartite graphs of maximum degree at most five. We also show that the decision problems $F(G)\\ge K$ and $\\Af(G)\\ge K$ are $\\STwo$-complete even for connected matchable bipartite graphs of maximum degree at most three. We establish hardness for $\\gf(G)$, $\\cf(G)$ and $F(G)$ by reductions from the truth problem for quantified 3DNF formulas, and derive the result for $\\Af(G)$ from that for $F(G)$ by subdividing every edge twice.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13409v1",
+        "title": "Stabilizer products and transitive subgroups of the random poset",
+        "url": "https://arxiv.org/abs/2612.13409v1",
+        "authors": [
+          "Guangqi Xue",
+          "Jiang Yang"
+        ],
+        "published": "2026-12-08",
+        "summary": "Let $G$ be the automorphism group of the countable universal homogeneous poset. For finite subposets $A$ and $B$, we bound the number of factors from their pointwise stabilizers needed to express any element fixing $A\\cap B$ pointwise. The upper bound is $2a+1$, where $a$ is the largest number of points in an increasing chain alternating between $A\\setminus B$ and $B\\setminus A$. For disjoint nonempty $A$ and $B$, some element requires at least $a$ factors. The product formula gives an elementary proof that every proper open subgroup has a finite orbit. Together with the small index theorem in a preprint of Lupini, it gives an affirmative answer to Glass's Problem~12.13 in the \\emph{Kourovka Notebook}. We also give the short deduction from the least-support theorem of Bojańczyk, Klin and Lasota.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13396v1",
+        "title": "Counting arithmetic expressions in $n$ distinct variables up to relabeling",
+        "url": "https://arxiv.org/abs/2612.13396v1",
+        "authors": [
+          "Ivan Stošić",
+          "Ivan Damnjanović"
+        ],
+        "published": "2026-12-08",
+        "summary": "An expression tree is an ordered rooted tree in which each internal node is associated with an operation, and each leaf is labeled by a formal variable from a countably infinite set $X$. For any field $\\mathbb{F}$, an arithmetic expression can then be represented by such a tree and regarded as an element of the field of fractions $\\mathbb{F}(X)$ obtained by evaluating the operations encoded by the tree. Recently, a $Θ(n^2)$ algorithm was derived for counting arithmetic expressions in $n$ given distinct variables, with various restrictions on the allowed arithmetic operations. Here, we derive a $Θ(n^2)$ algorithm based on the Euler transform that completely resolves the natural related problem of counting arithmetic expressions in $n$ distinct variables up to relabeling, where two expressions are considered equivalent if one can be obtained from the other by applying a bijection between their respective sets of variables.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13343v1",
+        "title": "The canonical statistics of non-interacting bosons",
+        "url": "https://arxiv.org/abs/2612.13343v1",
+        "authors": [
+          "Tommaso Antonelli"
+        ],
+        "published": "2026-12-08",
+        "summary": "The bosonic grand-canonical partition function for non-interacting bosons famously gives rise to the Bose-Einstein statistics, whereas the canonical partition function has been historically less studied, due to its greater combinatorial complexity. In this work we extensively study the canonical statistics of non-interacting bosons, and give several exact formulas for the partition function of the system, in terms of special functions and matrix determinants, some of which lead to novel recursion relations that allow efficient computations of it. The web of equations satisfied by these representations further allows us to obtain simple expressions for the occupancy numbers and to describe in a simple and coherent picture all the relevant physical features of bosons, as well as obtaining perturbative corrections from the grand-canonical system. Moreover, we highlight the connections of this system to mathematical questions of combinatorics, Lie algebras representation theory and q-calculus.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13336v1",
+        "title": "Superlinear acyclic sets in orientations of line graphs of bipartite regular graphs",
+        "url": "https://arxiv.org/abs/2612.13336v1",
+        "authors": [
+          "Ararat Harutyunyan",
+          "Sarah Houdaigoui",
+          "Lucas Picasarri-Arrieta",
+          "Gil Puig i Surroca"
+        ],
+        "published": "2026-12-08",
+        "summary": "We describe a way of obtaining an acyclic set of size $Ω(n\\ln\\ln d)$ in an arbitrary orientation of the line graph of a $d$-regular bipartite graph of order $2n$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13315v1",
+        "title": "2-Colored Noncrossing Set Partitions and 1234-Avoiding Permutations",
+        "url": "https://arxiv.org/abs/2612.13315v1",
+        "authors": [
+          "Seongjune Han",
+          "Anna Pun",
+          "Catherine Yan",
+          "Chenchen Zhao"
+        ],
+        "published": "2026-12-08",
+        "summary": "We prove that $1234$-avoiding permutations of length $n+3$ containing $123$ as a subsequence are equinumerous with $2$-colored noncrossing set partitions of $[n+1]$ by showing that both classes are enumerated by the binomial transform of the Baxter numbers. We provide two proofs of this result, one bijective and one analytic. We also present several combinatorial extensions and enumerative results for related sequences.",
+        "source": "arXiv",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.13640v1",
+        "title": "Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables",
+        "url": "https://arxiv.org/abs/2612.13640v1",
+        "authors": [
+          "Shu Chi"
+        ],
+        "published": "2026-12-08",
+        "summary": "Clausal proof systems without new variables capture what SAT solvers can certify on the input alphabet. Buss and Thapen (2021) showed that, with clause deletion, DRAT$^-$, DSPR$^-$ and DPR$^-$ are polynomially equivalent, and singled out the relative strength of DPR$^-$ and deletion substitution redundancy (DSR$^-$) as an open question. We prove that DSR$^-$ is not stronger: deletion blocked-clause proofs without new variables (DBC$^-$) polynomially simulate DSR$^-$, also in the more general form of substitution redundancy checked by current SR proof checkers, so all these systems are polynomially equivalent. A substitution step for a clause $C$ is simulated in place: after one Davis-Putnam elimination, a variable of $C$ acts as a switch, the substituted clauses are renamed on the branch where $C$ is false, and the database is restored exactly. With deletion, a constant number of fresh variables adds no power either. We further show that DBC$^-$ is polynomially equivalent to Kullmann's generalized extended resolution with deletion whose extension variables reuse input variables not in use. Hence DRAT$^-$ simulates extended resolution if and only if extension variables can always be recycled into $n+O(1)$ names; Cook's refutation of the pigeonhole principle admits such a schedule. On sparse bounded-width formulas, DBC$^-$ simulates bounded-width extended resolution with linearly many live extension variables, and streaming systems such as tree-like Res(MOD$_p$)$_k$, constant-degree cutting planes and constant-width ordered decision diagrams, which gives polynomial-size refutations of bounded-width linear systems modulo $p$ and of graph pigeonhole formulas of bounded pigeon degree. The main results are formally verified in Lean 4.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13519v1",
+        "title": "Proteus: A WebAssembly Analyzer Proved Sound Against Its Own Control-Flow Graph",
+        "url": "https://arxiv.org/abs/2612.13519v1",
+        "authors": [
+          "Ryan Williams"
+        ],
+        "published": "2026-12-08",
+        "summary": "A WebAssembly branch can discard operands as it unwinds the runtime stack. A control-flow graph (CFG) that records only the branch target can therefore propagate an interval for the wrong operand, even when the solver returns a valid post-fixpoint for that graph. We present Proteus, an executable WebAssembly interval analyzer in Lean 4. We relate the CFG produced by its builder to the steps of SolidWasm's executable interpreter. For a function that passes three checks on stack heights, convergence, and call arities, the theorem describes successful executions under explicit instance, store, and entry-frame assumptions. Whenever the function's frame has remained active and is executing an instruction represented in the CFG, some node with the corresponding CFG instruction has a converged interval state containing the concrete values. The proof follows the builder through nested control and uses step locality to account for calls. It exposed two soundness bugs involving discarded operands at branches and stale globals after calls. Every function in our 120 PolyBench and 8 library modules passes the three checks, as do 97.2% of functions in our spec-test corpus. Across the three corpora, a dynamic checker found no violation in 192,589,945 comparisons in functions that passed. Only 5.8% of typed local facts in PolyBench exclude any value of their type.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13426v1",
+        "title": "Quantifier-Free Reasoning over Partially Defined Boolean Functions",
+        "url": "https://arxiv.org/abs/2612.13426v1",
+        "authors": [
+          "Ondřej Huvar",
+          "Nikola Beneš",
+          "Martin Jonáš",
+          "David Šafránek",
+          "Samuel Pastva"
+        ],
+        "published": "2026-12-08",
+        "summary": "The inference of Boolean dynamical systems, such as Boolean networks (BNs), is a fundamental problem in computational biology and knowledge representation. In these applications, unknown system components are modeled as partially defined Boolean functions (pdBFs). Rather than exact data points, partial knowledge is often specified symbolically via subspaces (cubes) alongside overarching structural requirements, such as monotonicity. Existing state-of-the-art BN inference tools struggle to balance completeness, expressiveness, and scalability at higher function arities. In this paper, we formalize the synthesis of pdBFs from cube-based specifications. While a~naive formulation requires expensive universal quantification, our primary contribution is a novel quantifier-free instantiation scheme. By introducing at most quadratically many structural lemmas, we reduce the problem to a quantifier-free formulation, further optimized via a lazy, on-the-fly formula construction. We implement our approach using the Z3 solver and evaluate it on over 4,000 realistic BN inference benchmarks. Our results demonstrate that this instantiation-based encoding dramatically outperforms the naive quantified approach, as well as the state-of-the-art tools Bonesis and Aeon.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13307v1",
+        "title": "Global Convergence of Weakly Reversible Deficiency Zero Mass Action Systems",
+        "url": "https://arxiv.org/abs/2612.13307v1",
+        "authors": [
+          "Jiangtao Liu",
+          "Pengtao Huang"
+        ],
+        "published": "2026-12-08",
+        "summary": "We give a proof that, for every weakly reversible mass-action system of deficiency zero and every choice of positive rate constants, the stoichiometric compatibility class of each positive initial state contains exactly one positive equilibrium, a solution from that state exists for all forward time, every such solution converges to the equilibrium, and the equilibrium is asymptotically stable relative to its class, together with a Lean 4 formalization of these statements. The deficiency zero theorem of Horn, Jackson and Feinberg gives a complex-balanced equilibrium, and the global attractor theorem for complex-balanced systems, in the machine-checked form of Shah and Guo built on work of OpenAI and BitMiracle AI Lab, gives convergence. Deficiency zero enters through one linear-algebraic fact: it makes the row space of the stoichiometric matrix equal to that of the incidence matrix, so that a positive kernel vector of the weighted graph Laplacian, given by weak reversibility, is realized after rescaling on each linkage class by the monomials of a positive state. The Horn-Jackson function then decreases along trajectories and is stationary exactly at the positive equilibria, which are unique in each class, and a bounded-speed descent argument places every cluster point of a persistent trajectory among them. The formal proof connects two independent Lean libraries, crnt-lean and the Shah-Guo development, through a translation of networks that preserves weak reversibility, the stoichiometric subspace and the vector field, and carries a positive complex-balanced state from the first to the second. Only this connection is new: the mathematics is known, and crnt-lean contains the ingredients of the same conclusions in its own setting. The resulting theorems are checked by the Lean kernel and depend only on Lean's three standard axioms.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13161v1",
+        "title": "Complete Semialgebraic Invariance Axiomatization: Topological Properties",
+        "url": "https://arxiv.org/abs/2612.13161v1",
+        "authors": [
+          "Promit Panja",
+          "André Platzer"
+        ],
+        "published": "2026-12-08",
+        "summary": "We give a new complete axiomatization of semialgebraic invariants of ordinary differential equations (ODEs) in differential dynamic logic dL that is based on syntactical characterizations of local egress. This new axiomatization makes it possible to syntactically simplify and decide certain parts of the arithmetic, which makes ODE invariance proofs more efficient. We systematically build intuition behind the local egress-based axiomatization leading up to the completeness result. At a high-level, local egress characterizes all the states from where the ODE flow cannot progress without violating a semialgebraic condition. The completeness proofs of the resulting axiom and proof rule are derived syntactically using the sound axioms of dL. Further, we exploit the topological properties of local egress, enabling simple syntactic arithmetic reasoning and resulting in efficient ODE invariance proofs. These efficiency gains are put into practice with an implementation of the presented axiomatization in the theorem prover KeYmaera X, along with a set of experiments.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12743v1",
+        "title": "Succinct Certificates for Boolean Unsatisfiability: Tiny LRAT Proofs using STARKs",
+        "url": "https://arxiv.org/abs/2612.12743v1",
+        "authors": [
+          "Guy Katz"
+        ],
+        "published": "2026-12-08",
+        "summary": "Proofs of unsatisfiability produced by modern SAT solvers can be gigabytes long, and checking one takes time linear in its length and requires access to the entire proof. We show how to turn an LRAT proof of unsatisfiability into a succinct certificate: a non-interactive STARK argument whose size and verification time do not depend on the length of the LRAT proof. The core of the construction is a dedicated algebraic intermediate representation (AIR) that checks reverse unit propagation (RUP) steps directly, without unfolding them into binary resolution. Long proofs are split into chunks that are proved independently and then combined by recursive verification into a single proof. We prove the AIR sound and implement the construction in our open-source prover TinyLRAT. TinyLRAT certifies 118 of the 125 proofs that CaDiCaL produces within 5 minutes for a random sample of 400 SAT Competition instances, of up to 3.8GB of LRAT, with certificates of a few hundred kilobytes that are verified in milliseconds to seconds, depending on the size of the formula. This is up to 3,900 times faster than the verified checker cake_lpr. In exchange, proving costs much more than checking.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12620v1",
+        "title": "An Override-Aware Classifier for Transparent AI",
+        "url": "https://arxiv.org/abs/2612.12620v1",
+        "authors": [
+          "Ruvarashe Shalom Madzime",
+          "Louise Leenen",
+          "Thomas Meyer"
+        ],
+        "published": "2026-12-08",
+        "summary": "Many real-world decisions follow rules that hold in general but allow exceptions, such as \"birds usually fly, unless they are penguins.\" Most interpretable classifiers struggle to capture this pattern, leading to explanations that feel less aligned with human reasoning. This paper introduces the Defeasible Horn Classifier with Exceptions (DHCE), a symbolic model that makes this reasoning structure explicit. Each rule combines a default with its linked exceptions, so predictions can be explained step by step without relying on post-hoc tools. DHCE is learned using Answer Set Programming, which searches for globally optimal rule sets while balancing accuracy and simplicity. The resulting models consist of ranked Horn rules that provide full traceability: users can see both why a decision applies and why it may be overridden. We evaluate DHCE on standard classification benchmarks and find that it matches or outperforms leading interpretable models, a performance level that prior work shows to be competitive with classical machine learning classifiers. By making prediction decisions inherently retractable, DHCE delivers accuracy alongside explanations that mirror how people reason, making it suited for domains where understanding why a rule no longer applies is as important as the prediction itself.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12153v1",
+        "title": "A Nonstandard Temporal Logic for Continuous-Time Verification",
+        "url": "https://arxiv.org/abs/2612.12153v1",
+        "authors": [
+          "Kei Imada",
+          "Kazuki Watanabe",
+          "Kohei Suenaga",
+          "Justin Hsu"
+        ],
+        "published": "2026-12-07",
+        "summary": "Programming language researchers have developed a wide array of tools to reason about temporal properties of programs, but it remains unclear how to apply these discrete techniques to continuous-time systems. To bridge this gap, we propose a verification method for temporal properties of continuous-time systems by reduction to verification for standard, discrete-time programs. To demonstrate our approach, we first define a continuous-time trace semantics for an imperative language While$^{\\mathrm{dt}}$ based on nonstandard analysis: our continuous-time semantics is obtained by smoothing the discrete-time semantics, where the timestep is taken to be an infinitesimal quantity. To justify our semantics, we show that the continuous semantics of straight-line programs agrees with solutions of corresponding ordinary differential equations; we also develop sufficient logical conditions for the semantics of While$^{\\mathrm{dt}}$ programs to be independent from the choice of infinitesimal timestep. Then, we present a Hoare-style logic that uses loop invariants and ranking functions to verify temporal properties of continuous-time programs. We establish soundness through a key preservation theorem showing that a broad class of temporal properties that hold on discrete-time traces automatically hold on the smoothed continuous-time traces. To demonstrate our verification approach, we establish temporal properties of nine example continuous-time systems modeled in While$^{\\mathrm{dt}}$, and develop a prototype implementation for automatically checking safety and liveness properties of While$^{\\mathrm{dt}}$ programs.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12033v1",
+        "title": "Bounded Linear Operators Without Non-Trivial Closed Invariant Subspaces on $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ for $1<p<\\infty$",
+        "url": "https://arxiv.org/abs/2612.12033v1",
+        "authors": [
+          "Daidipya Mathur",
+          "Devansh Gupta"
+        ],
+        "published": "2026-12-07",
+        "summary": "We construct, for every $1 < p < \\infty$, a bounded linear operator $T$ of norm at most $1$ on the complex Lebesgue space $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ whose only closed invariant subspaces are $\\{0\\}$ and the whole space. This generalizes the recent Hilbert-space ($\\ell^{2}$) counterexample of Anthropic (2026) to all reflexive Lebesgue spaces $1 < p < \\infty$, recovering the $\\ell^{2}(\\mathbb{N},\\mathbb{C})$ result as a special case when $p = 2$. The core of the proof adapts the finite-dimensional perturbation step (the Step Lemma) to $\\ell^{p}$-product blocks $(K^{D}, S)$ using Banach-space duality and $L^{p}$/$L^{q}$ averaging inequalities in place of Hilbert-space inner products. Iterating this step produces a tower of finite-dimensional $\\ell^{p}$-blocks whose strong limit in $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ is realized via dyadic cell bisection and row-wise Radon-Nikodym duality. All results have been formally verified in Lean 4 using only standard foundational axioms; the complete formalization is publicly available at https://github.com/DaidipyaMathur/ISP-LP",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.11401v1",
+        "title": "Parallelised Inference in the Event Calculus",
+        "url": "https://arxiv.org/abs/2612.11401v1",
+        "authors": [
+          "Periklis Mantenoglou",
+          "Efthimis Tsilionis",
+          "Alexander Artikis",
+          "Pedro Zuidberg Dos Martires"
+        ],
+        "published": "2026-12-07",
+        "summary": "The Event Calculus (EC) is a logical formalism for modelling time-evolving domains and reasoning about the values of time-varying properties ('fluents') based on symbolic input events. A central component of EC is the law of inertia, which propagates fluent values through time and is traditionally evaluated sequentially, yielding linear complexity in the length of the timeline. We reformulate inertia evaluation as an all-prefix-sums computation, which the parallel-scan algorithm solves in logarithmic time, significantly improving the efficiency of EC frameworks. We show that this reformulation generalises to tensor-based and probabilistic EC variants, and prove that, in each case, the results of parallel-scan coincide with those of the original inertia axiom. A reproducible empirical evaluation demonstrates that our approach yields orders-of-magnitude speedups over sequential reasoning.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.11357v1",
+        "title": "A Computational Scott Model for Complete Metric Spaces",
+        "url": "https://arxiv.org/abs/2612.11357v1",
+        "authors": [
+          "Pietro Di Gianantonio",
+          "Abbas Edalat",
+          "Amin Farjudian"
+        ],
+        "published": "2026-12-07",
+        "summary": "We develop a computational model for complete metric spaces via bounded-complete domains (bc-domains). In general, the complete metric space is embedded as a dense subset of the maximal set of the bc-domain, and our main result proves that this embedding becomes a homeomorphism onto the maximal set if and only if the metric space satisfies the finite intersection property (FIP) of closed balls. As a consequence, we obtain bc-domain representability for a large class of complete metric spaces which includes compact metric spaces, Euclidean spaces, $L^1(μ)$, and dual Banach spaces which include many spaces arising in functional analysis and PDEs. In contrast with the previous constructions in the literature, our construction admits a weakly effective structure for computable complete metric spaces, and a fully effective structure for separable Hilbert spaces, which makes it suitable for computation over the represented spaces. Since the category of bc-domains and Scott continuous maps is Cartesian closed, our construction can be lifted to function spaces, and in the special case of Hilbert spaces, an effective structure can be obtained on the function spaces as well.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.11111v1",
+        "title": "Unraveling Loops, Recognizing Cycles: Cyclic Nested Sequents for (Intuitionistic) Grzegorczyk Logic",
+        "url": "https://arxiv.org/abs/2612.11111v1",
+        "authors": [
+          "Tim S. Lyon"
+        ],
+        "published": "2026-12-07",
+        "summary": "We introduce intuitionistic Grzegorczyk logic IGrz, an intuitionistic counterpart of Grzegorczyk's modal logic Grz. It is interpreted over the bi-relational frames of intuitionistic Gödel--Löb logic, with the modalities read through the reflexive closure of the modal relation. We then introduce the formalism of non-wellfounded and cyclic nested sequents and use it to give calculi for Grz and IGrz in a uniform manner. To our knowledge, these are the first non-wellfounded and cyclic calculi based on nested sequents. Our main contributions solve the two central problems linking cyclic and non-wellfounded proofs: unraveling, which transforms cyclic proofs into non-wellfounded ones, and cycle recognition, which extracts cyclic proofs from non-wellfounded ones. Although these transformations are well understood for Gentzen sequents, they have received less attention for more expressive sequent formalisms and become more challenging in the nested sequent setting. For unraveling, we show that the loops of cyclic proofs are homomorphisms of nested sequents along which derivations can be lifted rule by rule. This yields a syntactic transformation of cyclic proofs into non-wellfounded proofs, from which the soundness of the cyclic calculi follows. For cycle recognition, we prove an infinite path lemma via Kruskal's tree theorem, which guarantees that loops arise along proof-search, so that search-based non-wellfounded proofs can be pruned to cyclic proofs. To our knowledge, this is the first use of Kruskal's tree theorem for cycle recognition. Combined with a proof-search game with an open winning condition, the lemma also yields cut-free completeness of our calculi.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.11016v1",
+        "title": "Combining Shapes and Rules",
+        "url": "https://arxiv.org/abs/2612.11016v1",
+        "authors": [
+          "Shqiponja Ahmetaj",
+          "Iovka Boneva",
+          "Jan Hidders",
+          "Maxime Jakubowski",
+          "José Emilio Labra Gayo",
+          "Wim Martens",
+          "Filip Murlak",
+          "Cem Okulmus",
+          "Anouk Michelle Oudshoorn",
+          "Ognjen Savković",
+          "Mantas Šimkus",
+          "Dominik Tomaszuk"
+        ],
+        "published": "2026-12-07",
+        "summary": "Shape languages such as SHACL allow verifying structural properties of graph-shaped data. The current standardization effort on SHACL 1.2 aims to enrich the language with a Datalog-like rule-based inference mechanism. While the semantics of the two formalisms are currently defined independently, rules and shapes can naturally interact: rules could allow inferring facts that affect shape validation, and validation results could trigger new rules. In this paper, we explore a natural method of defining global semantics for interacting rules and shapes, based on a semantics of rules and a semantics of shapes. We apply it to the stable model semantics for rules and three different semantics for shapes - supported models, least fixed point, and greatest fixed point - and show that in all three cases validation is NP-complete in data complexity and NExp-Time-complete in combined complexity. We also propose syntactic restrictions and an abstract semantic notion of stratification for interacting rules and shapes that ensures PTime validation.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.11856v1",
+        "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+        "url": "https://arxiv.org/abs/2612.11856v1",
+        "authors": [
+          "Geunbin Yu",
+          "Inho Choi"
+        ],
+        "published": "2026-12-07",
+        "summary": "Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under fixed-length output truncation, and silent capability regression. We present PESCO-RSI, a constitutional multi-order recursive self-improvement architecture separating an immutable SHA-256-pinned verification kernel (Ring 0) from mutable task policies (Order 1), evolutionary proposer archives and multi-file code-patch synthesizers (Order 2), and telemetry-driven meta-optimizers (Order 3). Candidate promotions are governed by a single-exposure holdout ledger, dual predictable Online Newton Step betting martingales, SAFFRON online FDR control, an asymmetric regression-to-rescue bound, and seven fail-closed kill-switches. In Lean 4 theorem proving, Order-1 evolution promotes five consecutive sealed generations (v34-v38) with zero anchor regressions. At Order 2, an archive with compositional AST predicate synthesis achieves 5/5 Ring 0 promotions on unseen cohorts at budget parity ($K=27$, $+0.1832$ mean utility gain, $0/48$ anchor regressions), while a hybrid two-tier router verifies multi-file Python patches in isolated detached worktrees. At Order 3, meta-optimizer evolution at outer-loop parity ($R_{\\mathrm{outer}}=3$) yields $+0.0054$ held-out gain with lower policy complexity ($5 \\to 4$), and verifier-grounded curriculum co-evolution lifts unseen algorithmic solve rate from $41.67\\%$ to $100.00\\%$ ($p = 4.4 \\times 10^{-5}$). On paired 4B language model traces ($n=64$), the control plane intercepts a $+14.06$ pp truncation illusion concealing a $-24.62$ pp completed-response drop.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.10793v1",
+        "title": "Reachability in Binary 3-VASS: Singly Exponential Witnesses and PSPACE-Completeness",
+        "url": "https://arxiv.org/abs/2612.10793v1",
+        "authors": [
+          "Xukun Wang",
+          "Hu Tan"
+        ],
+        "published": "2026-12-07",
+        "summary": "Four counters can force doubly exponential shortest runs in a vector addition system with states. We prove that every reachable three-counter instance of total binary length $n$ admits a run of at most $2^{\\mathrm{poly}(n)}$ steps. This improves the previous doubly exponential upper bound and, together with known PSPACE-hardness, establishes PSPACE-completeness. The main step is to bound all crossings between strongly connected components on a single run along any prescribed feasible route. Every counter value at a crossing is bounded by $1+B$ times a singly exponential function of the system's binary size, where $B$ is the largest endpoint coordinate. The known length bound within each component then completes the proof.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "hf:2612.13303",
+        "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+        "url": "https://huggingface.co/papers/2612.13303",
+        "authors": [
+          "Zhou Ziheng",
+          "Demetri Terzopoulos",
+          "Ying Nian Wu"
+        ],
+        "published": "2026-12-08",
+        "summary": "Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit together, while still being able to follow any step correctly when they need to. Our starting point is that understanding is compression for a particular reader. Writing this as a rate distortion problem, we identify four choices that must be made before any compression counts as an explanation: in what language, for which reader, at what level of detail, and how much at a time. We set the reader to be a mathematics graduate student, simulated by AI models when we test the explanations, and compress the proof twice. The first compression breaks it into digestible units, the Proof Breakdown: 113 theorems, each summed up in one paragraph from which a model can rebuild its proof, and each written out in full and checked by rebuilding it in Lean. The second, built on the first, is global, the Proof Roadmap: seven boxes that walk through the whole argument at a glance, explain the steps no one would guess, and link each box to the theorems behind it. Along the way, the Lean check found 32 minor issues in the original's names and documentation, none of them a logical error that affect correctness.",
+        "source": "Hugging Face",
+        "pillar": "architecture"
+      },
+      {
+        "id": "hf:2612.11172",
+        "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+        "url": "https://huggingface.co/papers/2612.11172",
+        "authors": [
+          "Hen Davidov",
+          "Bat-Sheva Einbinder",
+          "Yarin Gal",
+          "Yaniv Romano",
+          "Yee Whye Teh",
+          "Patrick Rebeschini"
+        ],
+        "published": "2026-12-07",
+        "summary": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. Given such a criterion, we seek to take a capable, trained LLM and tune it to increase its rate of successful responses. Raising this rate requires changing the responses that would fail. Changing a response that would succeed is, in contrast, an unnecessary intervention: it cannot raise the success rate, and it risks properties that the criterion does not measure. We formalize this tradeoff as raising the success probability while controlling the rate of unnecessary interventions, and derive Q-Filtered Decoding (QFD) from this formulation. At each step, QFD removes the candidate tokens whose probability of leading to a successful generation falls below a threshold. With these probabilities known exactly, QFD's threshold determines a lower bound on the probability that it leaves a successful generation of the base model unchanged. In practice, QFD estimates these probabilities for all candidate tokens at once with a single matrix applied to the model's final hidden state, adding at most 0.25% to its parameters and leaving the base model's weights frozen. QFD achieves a median throughput of 99.7% of the base model's. On nine task-model pairs covering mathematical reasoning, contextual faithfulness and harmful compliance, QFD at the largest intervention strength we evaluate raises the success rate by 0.02-0.21 while leaving 17-41% of the base model's successful generations unchanged. We compare it with the baselines that reach its success rate. On seven of the nine pairs, each of these baselines leaves less than 4% unchanged. On seven, QFD tuning overcorrects the least, for example by refusing the fewest safe requests.",
+        "source": "Hugging Face",
+        "pillar": "architecture"
+      }
+    ],
+    "education": [
+      {
+        "id": "http://arxiv.org/abs/2612.13623v1",
+        "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+        "url": "https://arxiv.org/abs/2612.13623v1",
+        "authors": [
+          "David Hartmann",
+          "Anna Ricarda Luther",
+          "LK Seiling",
+          "Dimitri Staufer",
+          "Manuel Tonneau",
+          "Jan Batzner"
+        ],
+        "published": "2026-12-08",
+        "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026 and researchers move to other instruments, we ask under which conditions published results can still be validated. We argue that a score must be identifiable (named at the version, checkpoint, or query date) and reproducible (obtainable again, or archived with its text) before its validity can be assessed. We test these conditions in three studies. First, a census of 8,215 papers with 21,729 instrument uses shows that only 11.3% of uses are identifiable and 6.8% also report the configuration needed to reproduce them; excluding in-house models, only 24% are identifiable. Second, rescoring 52 datasets with archived scores shows that proprietary instruments drift without having a version (Perspective's German scores fell by 0.32 since 2024) and that instruments hardly separate the constructs they claim to measure. Third, a survey of 177 authors shows that most recorded instrument versions but did not report them, only 37% can still reproduce their own measurements, 53% assume scores from the same instrument are comparable over time, and 23% knew of Perspective's shutdown. These findings inform ToxTrace, a reporting schema that links every score to its instrument, version or query date, configuration, and construct, and converts to existing evaluation metadata formats. We release 386 million scores on 17 million texts from 520 datasets in this schema. We discuss the results in light of AI evaluation validity, claims of measurement universality, and corporate power over evaluation infrastructure.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13616v1",
+        "title": "A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets",
+        "url": "https://arxiv.org/abs/2612.13616v1",
+        "authors": [
+          "Trusna Meher",
+          "Soyeon Kim",
+          "Mariat James Elizebeth",
+          "Siddartha Khastgir",
+          "Paul Jennings"
+        ],
+        "published": "2026-12-08",
+        "summary": "Remote humans in passenger-vehicle fleets perform safety-relevant functions that standards and regulations name and bound inconsistently. This paper derives a taxonomy of remote support functions by asking three questions of each documented situation in which a remote human is engaged: what the remote agent does, upon whom or what the behaviour acts, and by what means it reaches them. The questions are applied to an inventory of 38 such situations, of which 37 fall within the declared scope (human agents supporting a commercial passenger-fleet operation as it runs, through remote perception). The resulting taxonomy comprises i) five classes of remote support function (monitoring, advisory, coordination, fleet management and remote driving), ii) sub-classes within each class, formed by a stated principle, iii) seven boundary rules that decide which of two neighbouring classes a case belongs to, iv) an eleven-relation interaction layer recording how work passes between classes, and v) for each class, a name for the work and a name for the agent who performs it, assigned under naming rules declared in advance. Explicit distinctness, falsification, and scoping rules make the classification auditable and extensible. Illustrative applications show how qualifications, training, records and empirical reporting could be specified for each function.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13360v1",
+        "title": "Ambient Scribing as a Contrast Agent for Clinical Documentation",
+        "url": "https://arxiv.org/abs/2612.13360v1",
+        "authors": [
+          "Naren Akash",
+          "Ratna Kumar Natta",
+          "Shriti Raj",
+          "Mohit Jain",
+          "Gaurav Mojasia",
+          "Juhi Rais",
+          "Gnapika Chowdary",
+          "Krutali Khokhar",
+          "Prateek Pareek",
+          "Kinjal Saxena",
+          "Rakesh Kalapala",
+          "D. Nageshwar Reddy"
+        ],
+        "published": "2026-12-08",
+        "summary": "AI ambient scribes transcribe the conversation between physician and patient and generate a clinical note from it. Most studies of these systems come from the United States and Europe and focus on the generated note. We investigate how an ambient scribe becomes part of the clinical documentation process in a setting with high patient volumes, multilingual and code-mixed consultations, and partly handwritten records, conditions found in many hospitals in the Global South. We developed an ambient scribe supporting eleven Indian languages and deployed it for eighteen weeks in outpatient departments of two tertiary hospitals in India, where 134 physicians recorded 8,818 consultations. We analysed usage logs and interviewed fifteen physicians, examining their accounts thematically and through an inventory of the changes they made to their practice. Like a contrast agent in medical imaging, the scribe made visible parts of the documentation process that are otherwise hard to see. Because it captured only what was said aloud, it showed how much of the note came from other sources, including silent examinations, assistants, and records that patients carried. The scribe automated one part of this process, and physicians redistributed the remaining work across people and channels. It also added work of its own, such as waiting for, checking and restructuring the draft, and the meaning of code-mixed statements could change between the conversation and the note. Physicians changed what they said aloud, when they recorded and which consultations they used the scribe for, and many of those we interviewed narrowed their use or stopped. We discuss implications for designing and evaluating ambient scribes as one part of the documentation process, including support for sources beyond the conversation, visible provenance for each statement, and evaluations that account for the work the system adds.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13140v1",
+        "title": "Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research",
+        "url": "https://arxiv.org/abs/2612.13140v1",
+        "authors": [
+          "Meysam Alizadeh",
+          "Nils A. Herrmann",
+          "Mohsen Mosleh",
+          "Fabrizio Gilardi",
+          "Enkelejda Kasneci"
+        ],
+        "published": "2026-12-08",
+        "summary": "Researchers are beginning to delegate methodological decisions, not just coding, to AI agents, raising concerns that repeated use of the same agents could homogenize research. Prior work found an individual--collective reversal: single agent runs were more methodologically diverse than single human teams, but repeated runs were collectively less diverse. We test whether intervening at four methodological checkpoints (sampling, measurement, model specification, and the rule for drawing a conclusion) can reduce this collective gap. Interventions help when the choice is taken out of the agent's discretion. For Claude Code, random and assigned-team choice bring collective diversity into the human range, and individual runs still spread their choices more evenly than human teams, although their advantage in coverage disappears once specification counts or the coding of human analyses are matched; letting the agent choose, with or without deliberation, does not close the gap. For Codex, assigned-team and underexplored choice also reach the human range collectively, but individual runs narrow until their coverage matches that of a single human team. Separating option generation from selection, we find that Claude Code homogenizes mainly by repeatedly selecting the same alternatives, whereas Codex homogenizes mainly through methodological details it fills in after the high-level choice. Finally, when Opus 4.7 and GPT-5.5 run in a shared minimal scaffold, the individual--collective reversal persists, while the collective differences between Claude Code and Codex largely disappear, suggesting that the scaffold, not only the model, shapes methodological diversity.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13094v1",
+        "title": "Ideation Before Articulation: Generative AI, Gatekeeping, and Freedom of Expression",
+        "url": "https://arxiv.org/abs/2612.13094v1",
+        "authors": [
+          "Yifan He"
+        ],
+        "published": "2026-12-08",
+        "summary": "Philosophy Now will not publish articles \"improved by AI,\" even when the idea is the author's own. The rule confuses articulation with ideation: writing an idea up with having it. I argue that generative AI can change what gatekeepers may demand without any change in values, because a requirement's legitimacy depends on what its alternatives cost. A forum with power over a consequential assessment may refuse a contribution because of its form only when that form serves the forum's purpose. Form that serves only as a proxy must be dropped once an equally effective alternative that removes most of its burden is affordable. Polish, conventional form beyond what checking and coordination need, survived as such a proxy because reading unpolished work at volume was costly. Its cost falls hardest on writers such as non-native speakers, whatever their ideas are worth, and freedom of expression serves knowledge only if their ideas are judged. For forums that already check claims, AI can make the alternative affordable: accept non-standard writing and check the claims. Polish requirements there lose their old justification, and the gate can move from form to claims without any standard falling. For thinkers, AI lowers the bar, provided the helped text passes a fidelity test: the author holds what it says and can defend it. Where assessments matter, AI assistance as such is no ground for refusing an idea, outside three stated exceptions. A coda treats this paper, written with AI, as a case.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12857v1",
+        "title": "Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images",
+        "url": "https://arxiv.org/abs/2612.12857v1",
+        "authors": [
+          "Heeju Jeong",
+          "Hyeongjin Ahn",
+          "Eunil Park"
+        ],
+        "published": "2026-12-08",
+        "summary": "As artificial intelligence-oriented systems are increasingly used for privacy risk assessment and content moderation, a key challenge is whether they capture human-perceived privacy sensitivity beyond the visible identifiers. Existing privacy-aware approaches often focus on identifiability (e.g., faces or personal identifiers) while overlooking how location and behavioral context shape privacy judgments. To address this gap, we construct KoPSI (Korean Privacy Sensitivity Images), a dataset of 4,999 Korean social media images annotated for three ordinal dimensions (identifiability, location, and activity), along with information type labels and sharing allowance judgments. Our analysis shows that activity sensitivity has the strongest association with annotators' sharing allowance judgments, and that the three dimensions exhibit distinct distributional patterns that cannot be reduced to identifiability alone. We then evaluate whether vision-language, self-supervised, and scene-specialized models capture these dimensions under frozen-representation and fine-tuning settings. Identifiability is consistently predictable, but location sensitivity remains difficult across models and training conditions, revealing a gap between the visual cues captured by current models and the contextual privacy judgments made by annotators. These results suggest that privacy-aware AI systems should incorporate socially grounded contexts beyond visible identifiers.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12747v1",
+        "title": "AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence",
+        "url": "https://arxiv.org/abs/2612.12747v1",
+        "authors": [
+          "Jonas Witt",
+          "Neven Borak",
+          "Lorenzo Famiglini",
+          "Lev Petrov"
+        ],
+        "published": "2026-12-08",
+        "summary": "Evidence from patients' own words shows how a disease and its treatment affect daily life in ways that clinical records rarely capture. Recruited-panel interviews reach few patients, social media listening does not allow researchers to ask questions and structured patient platforms are built around predefined items. We describe a methodology for collecting longitudinal real-world data through on-demand interviews conducted by a large language model. Patients personalise an AI health companion by telling their story in their own language and receive educational content in return. A mechanism we call the Focus Graph keeps the interview state outside the model and decides what may be asked next and when the interview is complete. A retrospective phase captures the patient's history and a prospective phase follows the journey as new events occur. Narratives are de-identified and converted into a versioned log of events, each linked to the text it was extracted from and results are shared only as anonymised aggregates. Over sixty thousand patients and caregivers have used the platform across more than ten languages and more than twenty disease areas to date.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12534v1",
+        "title": "Reimagining National Entrance Examinations: A Technology-Based Architecture for Secure, Fair and Resilient Examinations",
+        "url": "https://arxiv.org/abs/2612.12534v1",
+        "authors": [
+          "Bijendra Nath Jain"
+        ],
+        "published": "2026-12-08",
+        "summary": "Large-scale national entrance examinations face two fundamental challenges: preventing advance leakage of examination papers and ensuring fairness across multiple examination sessions. This paper proposes a technology-based architecture that addresses these challenges through a fundamental departure from conventional secrecy-based examination systems. The proposed near-zero-secrecy architecture relies on a large, academically reviewed and psychometrically calibrated Question Bank, whose contents progressively become publicly accessible through regular practice examinations. AI-assisted question generation, verification and multilingual translation facilitate the creation and maintenance of the Question Bank. Controlled pilot examinations provide empirical response data for estimating question parameters using Item Response Theory (IRT). The paper develops a mathematical framework and algorithms for automated, randomised, just-in-time assembly of examination papers that satisfy prescribed academic requirements and exhibit comparable psychometric characteristics across sessions. Cryptographic safeguards and a distributed examination infrastructure support secure and resilient examination administration. Computational illustrations demonstrate the underlying mathematical framework and paper-assembly algorithms. The proposed architecture offers a means of substantially reducing dependence on secrecy while improving transparency and supporting fairness. Its adoption, however, requires extensive psychometric, computational, security and operational validation.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12527v1",
+        "title": "Accelerating night light from data centers reaches millions of residents",
+        "url": "https://arxiv.org/abs/2612.12527v1",
+        "authors": [
+          "Zhengyi Cui",
+          "Eleanor Xu",
+          "Yang Liu",
+          "Qian Xiao",
+          "Hao Feng",
+          "Yun Hang"
+        ],
+        "published": "2026-12-08",
+        "summary": "Artificial intelligence has accelerated data center construction and strained power grids and planning systems. However, the light that data center campuses add near residences is little studied, although night light has been linked to shorter sleep and other health effects. We assembled 621 data center campuses worldwide with satellite night radiance for 2014 to July 2026 and found that the radiance they added per year rose 2.6 times after ChatGPT's release in November 2022. We estimated from 520 planned campuses that new campuses would appear 9.3 times as often by 2028 as in December 2022 to July 2026. The campus light likely moved about 190,000 residents within 2 km from unlit to lit and raised the night radiance of about 4.3 million residents already lit by more than 5 nW cm$^{-2}$ sr$^{-1}$. Most residents moved from unlit to lit lived in rural or peri-urban areas, and campuses with less lit land around them moved a larger percentage of nearby residents from unlit to lit. If campuses could be sited at least 2 km from populated land, the number of residents with such a rise would fall by a median of 86%. Night light may be considered alongside power supply when new campuses are planned.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12447v1",
+        "title": "Budgeted Oversight of AI Pre-Visit Summaries of Wearable Data in Type 2 Diabetes",
+        "url": "https://arxiv.org/abs/2612.12447v1",
+        "authors": [
+          "Melvin Mokhtari"
+        ],
+        "published": "2026-12-08",
+        "summary": "Wearables and continuous glucose monitors record how people with type 2 diabetes live between visits, yet family physicians rarely see these data. An AI system can turn 14 days of glucose, activity and sleep data into a one-page summary before each visit, but language models still make errors, and asking clinicians to verify every line adds the workload the summary is meant to remove. This paper proposes Oversight Budgeting, a process that treats the checking of AI output as clinical work with a fixed time budget. A Summary Evidence Label tags each statement as measured or interpreted, names data gaps and flags at most three statements for a one-tap answer. Software, nurses, clinicians and an AI steward share the remaining checks, and a monthly audit with a statistical decision rule can switch AI interpretation off. The paper reviews frameworks for digital transformation and AI adoption, plans a staged rollout in Ontario team-based primary care, and designs a randomized experiment with 210 clinicians and a cluster-randomized trial in 20 clinics to test whether the process keeps errors out of the record without adding clinician time.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12437v1",
+        "title": "UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice",
+        "url": "https://arxiv.org/abs/2612.12437v1",
+        "authors": [
+          "Norman Sadeh",
+          "Lorrie Cranor",
+          "Hana Habib",
+          "Tian Wang",
+          "Alexandra Li",
+          "Prahaldh Chandrahasan",
+          "Brooke Gong",
+          "Geetika Gopi",
+          "Anika Jain",
+          "Seo Young Ko",
+          "Ray Liu",
+          "Yash Maurya",
+          "Joanne Pon",
+          "Yanhao Qiu",
+          "Miguel Rivera-Lanas",
+          "Ziping Song"
+        ],
+        "published": "2026-12-08",
+        "summary": "Privacy regulations increasingly require notices and choices that are noticeable, usable, unambiguous, and free of deceptive design, yet existing privacy threat modeling frameworks offer limited guidance on evaluating them. We present UsersFirst, a user-centric threat modeling framework intended to supplement frameworks such as LINDDUN, the NIST Privacy Framework, and MITRE PANOPTIC. UsersFirst is organized around two phases. In the design phase, organizations identify the notices and choices they need to support based on regulatory requirements, corporate policies, and user expectations, and map them to touchpoints across the contexts in which users encounter a system. In the analysis phase, the resulting designs, or those of an existing system, are evaluated against a taxonomy of user-oriented threats in four categories: discovery and use, comprehension, appropriate choices, and manipulative elements. The framework lets organizations set their own risk thresholds and document their analysis and mitigations. An appendix defines each threat with evaluation questions and examples.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12436v1",
+        "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+        "url": "https://arxiv.org/abs/2612.12436v1",
+        "authors": [
+          "Qiang Yu",
+          "Chuanyi Liu"
+        ],
+        "published": "2026-12-08",
+        "summary": "Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning. Security rules prefilled by the server constrain the reasoning space, and fixed provenance questions guide the auditor in tracing the sources of the call arguments and trigger words before it outputs a four-level verdict. The auditor, Qwen3-8B fine-tuned with low-rank adaptation (LoRA), and a defense server together constitute SRGuard. On the seven AgentDojo and AgentDyn suites, against 11 baseline defenses, SRGuard reaches an ASR of 0.8% to 2.3% on AgentDojo and 1.1% to 3.5% on AgentDyn, where its Utility exceeds that of CaMeL, DRIFT and Progent. The reasoning-based guard StepGuard reaches 5.6%-22.6% and 14.2%-29.8%, respectively; compared with it, SRGuard keeps a similar Utility under attack on AgentDojo and trades a lower Utility on AgentDyn for this ASR reduction. Under five white-box adaptive attacks, its ASR is 1.7% to 3.3%.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12297v1",
+        "title": "Behavior-Informed Student Modeling in Programming Practice",
+        "url": "https://arxiv.org/abs/2612.12297v1",
+        "authors": [
+          "Griffin Pitts",
+          "Arjun Mamidala",
+          "Aum Pandya",
+          "Bita Akram"
+        ],
+        "published": "2026-12-08",
+        "summary": "Knowledge tracing typically models student learning from sequences of problems and correctness outcomes. In programming practice, these interaction sequences can be supplemented with behavioral information such as submission timing and compile errors. We investigate whether incorporating behavioral information can improve Deep Knowledge Tracing (DKT) models. We compare two representations of programming behavior: Attempt-Level Signals, which summarize students' progress on the current problem and recent activity, and Sequential Behavior Patterns, which capture recurring within-problem behaviors across multiple submissions. Using data from 912 CS1 students across two semesters, we evaluate how each representation affects DKT performance. Attempt-Level Signals produced the largest improvement in next-attempt prediction and generalized across semesters. Sequential Behavior Patterns produced smaller overall gains but were more informative for predicting students' first compilable problem submission, while Attempt-Level Signals were more useful for subsequent submissions. These findings suggest that behavioral representations are useful at distinct points in students' problem-solving, motivating further study of behavioral signals for modeling and support.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12036v1",
+        "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
+        "url": "https://arxiv.org/abs/2612.12036v1",
+        "authors": [
+          "Iman Reihanian",
+          "Yunfei Hou",
+          "Guoyuan Wu"
+        ],
+        "published": "2026-12-07",
+        "summary": "Large language models are entering transportation along a trajectory from human-facing interfaces toward operational decision support - a shift that changes the safety, latency, and governance requirements at each step. This narrative review deliberately re-centers the LLM-in-transportation conversation from the autonomous-vehicle research agenda onto the infrastructure-operator perspective: traffic-management workflows, signal operations, incident management, and freeway operations where public-sector accountability and fail-safe defaults - not vehicle perception or control - are the binding constraints. We propose a three-role taxonomy - Chatbot, Predictor, and Controller - organized by depth of operational coupling rather than by task domain, and argue that each role is governed by a distinct safety doctrine (epistemic, calibration, and operational safety, respectively) requiring different verification approaches. Across 66 reviewed studies, three structural tensions recur: probabilistic text generation against hard safety constraints; attention-based architectures against spatiotemporal physics; and benchmark accuracy against operational utility. Only two of the reviewed works report real-world deployment or operational case-study evidence (vs. purely simulation or benchmark settings). This evidence base motivates a calibrated readiness assessment by role: the Chatbot role is deployable now under epistemic-safety guardrails; the Controller role belongs in constrained pilot mode with operator-in-the-loop oversight; the Predictor role most needs continued methodological maturation before deployment. We close with an operationalized safety-doctrine framework, an evidence-gap audit, and a research agenda for deployable TSMO systems.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.12012v1",
+        "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+        "url": "https://arxiv.org/abs/2612.12012v1",
+        "authors": [
+          "Jonas R. Kunst",
+          "Daniel T. Schroeder",
+          "Mohammed K. A. Abdulzahra",
+          "David Agranovich",
+          "Dolores Albarracin",
+          "Sacha Altay",
+          "Lisa P. Argyle",
+          "Andrea Baronchelli",
+          "Joshua Becker",
+          "Battista Biggio",
+          "Sarah Birch",
+          "William J. Brady",
+          "Nadia M. Brashier",
+          "Kathleen M. Carley",
+          "Stefano Cresci",
+          "Renee DiResta",
+          "Ullrich K. H. Ecker",
+          "James Evans",
+          "Lisa K. Fazio",
+          "Faisal Feroz",
+          "Emilio Ferrara",
+          "David Garcia",
+          "Sandra González-Bailón",
+          "Philipp Hacker",
+          "Manoel Horta Ribeiro",
+          "Stephan Lewandowsky",
+          "Siwei Lyu",
+          "Ferran Martinez i Coma",
+          "Filippo Menczer",
+          "Brent Mittelstadt",
+          "Mohsen Mosleh",
+          "Septiaji Eko Nugroho",
+          "Chinasa T. Okolo",
+          "Lukasz Olejnik",
+          "Jürgen Pfeffer",
+          "Clara Pretus",
+          "Walter Quattrociocchi",
+          "Steve Rathje",
+          "Jon Roozenbeek",
+          "'Gbenga Sesan",
+          "Peter Stone",
+          "Benjamin Strick",
+          "Heidi Tworek",
+          "Risto Uuk",
+          "Jay J. Van Bavel",
+          "Onur Varol",
+          "Luisa Verdoliva",
+          "Claire Wardle",
+          "Rory White",
+          "Jillian C. York",
+          "Savvas Zannettou",
+          "Anton Gollwitzer"
+        ],
+        "published": "2026-12-07",
+        "summary": "Coordinated networks of AI agents that maintain persistent identities, adapt to human responses, and operate across platforms ('AI swarms') are now feasible, yet their effect on democracy is uncertain. Here, we report a Delphi study in which 63 experts across eight fields proposed threats, countermeasures, and opportunities; 47 rated the 105 statements and 44 re-rated those without consensus. Experts rated 29 of 41 threats as likely within two years, with likelihood unrelated to severity: false political narratives were rated most likely, and swayed elections most severe but least likely. None of the 39 countermeasures was rated both effective and feasible. Those rated most effective, such as platform liability and proof of personhood, were rated low in feasibility, for political more than technical reasons. Experts expect AI swarms to erode the information environment rather than decide elections, and closing the gap between effective and feasible countermeasures is primarily a governance problem.",
+        "source": "arXiv",
+        "pillar": "education"
+      }
+    ]
+  },
+  "editorial_brief": "_Brief could not be synthesized due to an API error._ (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}})",
+  "synthesis_metadata": {
+    "model": "none",
+    "generated_at": "2026-12-09T12:30:30.996766+00:00"
+  }
+}
