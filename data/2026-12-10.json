@@ -1,0 +1,384 @@
+{
+  "updated_at": "2026-12-10T12:31:20Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.15484v1",
+        "title": "Strong edge coloring of bipartite graphs with restricted Ore-degree",
+        "url": "https://arxiv.org/abs/2612.15484v1",
+        "authors": [
+          "Eshal Adnan",
+          "Runze Wang"
+        ],
+        "published": "2026-12-09",
+        "summary": "In a strong edge coloring, any two edges that are incident or joined by a third edge receive distinct colors. The Ore-degree of a graph is the maximum sum of the degrees of the endpoints of an edge. We conjecture that every bipartite graph of Ore-degree $θ$ admits a strong edge coloring with at most $\\lfloor\\frac{θ^2}{4}\\rfloor$ colors. We prove the conjecture fractionally and asymptotically; the asymptotic bound has an error term $O(θ^{7/4}\\sqrt{\\logθ})$. We adapt the column method of Luo, Yu, and Zhou by using the degrees of individual neighbors to bound the number of colors needed in each column. We also prove the conjecture for all $S_{1,1,3}$-free bipartite graphs and show that the bound is sharp.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15401v1",
+        "title": "Size-Ramsey for bounded-degree graphs via containers",
+        "url": "https://arxiv.org/abs/2612.15401v1",
+        "authors": [
+          "Marcelo Campos",
+          "Gabriel Dahia",
+          "João Pedro Marciano",
+          "Guilherme O. Mota"
+        ],
+        "published": "2026-12-09",
+        "summary": "For every fixed $Δ\\ge 3$ and $t \\ge 2$, we prove that the size-Ramsey number of any $n$-vertex graph $H$ with maximum degree $Δ$ satisfies $$\\hat{r}_t(H) \\le n^{2-2/Δ+O(Δ^{-2})}.$$ This result extends the previous bound of $n^{3/2+o(1)}$ for $Δ= 3$ from two to any fixed number of colours, and improves the best known exponent for any $Δ\\ge 4$. Our method, which is based on a recent container lemma of Campos and Cheng, also establishes that if $p \\ge C N^{-2/(Δ+2)}$ and $N \\ge Cn$ for a constant $C > 0$, then with high probability every $t$-colouring of the edges of $G(N, p)$ has a colour class which contains every $n$-vertex graph with maximum degree $Δ$. This is tight up to a constant factor, and resolves a conjecture of Conlon.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15325v1",
+        "title": "Articulation-Based and Hybrid Algorithms for Enumerating Minimal s-t Cuts in Undirected Networks",
+        "url": "https://arxiv.org/abs/2612.15325v1",
+        "authors": [
+          "Majid Forghani-elahabad",
+          "Mohammad K. Fallah",
+          "Min Xie"
+        ],
+        "published": "2026-12-09",
+        "summary": "When several links in a network fail, a minimum cut gives the smallest number of failures that can disconnect two terminals. It does not tell us which other combinations also cause disconnection or whether two protection options with the same minimum cut size leave different numbers of outage scenarios. The family of minimal cuts answers these questions, but it can be exponentially large. We propose two algorithms to enumerate all minimal cuts between a source and a sink in an undirected network. The articulation-based algorithm (ABA) classifies the candidate vertices of the current sink shore in one depth-first search. The Hybrid algorithm instead tests the candidates individually when the candidate set is small. Both algorithms use the same branching rule to enumerate each cut once. We establish their correctness and time complexity and calibrate the Hybrid threshold separately from the final comparison. On 192 random instances, ABA and Hybrid-2 achieved geometric-mean speedups of 1.128 and 1.145 over the 2020 algorithm. The corresponding speedups on the 30 SNDlib instances completed by all three methods were 1.897 and 1.911. Both proposed methods also completed the six remaining SNDlib instances, for which the 2020 algorithm reached the two-hour limit. In a case study on the SNDlib GEANT topology, three single-link protection options increased the minimum cut size from five to six, but left between eight and sixteen distinct six-link outages that disconnect the selected terminal pair.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15316v1",
+        "title": "Entanglement-assisted Shannon capacity can be smaller than the Lovász theta function",
+        "url": "https://arxiv.org/abs/2612.15316v1",
+        "authors": [
+          "Yinan Li"
+        ],
+        "published": "2026-12-09",
+        "summary": "Whether the entanglement-assisted Shannon capacity $Θ_*(G)$ of every graph $G$ equals its Lovász theta function $\\vartheta(G)$ has been a long-standing open problem in quantum zero-error information theory. We resolve this problem in the negative by introducing a new upper bound $O(G)$ on $Θ_*(G)$. Using Hermitian fitting matrices, we upper bound $O(G)$ on the McLaughlin graph and on the point graphs of the classical generalized quadrangles $Q^-(5,q)$ for prime powers $q\\geq 3$, proving that $Θ_*(G)\\leq O(G)<\\vartheta(G)$ for all of these graphs. As consequences, $Θ_*$ is strictly supermultiplicative under the strong product, and $O$ is incomparable with $\\vartheta$. We also show that replacing the trace norm in $O(G)$ by matrix rank recovers the complex fractional Haemers bound, while replacing it by the $p$th power of the Schatten $p$-norm ($1\\leq p<\\infty$) yields a family $O_p(G)$ containing uncountably many distinct upper bounds on $Θ_*(G)$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15288v1",
+        "title": "On the Number of Integer Points near Curves",
+        "url": "https://arxiv.org/abs/2612.15288v1",
+        "authors": [
+          "Mingfeng Chen",
+          "Rajula Srivastava",
+          "Niclas Technau"
+        ],
+        "published": "2026-12-09",
+        "summary": "Let $q\\geq 1$ be a large integer, $δ\\in (0,1)$ be small, and let $\\mathcal{M}$ be a sufficiently smooth, nondegenerate curve in $\\mathbb{R}^n$. In this paper, we establish upper bounds for the number of integer points $\\mathbf{a}\\in\\mathbb{Z}^n$ within a distance of $δ$ near a \\emph{fixed} $q$-dilate of $\\mathcal{M}$. The result is sharp up to endpoints in dimensions $n\\geq 6$ and improves the previous estimate of Hickman and the second author in dimensions $n\\geq 4$. Our proof builds on the Fourier analytic approach of that work. The new ingredient is an estimate for rational points near a nested family of surfaces of intermediate dimensions, which replaces the volume-based counting estimates in the previous argument. As a corollary, by summing over denominators $q\\in [1, Q]$, we obtain a substantially simpler proof of sharp upper bounds for the number of rational points near curves in $\\mathbb{R}^n$ for $n\\geq 6$, recently obtained in \\cite{gan2026sharp} using wave packet methods in dimensions $n\\geq 4$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15262v1",
+        "title": "Coupling nearby heights in the sixth moment of the Riemann zeta function",
+        "url": "https://arxiv.org/abs/2612.15262v1",
+        "authors": [
+          "Qihang Wang"
+        ],
+        "published": "2026-12-09",
+        "summary": "Conrey and Ghosh conjectured that the sixth moment of the Riemann zeta function on the critical line, divided by $a_3T(\\log T)^9/9!$, tends to $42$, where $a_3$ is the arithmetic factor. We prove unconditionally that the lower limit exceeds $41.7623$, improving the previous bound of $41.6609$. We couple the values of Hardy's function at ten heights separated by multiples of $1/\\log T$. On fixed dyadic scales below a sequence of heights realizing the lower limit, these shifts change the normalized, smoothly weighted sixth moments by $o(1)$. A polynomial identity expresses the sum of the ten sixth powers as a sum of squares of mixed cubics. Projecting these cubics onto a common space of Dirichlet polynomials recovers nearly $30\\%$ of the gap between the one-height bound on the same test region and the conjectured constant $42$. For this region we also prove an upper bound of $41.9342$ for the projection obtained from any finite set of heights.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15256v1",
+        "title": "Gaussian evaluations, Newton polygons and arithmetic",
+        "url": "https://arxiv.org/abs/2612.15256v1",
+        "authors": [
+          "Abhipsa Bhattacharjee"
+        ],
+        "published": "2026-12-09",
+        "summary": "If $f=gh$ in $\\mathbb{Z}[x]$, then $g(i)h(i)=f(i)$ in $\\mathbb{Z}[i]$, so the factors of $f$ are constrained by the divisors of $f(i)$. We turn this observation into three kinds of results: exact finite factor tests in low degree; norm criteria, including a refinement that uses the derivative $f'(i)$; and a bound for the number of irreducible factors coming from a residual polynomial at a Gaussian prime. We then treat polynomials $F=AΦ^m+p^k$ with $A,Φ$ monic, $Φ$ irreducible modulo $p$, $\\overline A$ coprime to $\\overlineΦ$, and $\\gcd(m,k)=1$. If such an $F$ is reducible, it has a monic factor $C$ with $1\\le°C\\le°A$ and $|\\operatorname{Res}(C,Φ)|=1$. For $Φ=x^2+1$ this gives a finite test, and a complete classification when $A$ is quadratic. For the family $x(x^2+1)^m+p^k$ we prove irreducibility criteria, compute the index $[\\mathcal{O}_K:\\mathbb{Z}[α]]$ exactly when $p\\equiv3\\pmod 4$ and $\\gcd(m,k)=1$, and describe the ideal classes of the primes above $p$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15250v1",
+        "title": "Chromatic Number of Graphs Excluding a Subdivision of a Complete Graph",
+        "url": "https://arxiv.org/abs/2612.15250v1",
+        "authors": [
+          "Chun-Hung Liu",
+          "Jason Luo"
+        ],
+        "published": "2026-12-09",
+        "summary": "Hajós in the 1940s conjectured that every graph with no subdivision of $K_t$ is properly $(t-1)$-colorable. Erdős and Fajtlowicz disproved this conjecture by showing that some graph with no subdivision of $K_t$ requires $Ω(t^2/\\log t)$ colors. In this paper we prove the matching upper bound by showing that every graph with no subdivision of $K_t$ is $O(t^2/\\log t)$-colorable. It improves the $O(t^2)$ upper bound of Bollobás and Thomason and of Komlós and Szemerédi and confirms a conjecture of Fox, Lee and Sudakov.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15225v1",
+        "title": "Boxicity, degeneracy, and maximum degree",
+        "url": "https://arxiv.org/abs/2612.15225v1",
+        "authors": [
+          "Atrayee Majumder",
+          "Rogers Mathew"
+        ],
+        "published": "2026-12-09",
+        "summary": "The boxicity of a graph is the smallest integer $d$ such that it is the intersection graph of axis-parallel $d$-dimensional boxes. We prove that a graph with degeneracy $k$ and maximum degree $Δ$ has boxicity $O(k\\logΔ)$. This refines the sharp $O(Δ\\logΔ)$ upper bound in Groenland, Montgomery, Nenadov, and Sauermann [arXiv, 2026], whose work settled the corresponding poset-dimension problem four decades after the work of Füredi and Kahn [Order, 1986].",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15223v1",
+        "title": "A new way to compute values of the Kostant partition function",
+        "url": "https://arxiv.org/abs/2612.15223v1",
+        "authors": [
+          "Joel B. Lewis",
+          "Alejandro H. Morales"
+        ],
+        "published": "2026-12-09",
+        "summary": "The Kostant vector partition function is an important quantity that appears in the representation theory of finite-dimensional Lie algebras, as well as in algebraic and geometric combinatorics. Its values are difficult to compute in practice. We take advantage of a symmetry in a recursive expression for the Kostant partition function values to give a more efficient algorithm to compute it in various regimes. In particular, we extend by several terms the sequence of counts of Tesler matrices by size and the sequence of Ehrhart polynomials of the Chan--Robbins--Yuen polytopes, among other interesting sequences.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15215v1",
+        "title": "Bernhard Riemann, the Imprecise Probabilist",
+        "url": "https://arxiv.org/abs/2612.15215v1",
+        "authors": [
+          "Michele Caprio"
+        ],
+        "published": "2026-12-09",
+        "summary": "In the spirit of Broughan's work, we establish a new equivalent formulation of the Riemann Hypothesis within the theory of imprecise probabilities. We construct a statistical experiment in which the aim is to estimate the probability of success under a different input distribution from the one used to collect the observations, given a convex set of plausible population distributions, called a credal set. We know neither which of these distributions describes the population, nor the response function governing the probability of success; nevertheless, a single procedure can estimate this probability with arbitrarily small expected absolute error, for each distribution in the credal set. For any prescribed accuracy, a common sample size suffices for all admissible response functions, although it may vary across the credal set. This guarantee can be extended uniformly across the entire credal set if and only if the Riemann Hypothesis holds. For more general families of population distributions, we characterise when such uniform guarantees are possible and determine exactly how much estimation error, if any, remains unavoidable even with arbitrarily many observations. The equivalence and its principal supporting results are formally verified in Lean, without additional mathematical axioms.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15212v1",
+        "title": "A quadratic lower bound for lattice sets not determined by their X-rays",
+        "url": "https://arxiv.org/abs/2612.15212v1",
+        "authors": [
+          "Andreas Alpers"
+        ],
+        "published": "2026-12-09",
+        "summary": "Let $ψ_{\\Z^d}(m)$, for $m\\ge d\\ge2$, denote the least number $n$ for which there exist two distinct $n$-point sets in $\\Z^d$ with the same X-rays in $m$ distinct directions spanning $\\R^d$. We show that $ψ_{\\Z^d}(m)\\ge m^2/9-O(m\\log m)$, with an absolute implied constant. As a corollary, we establish the first sublinear bound in the lattice setting on the number of directions sufficient for uniqueness, improving the classical theorem of Rényi (1952), extended to higher dimensions by Heppes (1956): for every $\\varepsilon>0$ and all sufficiently large~$n$, any $n$-point set in $\\Z^d$ is uniquely determined among finite lattice sets by its X-rays in any $\\lceil(3+\\varepsilon)\\sqrt n\\rceil$ distinct directions. The proof relies on a $2$-adic estimate for the ranks of catalecticant matrices. The quadratic lower bound also extends to the support sizes of nonzero finitely supported complex-valued functions with vanishing line sums.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15186v1",
+        "title": "Regular Bonnet-Myers sharp graphs are self-centered",
+        "url": "https://arxiv.org/abs/2612.15186v1",
+        "authors": [
+          "Yanlong Ding",
+          "Shiping Liu",
+          "Chiyu Zhou"
+        ],
+        "published": "2026-12-09",
+        "summary": "We prove that every finite connected regular Bonnet--Myers sharp simple graph is self-centered. Consequently, the classification of regular self-centered Bonnet--Myers sharp graphs due to Cushing, Kamtue, Koolen, Liu, Münch and Peyerimhoff (Adv. Math. 2020), applies without the self-centeredness assumption. Our proof is based on an analysis of the local geometry in the equality case of M{ü}nch and Wojciechowski's Laplacian comparison theorem.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15157v1",
+        "title": "A short proof of polynomial growth under nonnegative Ollivier--Ricci curvature",
+        "url": "https://arxiv.org/abs/2612.15157v1",
+        "authors": [
+          "Yanlong Ding",
+          "Shiping Liu",
+          "Chiyu Zhou"
+        ],
+        "published": "2026-12-09",
+        "summary": "We consider a weakly reversible Markov chain whose positive off-diagonal transition probabilities are bounded away from zero. We prove that such a chain has polynomial growth with respect to counting measure whenever it has nonnegative Ollivier-Ricci curvature. Our short proof relies on estimates for the Laplacian of the distance function to a sphere.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15150v1",
+        "title": "A proof of Wegner's conjecture for sufficiently large maximum degree",
+        "url": "https://arxiv.org/abs/2612.15150v1",
+        "authors": [
+          "Yuxuan Lu",
+          "Guanghui Wang"
+        ],
+        "published": "2026-12-09",
+        "summary": "The square $G^2$ of a graph $G$ is the graph on $V(G)$ in which two distinct vertices are adjacent if and only if their distance in $G$ is at most two. Wegner conjectured that every planar graph $G$ of maximum degree $Δ\\ge 8$ satisfies $χ(G^2)\\le\\lfloor 3Δ/2\\rfloor+1$. We prove this for sufficiently large $Δ$.",
+        "source": "arXiv",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.15368v1",
+        "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+        "url": "https://arxiv.org/abs/2612.15368v1",
+        "authors": [
+          "Lin Yao"
+        ],
+        "published": "2026-12-09",
+        "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repository builds (17.24M declarations and 164.3M proof-premise records). We construct frozen whole-paper splits (train, val, test, and live-audited open_conjectures) with full provenance, domain, hop-depth, difficulty, and uniform sorry/axiom taint tags, releasing both a strictly leak-free training graph and a complete research graph. Over this hypergraph, we study controlled topological dependency-cone supervised fine-tuning on Qwen3-8B under a four-stage canonical Lean 4 kernel and declaration-signature verification gate, demonstrating substantial multi-hop composition gains over flat supervision without degrading bare no-premise proving, alongside a leak-free interactive hypergraph tool interface for active lemma extraction.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15324v1",
+        "title": "LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4",
+        "url": "https://arxiv.org/abs/2612.15324v1",
+        "authors": [
+          "Nelson Higuera Ruiz"
+        ],
+        "published": "2026-12-09",
+        "summary": "We present LeanASP, a self-contained formalisation of the stable-model semantics of Answer Set Programming in Lean 4, using only standard library and containing no sorry. Every definition in the is executable, and every semantics in the chain -- reduct, completion, formulas, here-and-there, extensions -- is proved to agree with the Gelfond-Lifschitz in minimality form, Fages' tightness theorem, Lin-Zhao its proper loop form, Pearce's equilibrium characterisation, equivalence as here-and-there equivalence (Lifschitz-Pearce-Valverde), and Lifschitz-Turner splitting theorem. Because the definitions compute, development doubles as an ASP solver: it enumerates answer sets, exports clingo syntax, propagates through the well-founded window, and its output cross-checked element-by-element against clingo on a suite of worked and puzzles.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15219v1",
+        "title": "Diffo: Differential Auditing of Formalizations of Code",
+        "url": "https://arxiv.org/abs/2612.15219v1",
+        "authors": [
+          "Yifeng He",
+          "Yinzhe Zhao",
+          "Hao Chen"
+        ],
+        "published": "2026-12-09",
+        "summary": "Developers and coding agents increasingly label existing software \"verified in Lean\" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet \"verified in Lean\" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original program. We formulate this transfer problem: a theorem about a model transfers to the original at an input if its statement holds of the original's outcome there. We give three conditions under which proved theorems rule out a discrepancy between the model and the original, derive five exhaustive, minimal reasons why proved theorems and a discrepancy can coexist (mechanized in Lean), and characterize what proofs, translators, and tests establish. We survey 279 public Lean repositories that formalize software and find that only 20 (7.2%) run the original and an executable model on shared inputs. Existing checks fail outside the inputs or definitions their authors chose. We present Diffo, which audits a finished formalization of an original in any language by pairing every executable Lean definition (including every copy) with its counterpart, validating test harnesses against silent agreement, running property-based differential testing, and classifying discrepancies against proved theorems. Across 34 public Lean models, Diffo finds 148 distinct errors in 19 repositories (138 in models and 10 across six originals, spanning all five reasons). We reported 144 of them, and maintainers have fixed 37 and confirmed six more so far.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.15085v1",
+        "title": "An Axiomatic Characterization of Risk in Markov Decision Processes",
+        "url": "https://arxiv.org/abs/2612.15085v1",
+        "authors": [
+          "Tabea Frisch",
+          "Nils Jansen",
+          "Krishnendu Chatterjee",
+          "Maximilian Weininger"
+        ],
+        "published": "2026-12-09",
+        "summary": "In Markov decision processes (MDPs), the standard goal is to determine a policy that minimizes the expected cost or maximizes the expected reward. Policies based on optimizing expectation are not risk-averse, calling for the use of risk measures. However, it is unclear which of the many available risk measures are suitable for MDPs, as they originate in financial risk management, behavioural economics, or decision theory. Hence, there is a need for a systematic, precise, and concise logical characterization of risk measures for MDPs. The choice of risk measure is usually justified by referring to axioms -- mathematical properties a risk measure should satisfy -- from its original field. Thus, we evaluate 21 axioms regarding their applicability to MDPs, show that 5 popular axioms from finance do not meaningfully transfer to sequential decision making, and classify each axiom as convincing, optional, or unsuitable. Further, we determine for 8 risk measures which of these 21 axioms they satisfy, compiling known results and providing rigorous proofs for combinations not covered by prior work. From this comprehensive axiomatic characterization, we derive actionable recommendations: Entropic risk is most suitable for MDPs, as it satisfies all convincing axioms. In contrast, the other risk measures should only be used when taking their axiomatic shortcomings into account, for example through multi-objective combinations.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.14855v1",
+        "title": "Lattice operations and negations on dual hesitant fuzzy sets and intuitionistic hesitant fuzzy sets",
+        "url": "https://arxiv.org/abs/2612.14855v1",
+        "authors": [
+          "Luis Merino",
+          "Gabriel Navarro",
+          "Carlos Salvatierra",
+          "Evangelina Santos"
+        ],
+        "published": "2026-12-09",
+        "summary": "Dual hesitant fuzzy sets provide a natural model to represent uncertainty by allowing several possible values for both membership and non-membership degrees. However, the usual operations defined on these sets do not generate a lattice structure, which limits their algebraic treatment and may lead to undesirable behaviour in practical applications. In this paper, we address this problem by embedding dual hesitant fuzzy sets into a larger lattice, namely intuitionistic hesitant fuzzy sets. This approach allows us to define operations on dual hesitant fuzzy sets by restriction from the extended structure, ensuring that the resulting operations are well defined and compatible with their defining constraints. The construction is carried out over an arbitrary bounded lattice and is related to the lattice of intervals of the underlying structure. When restricted to the hesitant case, it provides a natural setting in which different fuzzy models can be compared and handled simultaneously within a single framework. This also allows negations on the unit interval to be extended to intuitionistic hesitant fuzzy sets and subsequently restricted to dual hesitant fuzzy sets.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.14839v1",
+        "title": "The Decision Problem in Fragments of Logic",
+        "url": "https://arxiv.org/abs/2612.14839v1",
+        "authors": [
+          "Emanuel Kieroński",
+          "Ian Pratt-Hartmann",
+          "Lidia Tendera"
+        ],
+        "published": "2026-12-09",
+        "summary": "The framework of possible-world semantics yields a natural translation from many systems of modal logic into first-order logic and its variants. The images of these translations can be extended in various ways without losing certain desirable model-theoretic and computational properties, first and foremost, the decidability of the satisfiability problem. This chapter surveys the resulting fragments of (mostly) first-order logic, with particular focus on computational questions.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.14818v1",
+        "title": "Step Recursion: Exact Oracle Degrees, Clock Capacity and Adaptive Query Lower Bounds",
+        "url": "https://arxiv.org/abs/2612.14818v1",
+        "authors": [
+          "Kirill Osipov"
+        ],
+        "published": "2026-12-09",
+        "summary": "We characterize oracle-sensitive degree in bounded step recursion along arbitrary strict descents. For each block of a uniformly source-definable symmetric Boolean aggregation with nonempty active budget set, the minimum deterministic degree equals dependent orbit-cover rank, clock-tree capacity and single-clock growth rank: the least $e$ such that $D_ρ(B)^k=O(D_ρ(C(B))^e)$ on active budgets for a legal oracle-free unary clock $C$ whose depth dominates $D_ρ(B)$. Nonadaptive sources attain all block minima simultaneously. Polynomial-time computable descents realize every positive deterministic-randomized degree pair $(a,b)$ with $1\\le b\\le a\\le k$. Even identical depth maps, active orbits and full maximum-depth reach profiles determine neither degree. Probabilistic clock capacities bracket randomized degree, with an exact degree-at-most-one characterization. Arbitrary Turing degrees coexist with common reach data and fixed symmetric degree spectra, yet the recursion algebras are pairwise incomparable. For predecessor descent, admissibility and equivalence of legal oracle-free unary Boolean sources are $Π^0_1$-complete; testing deterministic or bounded-error randomized degree at most fixed $0\\le d<k$ is $Σ^0_2$-complete. A scalar compiler connects the model to classical space complexity and characterizes degree-at-most-one transcript laws at a fixed space scale by boundedly many announced query blocks; exact first-one stopping at unbounded lengths requires degree two. Every deterministic adaptive branching program for exact majority on $N\\ge4$ bits with width at most $W$ through layer $\\lfloor N/4\\rfloor$ requires at least $N+\\lfloor N/(8W)\\rfloor$ worst-case queries, even with unrestricted later width. A scalar-interface extension gives $B^k+Ω_F(B^{k-1})$ queries for every fixed legal exact predecessor source $F$ computing majority on $k$-dimensional grids, $k\\ge2$.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.14168v1",
+        "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+        "url": "https://arxiv.org/abs/2612.14168v1",
+        "authors": [
+          "Tianle Liu",
+          "Zeyu Wang",
+          "Sihan Liu",
+          "Yiheng Duan",
+          "Chuan He",
+          "Liang Liu"
+        ],
+        "published": "2026-12-09",
+        "summary": "While custom TPU Pallas kernels are widely deployed to drive the performance of large-scale machine learning workloads, they are vulnerable to subtle defects in block tiling, output-block revisits, asynchronous Direct Memory Access (DMA) synchronization, or discrepancies with JAX references. We present LePallas, a Lean 4 formal verification framework that verifies TPU Pallas kernels against these defects directly on their Mosaic MLIR through two complementary workflows. First, for standalone execution safety, LePallas parses the lowered IR into an AST and proves, against a Lean 4 execution model of TPU grids, VMEM memory, and asynchronous DMA, that the kernel respects tiling and on-chip memory rules and that its DMA transfers are race-free. Second, for functional equivalence against a JAX reference, LePallas encodes the kernel's Mosaic MLIR and the reference program through two independent translators into a common Lean 4 value model, and proves that they agree functionally and numerically. For the execution safety workflow, across 202 open source TPU Pallas kernels supported, the framework certifies the reliability of 138 kernel implementations. Among the 64 kernels without LePallas's certification, 26 are confirmed to have violations. For the JAX equivalence workflow, across 240 open source TPU Pallas kernels supported, the framework certifies the reliability of 155 kernel implementations. Among the 85 kernels without LePallas's certification, 39 are confirmed to have violations.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.14054v1",
+        "title": "Nested Radicals and Corecursive Algebras",
+        "url": "https://arxiv.org/abs/2612.14054v1",
+        "authors": [
+          "Victoria Noquez",
+          "Lawrence S. Moss"
+        ],
+        "published": "2026-12-08",
+        "summary": "This paper continues work relating topics in continuous mathematics to topics in theoretical computer science. We are especially interested in connecting infinitely nested radical expressions, as in Ramanujan's celebrated identity, to the notion of a corecursive algebra for several basic set functors. The goal of the work is to see whether various nested radical expressions can be evaluated using corecursive algebras, or if new tools are needed. The basic idea is that a given expression canonically gives rise to a coalgebra on countably many variables and an algebra for a set functor. If that algebra is corecursive, then the solution of the system in it is usually the value of the expression. If it is not, then that is when new tools are needed. We find that in a few simple cases, corecursive algebras can indeed be used to evaluate nested radical expressions. However, in general they are not sufficient. This is the situation with Ramanujan's expression, for example. We show how an infinite nested expression gives rise to an approximating corecursive algebra and to an enate map. If the given nested expression has a sensible interpretation, we argue that the enate map provides a sequence whose limit will coincide with the smallest such interpretation, and it is equal to the intended value under hypotheses which we mention.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.14040v1",
+        "title": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
+        "url": "https://arxiv.org/abs/2612.14040v1",
+        "authors": [
+          "Alexander Steen"
+        ],
+        "published": "2026-12-08",
+        "summary": "An Isabelle/HOL formalization of the four propositional Input/Output logic operators is presented. The formalization additionally verifies and exports an executable reasoning procedure for unconstrained, constrained and preferred output, denoted IsaIOL. The development of the formalization exposed various flaws in previously published formal correctness arguments, and guided fixes to the implementation of the rio prover. A reusable and prover-independent benchmark collection consisting of five benchmark suites with 1,836 reasoning scenarios and 18,948 conjectures is presented. These benchmarks are used for comparing IsaIOL with rio and IOCondProver. The extracted engine is competitive on several benchmark families.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.14016v1",
+        "title": "Short Propositions with Long Proofs, or Short Types with Long Programs in Martin-Löf Type Theory",
+        "url": "https://arxiv.org/abs/2612.14016v1",
+        "authors": [
+          "Yoshihiro Maruyama",
+          "Kiyoshi Seya"
+        ],
+        "published": "2026-12-08",
+        "summary": "Are there propositions whose statements we can grasp but whose proofs all lie beyond our cognitive reach? We study a quantitative version of this question in intensional Martin-Löf type theory by comparing the source needed to state a problem, compute its answers, and certify them. For any total computable function $F$ and every sufficiently large bit budget $H$, we construct two provable propositions, each of length $O_F(\\log H)$. For the first, every exact program for the specified Boolean answers exceeds $\\max\\{H,F(H)\\}$ bits, as does every proof of the proposition. For the second, an exact program fits within $H$ bits, yet every proof still has more than $\\max\\{H,F(H)\\}$ bits. Even when such solutions are too long for us to read in full, AI systems may still be able to deal with the proofs and programs, and could help mathematicians and computer scientists explore the infinite space of proofs and programs beyond the finitude of human cognition.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13897v1",
+        "title": "Satisfiability of Word Equations with Length Constraints Is Undecidable",
+        "url": "https://arxiv.org/abs/2612.13897v1",
+        "authors": [
+          "Sankalp Gambhir"
+        ],
+        "published": "2026-12-08",
+        "summary": "We prove that satisfiability of a finite conjunction of word equations and length equalities is undecidable over the binary alphabet, with variables ranging over possibly empty words. We reduce from Diophantine satisfiability through existential Presburger arithmetic with divisibility extended with a binary scale predicate. We realize such a predicate with word equations and length equalities by encoding the lengths of words generated by repeatedly traversing a cycle in a Nielsen graph backwards. We implement the computable reduction and verify its satisfiability-preservation property in the Lean 4 proof assistant.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "hf:2612.14415",
+        "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+        "url": "https://huggingface.co/papers/2612.14415",
+        "authors": [
+          "Xingjian Zhang"
+        ],
+        "published": "2026-12-09",
+        "summary": "KV-cache eviction and prompt compression decide what a long-context model keeps by scoring tokens, chunks, or heads one at a time. Multi-hop questions break that assumption: the answer needs every link of an evidence chain. On MuSiQue, SnapKV keeps 90.5% of gold-evidence tokens across its caches yet answers at 14.3 F1: no cache holds a complete chain. ProofKV reads a document once into a reusable evidence index, composes evidence chains for each question with a small scorer, and prefills the decoder only over the chains that fit a KV-byte budget. On a held-out MuSiQue test (n=500), 46.0% of questions keep a complete gold chain at 512 tokens, against 27.0% when the same scorer ranks spans independently. On five structured-evidence QA tasks with two decoders and exact 128/256/512-token caps, ProofKV is the best compact method in every cell: +13.32 F1 over same-scorer independent ranking and +19.33 over LLMLingua-2 at identical token counts; the gains hold on a 14B decoder. Removing one link at equal bytes costs 10.6-15.6 F1 across MuSiQue, HotpotQA, and 2WikiMultiHopQA. Reusing the index across queries makes end-to-end serving 1.16-1.84x faster than full context.",
+        "source": "Hugging Face",
+        "pillar": "architecture"
+      }
+    ],
+    "education": []
+  },
+  "editorial_brief": "_Brief could not be synthesized due to an API error._ (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}})",
+  "synthesis_metadata": {
+    "model": "none",
+    "generated_at": "2026-12-10T12:31:21.748334+00:00"
+  }
+}
