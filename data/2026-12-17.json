@@ -1,0 +1,738 @@
+{
+  "updated_at": "2026-12-17T12:30:36Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.27199v1",
+        "title": "A rank on order-$4$ tensors and exponentially small density for subsets of $\\mathbb{Z}_4^n$ without 4-term progressions",
+        "url": "https://arxiv.org/abs/2612.27199v1",
+        "authors": [
+          "Thomas Karam"
+        ],
+        "published": "2026-12-16",
+        "summary": "We establish that if a subset $A$ of $\\mathbb{Z}_4^n$ contains no arithmetic progressions of length $4$ with pairwise distinct terms then $|A| \\le 3 e^{-n/200} 4^n$, overcoming the exponential barrier for this problem. The main auxiliary tool is a notion of rank on order-$4$ tensors defined by considering projections of that tensor. Here, this collection is chosen to satisfy a multilinear degree criterion, adjusted so that the indicator tensor of a progression-free subset of $\\mathbb{Z}_4^n$ simultaneously has rank no lower than the number of large mod-$2$ sections of $A$ and has rank at most $e^{-n/200} 2^n$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27190v1",
+        "title": "On the Erdős matching conjecture and its rainbow version",
+        "url": "https://arxiv.org/abs/2612.27190v1",
+        "authors": [
+          "Zhi Ling"
+        ],
+        "published": "2026-12-16",
+        "summary": "We prove the rainbow Erdős matching conjecture (REMC) whenever $k+t$ is sufficiently large. We show that there is an absolute constant $K$ such that for all integers $k,t\\ge2$ with $k+t\\ge K$ and all $n\\ge kt$, if $\\mathcal{F}_1,\\ldots,\\mathcal{F}_t\\subseteq\\binom{[n]}k$ have no rainbow matching, then $\\min_i|\\mathcal{F}_i|\\le\\max\\{\\binom{kt-1}k,\\binom nk-\\binom{n-t+1}k\\}$. We characterise all equality cases and, for $t\\ge3$, establish uniform linear stability of REMC. Taking all colours equal gives the Erdős matching conjecture with the same threshold. As a consequence, both conjectures hold for all but finitely many triples $(n,k,t)$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27179v1",
+        "title": "Clique Aggregation in Hereditary Graph Classes",
+        "url": "https://arxiv.org/abs/2612.27179v1",
+        "authors": [
+          "Romain Bourneuf",
+          "Alex Crane",
+          "Dylan McKellips",
+          "Blair D. Sullivan",
+          "Stéphan Thomassé"
+        ],
+        "published": "2026-12-16",
+        "summary": "The enumeration of all maximal cliques in a graph is a classic and well-studied algorithmic primitive, but any approach is inherently limited by the existence of graphs for which the number of maximal cliques is exponential. Recently, Alon et al. [VLDB 2026] proposed a relaxation called clique aggregation. For $\\varepsilon>0$, an $\\varepsilon$-aggregator for a graph $G$ is a collection of induced subgraphs, each of density at least $(1 - \\varepsilon)$, such that every clique of $G$ is contained in one of them. Alon et al. showed that every $n$-vertex graph admits an $\\varepsilon$-aggregator of size $n^{O_\\varepsilon(\\log n)}$, while quasi-polynomial size is necessary in general. We ask which graph classes are polynomially aggregating, meaning that for every $\\varepsilon>0$, their $n$-vertex graphs admit $\\varepsilon$-aggregators of size $n^{O_{\\varepsilon}(1)}$. We conjecture that every strict hereditary graph class has this property. Our main result establishes the analogous statement for biclique aggregation, where we cover all bicliques of a bipartite graph by dense induced bipartite subgraphs. We then build upon this result to show that every hereditary graph class of bounded VC-dimension is polynomially aggregating. We also show that hereditary graph classes with the strong Erdős-Hajnal property are polynomially aggregating, as are comparability graphs, their complements (co-comparability graphs), and $F$-free graphs for every forest $F$. Finally, the $n$-vertex graphs in any strict hereditary graph class admit $\\varepsilon$-aggregators of size $n^{O_{\\varepsilon}(\\log\\log n)}$. Most of our proofs yield polynomial-time constructions, and we also discuss some open algorithmic questions. Several results, including those for biclique aggregation and bounded VC-dimension, also extend to stronger notions of aggregation.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27174v1",
+        "title": "Directed 4-Cycle Decompositions of Eulerian Bipartite Tournaments",
+        "url": "https://arxiv.org/abs/2612.27174v1",
+        "authors": [
+          "Danni Li",
+          "Bin Wang"
+        ],
+        "published": "2026-12-16",
+        "summary": "Brualdi and Shen [\\emph{J. Combin. Theory Ser. B}, 2002] conjectured that every Eulerian bipartite tournament admits a decomposition into directed $4$-cycles. We establish this conjecture asymptotically by showing that every Eulerian orientation of $K_{m,n}$ contains a collection of pairwise arc-disjoint directed $4$-cycles covering all but $o(mn)$ arcs when $\\min\\{m,n\\}$ is sufficiently large. Moreover, we prove the conjecture for sufficiently unbalanced bipartite tournaments, namely, whenever $n\\ge 2m^7$. As a consequence of our asymptotic result, we show that for sufficiently large $n$, every Eulerian tournament on $n$ vertices admits a packing of directed $4$-cycles covering all but $o(n^2)$ arcs.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27169v1",
+        "title": "A proof of the Frankl--Tokushige product conjecture for $r$-cross-intersecting families of subspaces",
+        "url": "https://arxiv.org/abs/2612.27169v1",
+        "authors": [
+          "Jiang-Chao Wan",
+          "Yi Wang"
+        ],
+        "published": "2026-12-16",
+        "summary": "Let $V$ be an $n$-dimensional vector space over the finite field $\\mathbb F_q$. Write $\\G{V}{k}$ for the set of its $k$-dimensional subspaces and $\\G{n}{k}$ for its cardinality. Let $r\\ge3$ and $n>k_1\\ge\\cdots\\ge k_r\\ge1$. Families $\\F_i\\subseteq\\G{V}{k_i}$ $(1\\le i\\le r)$ are $r$-cross-intersecting if $\\bigcap_{i=1}^r F_i\\ne\\{0\\}$ for every $F_i\\in\\F_i, 1\\le i\\le r$. In this paper, we prove that if $(r-1)n\\ge rk_1$ and $\\mathcal{F}_1, \\mathcal{F}_2, \\ldots, \\mathcal{F}_r$ are $r$-cross-intersecting, then $$ \\prod_{i=1}^r|\\F_i|\\le\\prod_{i=1}^r\\G{n-1}{k_i-1}. $$ Equality holds if and only if there is a one-dimensional subspace $T\\le V$ such that $\\F_i=\\{F\\in\\G{V}{k_i}:T\\le F\\}$ for every $i$. Together with the two-family theorem of Suda and Tanaka, this settles the product conjecture of Frankl and Tokushige for $r$-cross-intersecting families of subspaces. When $k_1=\\cdots=k_r$, the two theorems also confirm a recent conjecture of Shimizu and Tokushige. Our proof uses singular value bounds for the inclusion and disjointness matrices and a sharp upper bound on the number of common transversals.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27163v1",
+        "title": "Sums of three and four squarefull numbers",
+        "url": "https://arxiv.org/abs/2612.27163v1",
+        "authors": [
+          "Christian Bernert",
+          "Yijie Diao"
+        ],
+        "published": "2026-12-16",
+        "summary": "We show that the number of primitive squarefull solutions $(x,y,z)$ to the equation $x+y+z=0$ with $|x|,|y|,|z| \\le B$ is asymptotic to $c_3B^{1/2}$ as $B \\to \\infty$, proving a conjecture of Browning and Van Valckenborgh. We obtain a similar result for sums of four squarefull numbers with non-square product.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27136v1",
+        "title": "An unconditional $5/12$ saving for Fourier coefficients of Siegel cusp forms of degree two",
+        "url": "https://arxiv.org/abs/2612.27136v1",
+        "authors": [
+          "Haowu Wang",
+          "Shaoyun Yi"
+        ],
+        "published": "2026-12-16",
+        "summary": "Let $F$ be a Siegel cusp form of integral weight $k$ for $\\mathrm{Sp}_4(\\mathbb{Z})$. For every positive definite half-integral matrix $T$ of order two, we prove that $a_F(T) \\ll_{F,\\varepsilon} μ(T)^{1/6} (\\det T)^{(k-1)/2+\\varepsilon}$, where $μ(T)$ is the minimum of the associated binary quadratic form. This improves Kohnen's 1992 uniform determinant saving from $13/36$ to $5/12$ for arbitrary content and discriminant. To obtain this saving, we establish the estimate $\\lVert φ_m \\rVert^2 \\ll_F m^{k-2/3} σ_0(m)^3$ for the Petersson norm of the $m$th Fourier-Jacobi coefficient, where $σ_0(m)$ is the number of divisors of $m$. Our approach is to average over neighborhoods of torsion points on elliptic curves and to use Hecke operators to bound the total contribution of the points of each order.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27129v1",
+        "title": "Mirrors of $q$-Painlevé surfaces and mock modularity",
+        "url": "https://arxiv.org/abs/2612.27129v1",
+        "authors": [
+          "Yuma Mizuno"
+        ],
+        "published": "2026-12-16",
+        "summary": "We consider a $q$-Painlevé surface (a rational surface $Y$ with a nef anticanonical nodal cycle $D$ satisfying $D^2=0$). We show that the genus-$0$ log Gromov--Witten generating series and the structure constants of the theta basis of the mirror algebra converge absolutely for every character $χ:\\operatorname{Pic}(Y)\\to\\mathbb{C}^\\times$ satisfying $0<|χ(D)|<1$. From this mirror algebra we construct a flat projective family with a smooth elliptic curve as boundary. After a suitable normalization, these series admit completions satisfying holomorphic anomaly equations and Jacobi transformation laws, and are weak mixed mock Jacobi forms.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27081v1",
+        "title": "Hypohamiltonian and hypotraceable graphs of arbitrarily high connectivity",
+        "url": "https://arxiv.org/abs/2612.27081v1",
+        "authors": [
+          "Jorik Jooken"
+        ],
+        "published": "2026-12-16",
+        "summary": "In 1978, Thomassen asked which integers occur as the connectivity or the minimum degree of a hypohamiltonian graph. We answer this question by showing that for every $k\\geq 3$ and every even $n\\geq 102k+140$ there exists a hypohamiltonian graph of order $n$ with connectivity and minimum degree $k$. For every $k\\geq 3$ we also construct hypotraceable graphs with connectivity and minimum degree $k$ of every sufficiently large even order, thereby answering a question of Zamfirescu. Together these two results settle a problem posed by Grünbaum in 1974 on the intersection of all longest cycles or all longest paths in graphs of high connectivity.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27071v1",
+        "title": "Maximum number of minimal covers of a family",
+        "url": "https://arxiv.org/abs/2612.27071v1",
+        "authors": [
+          "Yandong Bai",
+          "Haoyun Ge",
+          "Balázs Patkós",
+          "Wenston J. T. Zang"
+        ],
+        "published": "2026-12-16",
+        "summary": "The covering number and the number of minimal covers play an important role in intersection problems of set families. A set $C$ is a $(p,i)$-cover of a family $\\mathcal{F}$ if $|C|=p+i$ and $|F\\cap C|\\ge p$ for all $F\\in \\mathcal{F}$, and it is called \\textit{minimal} if for any proper subset $C'$ of $C$ there exists $F\\in \\mathcal{F}$ with $|C'\\cap F|<p$. In this paper, we introduce and address the following two quantities. For a family $\\mathcal{F}$, let $φ(\\mathcal{F},p,i)$ be number of minimal $(p,i)$-covers of $\\mathcal{F}$. Define $φ(k,p,i):=\\max\\{ φ(\\mathcal{F},p,i): \\mathcal{F} ~\\text{is $k$-uniform} \\}$ and $φ_{i+1}(k,p,i):=\\max\\{ φ(\\mathcal{F},p,i): \\mathcal{F} ~\\text{is $k$-uniform}, ~τ(\\mathcal{F})=i+1 \\}.$ By an old observation of Gyárfás $φ(k,1,i)=φ_{i+1}(k,1,i)=k^{i+1}$. We determine the following values of these functions: $φ(k,p,1)=φ_{2}(k,p,1)=\\binom{k+1}{p+1}$ for all $k\\ge p\\ge 2$, $\\liminf_{k}\\frac{φ(k,p,i)}{φ_{i+1}(k,p,i)}>1$ for every fixed $p,i\\ge 2$, $φ(k,2,2)=\\binom{k}{2}^2$. We also establish a connection between $φ_{i+1}(k,p,i)$ and the maximum sum $m(n,\\ell,k,p,i+1)$ of sizes of a pair of cross-$p$-intersecting families $\\mathcal{F}\\subseteq \\binom{[n]}{\\ell},\\mathcal{G}\\subseteq \\binom{[n]}{k}$ if $\\ell$ is large enough compared to $k$ and $\\mathcal{G}$ has covering number $i+1$. Our results allow us to determine $m(n,\\ell,k,p,2)$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27057v1",
+        "title": "$Σ^0_1-$Completeness of the Truncated $\\mathbb{Z}^d-$Moment Problem",
+        "url": "https://arxiv.org/abs/2612.27057v1",
+        "authors": [
+          "Luca Onnis",
+          "Maria Infusino"
+        ],
+        "published": "2026-12-16",
+        "summary": "For every $k\\geq1$, we construct an explicit reduction from the solvability of Diophantine equations in $k$ integer unknowns to the truncated $\\mathbb{Z}^{k+2}-$moment problem with rational data. More precisely, given a nonzero polynomial $p$ with integer coefficients and $k$ variables, we effectively construct a rational vector with unit zeroth moment belonging to the boundary of the $n-$truncated $\\mathbb{Z}^{k+2}-$moment cone for any truncation order $n\\geq4\\operatorname{deg}(p)+4$. Such a vector is $\\mathbb{Z}^{k+2}-$representable if and only if $p$ admits an integer zero. In particular, we prove that for every $d\\geq13$ and every sufficiently large fixed truncation order $n$, the $n-$truncated $\\mathbb{Z}^d-$moment problem with rational data is complete for the recursively enumerable sets under computable many-one reductions, even with the outputs restricted to such boundary data. In every dimension $d$ and at every positive truncation order $n$, we give an algorithm in the exact real arithmetic model that decides $\\mathbb{Z}^d$-representability for arbitrary real data except at the non-representable boundary points of the closed $n-$truncated $\\mathbb{Z}^d-$moment cone, where it does not terminate.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27052v1",
+        "title": "Two zero-sum subsequences of different forms over a finite abelian group",
+        "url": "https://arxiv.org/abs/2612.27052v1",
+        "authors": [
+          "Wenkai Yang",
+          "Yuanlin Li"
+        ],
+        "published": "2026-12-16",
+        "summary": "For a finite abelian group $G$, let $\\mathsf q'(G)$ denote the smallest integer $t$ such that every sequence over $G$ of length $t$ contains two nonempty zero-sum subsequences of different forms, and let $\\mathsf D(G)$ be the Davenport constant of $G$. Gao et al. proved that $\\mathsf q'(G)=\\mathsf q(G)$, where $\\mathsf q(G)$ is defined in terms of families of zero-sum sequences. For $G = H \\oplus C_m$ with $m = \\exp(G)$, we prove that $\\mathsf q(G)$ attains the upper bound $\\mathsf D(G) + m$ if and only if $\\mathsf D(G) = \\mathsf D(H) + m - 1$. We also establish criteria for $\\mathsf q(G)$ to attain the lower bound $\\mathsf D^*(G) + m$ and apply them to obtain $\\mathsf q(C_2^4 \\oplus C_{2n}) = 4n + 4$ for every integer $n \\ge 1$. For groups of exponent six, we derive an exact formula for $\\mathsf q(G)$ in terms of the Davenport constants of quotients of $G$ by cyclic subgroups. As an application, we determine $\\mathsf q(C_2^{52} \\oplus C_6) = 66$, which lies strictly between the established bounds $64$ and $70$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27040v1",
+        "title": "A Dichotomy for Sofic Approximations of Kazhdan Groups",
+        "url": "https://arxiv.org/abs/2612.27040v1",
+        "authors": [
+          "Jonas Pinke",
+          "Andreas Thom"
+        ],
+        "published": "2026-12-16",
+        "summary": "We prove a dichotomy for expander sofic approximations of finitely generated groups with property $(T)$. Every such approximation is label-preservingly approximately isomorphic to one whose terms are either bipartite expanders or absolute expanders, with a uniform spectral gap. If no character sends every generator to $-1$, only the absolute alternative is needed. We apply Kun's expander decomposition to the square graphs. In the absolute case we show that the entire square graph is an expander for all sufficiently large indices. In the bipartite case we extract a bipartite expander core, balance its two parts and complete the missing labels according to the bipartition. We deduce consequences for independence ratios and local-global convergence, and give a residually finite example exhibiting both alternatives.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27034v1",
+        "title": "A note on additive energy for squares in arithmetic progressions",
+        "url": "https://arxiv.org/abs/2612.27034v1",
+        "authors": [
+          "Adam Cushman",
+          "Jacob Glidewell"
+        ],
+        "published": "2026-12-16",
+        "summary": "We establish an additive energy estimate for squares in arithmetic progressions. As an immediate consequence, every arithmetic progression of length $N$ contains at most $O_ε(N^{\\frac{1}{2}+ε})$ squares. This gives a direct proof (without any $abc$ input) of Rudin's conjecture up to $N^ε$-losses.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27014v1",
+        "title": "Points of bounded height on a diagonal cubic bundle with seven terms",
+        "url": "https://arxiv.org/abs/2612.27014v1",
+        "authors": [
+          "Xiaodong Zhao"
+        ],
+        "published": "2026-12-16",
+        "summary": "We prove the Manin--Peyre conjecture for the open subset of $\\sum_{i=1}^7 x_i y_i^3=0$ in $\\mathbf P^6\\times\\mathbf P^6$ on which all coordinates are nonzero. For the anticanonical height defined by the maximum norms, the number of rational points of height at most $B$ is $C_{\\mathrm P}B\\log B+C_1B+O_\\varepsilon(B^{1-1/62+\\varepsilon})$. We identify Peyre's constant $C_{\\mathrm P}$ and express $C_1-C_{\\mathrm P}$ as an absolutely convergent integral.",
+        "source": "arXiv",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.27180v1",
+        "title": "Quasisymmetry Rigidity Theorem: From strong quasisymmetry to axisymmetry in toroidal magnetohydrostatic equilibria",
+        "url": "https://arxiv.org/abs/2612.27180v1",
+        "authors": [
+          "Li Hengyu",
+          "The University of Tokyo"
+        ],
+        "published": "2026-12-16",
+        "summary": "In its geometric form, the Garren-Boozer conjecture asks whether exact quasisymmetry forces a toroidal plasma equilibrium to be axisymmetric. We prove this implication for strong quasisymmetry in smooth magnetohydrostatic equilibria on a solid torus. The field is nowhere zero and the isotropic pressure is constant on flux surfaces. The global flux function is constant on the boundary and its critical set consists of a single interior curve with definite normal Hessian. We show that the magnetic axis is a circle and that the same equilibrium admits a Euclidean rotation as a quasisymmetry generator. The rotation may replace the original generator, with every flux surface preserved by a smooth monotone relabelling. We identify the axis from the field alone and propagate rotational symmetry from a circular axis to the boundary. To exclude noncircular axes we combine periodicity with differential and algebraic constraints on transverse expansions. The proof includes formal verification in Lean. For stellarator design, the result rules out a prescribed noncircular axis in this exact class. It supplies no quantitative lower bound on a symmetry defect.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27144v1",
+        "title": "Specifying and Verifying Properties of Numerical Schemes",
+        "url": "https://arxiv.org/abs/2612.27144v1",
+        "authors": [
+          "Aditya Rastogi"
+        ],
+        "published": "2026-12-16",
+        "summary": "We present a specification language for claims about numerical schemes. A claim template fixes the quantifiers, parameters and admissible inputs for a named property. Given an update formula, our checker uses exact rational arithmetic to verify or refute a claim and reports when it cannot decide. We consider a universal claim verified only if its domain is nonempty and the claim holds for every admissible input. Lean checks selected proofs. For the local-speed Rusanov flux on Burgers' equation, we prove that the largest Courant bound for componentwise monotonicity is 1/3. In a comparison with Z3 and cvc5, 428 of 486 generated cases agreed, one agreed only on a weaker statement and 57 were inconclusive. We evaluated the checker against 63 published claims under selected interpretations. The checker agreed with the sources in 56 cases and left four undecided. The three discrepancies concerned an unstated Courant bound, conflicting values of a strong stability preserving (SSP) coefficient and the choice of representation of a Runge-Kutta method.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26894v1",
+        "title": "Augmenting Model-Based Instantiation with Fast Enumeration",
+        "url": "https://arxiv.org/abs/2612.26894v1",
+        "authors": [
+          "Lydia Kondylidou",
+          "Andrew Reynolds",
+          "Jasmin Blanchette"
+        ],
+        "published": "2026-12-16",
+        "summary": "Satisfiability-modulo-theories solvers rely on various quantifier instantiation strategies to support first- and higher-order logic. We introduce MBQI-Enum, an approach that extends model-based quantifier instantiation (MBQI) with syntax-guided synthesis (SyGuS) techniques. Our approach targets first-order theories without well-established quantifier instantiation techniques and higher-order quantifiers that can benefit from instantiations with lambda-terms. By incorporating a SyGuS enumerator, our approach generates a broader set of candidate instantiations, including identity functions and terms containing uninterpreted symbols, thereby improving the effectiveness of MBQI.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26859v1",
+        "title": "Studying Mathematical Reasoning through the Gadget Game",
+        "url": "https://arxiv.org/abs/2612.26859v1",
+        "authors": [
+          "Jonas Bayer",
+          "Jacob Loader",
+          "Katherine M. Collins",
+          "Josephine Lee",
+          "Samuel Cheyette",
+          "Tracey Mills",
+          "Simon Frieder",
+          "Adrian Weller",
+          "Joshua B. Tenenbaum",
+          "W. T. Gowers"
+        ],
+        "published": "2026-12-16",
+        "summary": "Mathematicians regularly come up with multi-step solutions to difficult problems, formulating intermediate statements, deciding which ones to attempt to prove, and judging when to start, stop, or come back to a question. While critical to expert mathematical reasoning, such cognitive feats are not restricted to those with substantial mathematical training. What drives these and similar cognitive processes in people (and machines) across a broad range of mathematical experience? Studying mathematical reasoning is challenging, in part because of a lack of engaging yet controlled environments in which to do so. We introduce a new game -- the Gadget Game -- for this purpose. As a proof of concept, we show that any instance of the semigroup word problem can be encoded as a level, so the game can in principle express any formal statement. In practice, however, we create levels by manually translating mathematical statements; the resulting puzzles do not require in-depth mathematical knowledge and are often enjoyable to play. This makes the game suitable for large online studies with a broad range of participants and potentially serving as an engaging environment for people to develop their own reasoning capacities. Here, we introduce the Gadget Game framework and provide an initial glimpse into some human play behaviour through a think-aloud study with two experienced mathematics students. We believe the Gadget Game is a ripe domain for interesting research in mathematical reasoning across natural and artificial intelligence.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26832v1",
+        "title": "Almost linear neighborhood complexity in monadically dependent classes, via UDTFS",
+        "url": "https://arxiv.org/abs/2612.26832v1",
+        "authors": [
+          "Julien Duron",
+          "Nikolas Mählmann",
+          "Szymon Toruńczyk"
+        ],
+        "published": "2026-12-16",
+        "summary": "We give a short proof of the fact that monadically dependent graph classes have almost linear neighborhood complexity, reproving the result of Dreier, Mählmann, McCarty, Pilipczuk, and Toruńczyk (SODA 2027). Our proof uses the property of uniform definability of types over finite sets (UDTFS) from model theory.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26776v1",
+        "title": "Methods for Machine-Checked Time Complexity Applied to a Bisimulation Algorithm",
+        "url": "https://arxiv.org/abs/2612.26776v1",
+        "authors": [
+          "Emilia Huynen",
+          "Herman Geuvers",
+          "Jeroen J. A. Keiren"
+        ],
+        "published": "2026-12-16",
+        "summary": "Proof assistants like Rocq are increasingly used to prove time complexity of algorithms, in addition to their functional correctness. Most machine-checked time complexity proofs have been written for small fundamental algorithms like sorting and search tree operations. With few exceptions, these do not involve applied algorithms that depend on dozens of subroutines or data structures, where we need to automate and compose complexity lemmas. In the present paper we formalize asymptotic complexity (big-O) in Rocq for algorithms that depend on several parameters, and develop tactic-based methods for complexity proofs on top of it. The algorithms are written in a monadic style, using a time monad to account for the cost of computation steps. So, the original algorithm is ``lifted'' to a timed algorithm by annotating the code with ``costs''. The proof tactics allow us, for non-recursive code, to abstract away constants and stay at the level of big-O notation. Recursive functions are handled with the classical substitution method. For the non-recursive portions of an algorithm's call graph, which typically make up the majority of it, a proof can therefore stay entirely at the level of big-O; only at recursive definitions, where an exact cost is needed to make the induction go through, must one return to concrete constants. We demonstrate the methods on a complete implementation of the Kanellakis-Smolka partition-refinement algorithm for strong bisimulation equivalence on Mixed Kripke Structures. In Gallina (the Rocq programming language), this is an algorithm of a few hundred lines whose time-complexity proof comprises around sixty lemmas.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26503v1",
+        "title": "Satisfiability in Two-Variable Logic with Transitivity and Transitive Closure",
+        "url": "https://arxiv.org/abs/2612.26503v1",
+        "authors": [
+          "Jakub Michaliszyn"
+        ],
+        "published": "2026-12-16",
+        "summary": "We prove that satisfiability in two-variable first-order logic with one transitive relation is decidable in 2-EXPSPACE. We reduce satisfiability to the existence of a labelled linear order. Two relations on labels specify which comparisons are required and which are permitted. We show how to choose comparable witnesses while preserving the availability of incomparable ones, and check the resulting conditions in temporal logic over the reals. If formulas can refer both to a relation and to its exact reflexive transitive closure, satisfiability is undecidable.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26452v1",
+        "title": "When does an integrated system have a feedforward twin? Noise, size and the location of integration in integrated information theory",
+        "url": "https://arxiv.org/abs/2612.26452v1",
+        "authors": [
+          "José R. Portillo",
+          "Fernando Soler-Toscano"
+        ],
+        "published": "2026-12-16",
+        "summary": "Integrated information theory holds that what a system computes does not settle whether it is conscious: a recurrent, integrated system and a feedforward system with the same behaviour can differ in consciousness. The unfolding argument turns this into an objection. Both rely on functionally equivalent feedforward \"twins\". In the current version of the theory only noisy systems can be integrated, so the published twins, all deterministic, no longer separate integrated from non-integrated systems. We ask when a noisy integrated system has a twin of binary units, each possibly keeping its state, that follows it exactly, step by step, and how large it must be. Renaming the states is not enough: a reversible recurrent system whose units are all noisy has no twin of its own size. Adding units can be enough: a noisy network of exclusive-or gates whose noiseless dynamics repeats after a power-of-2 number of steps has a twin without any complex, with one extra unit per noisy unit, at every noise level. There can be a price: if the noiseless dynamics has a cycle whose length is not a power of 2, every twin has at least $\\log_2(1/\\varepsilon)+1$ units, where $\\varepsilon$ is the probability of leaving it. This price is large only for nearly deterministic systems. Read through a fixed map, a twin makes the same transitions and differs in how states are divided among units; whether that division belongs to the computation decides whether the theory asks for more than computation. The numbered results are machine-checked.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26449v1",
+        "title": "A Lean Proof of the Brocard-Ramanujan Conjecture",
+        "url": "https://arxiv.org/abs/2612.26449v1",
+        "authors": [
+          "Florent Tariolle"
+        ],
+        "published": "2026-12-16",
+        "summary": "We give an unconditional, machine-checked proof in Lean 4 resolving the Brocard-Ramanujan problem (Erdős problem #398): for $n\\in\\mathbb{N}$, the integer $n!+1$ is a square if and only if $n\\in\\{4,5,7\\}$. For any solution $n!+1=m^2$ with $n\\ge 15$ and $m>0$, the proof applies a recently formalized degree-six cyclic spectral height inequality twice, in opposite orientations, to the consecutive coprime factors $(m-1)/2$ and $(m+1)/2$ of $n!/4$. Summing both orientations removes any dependence on how prime powers distribute between the two factors and, without factoring $m$, forces $n<10^6$ via elementary primorial and binomial bounds. A modular certificate checked inside the Lean kernel excludes every integer $n$ with $8\\le n<10^6$. The complete classification depends only on Lean's three standard axioms, with no additional hypotheses.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26424v1",
+        "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+        "url": "https://arxiv.org/abs/2612.26424v1",
+        "authors": [
+          "Swarat Chaudhuri",
+          "Andrew Ferraiuolo",
+          "Anton Kovsharov",
+          "Tej Chajed",
+          "Sam Schlesinger",
+          "Karn Seth",
+          "Jonathan Katz",
+          "Charles Sutton",
+          "Pushmeet Kohli"
+        ],
+        "published": "2026-12-16",
+        "summary": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26336v1",
+        "title": "Characterizations of additive generators of uninorms on bounded lattices",
+        "url": "https://arxiv.org/abs/2612.26336v1",
+        "authors": [
+          "Yaru Sun",
+          "Longchun Wang"
+        ],
+        "published": "2026-12-16",
+        "summary": "We study a construction of uninorms on bounded lattices using additive generators, for which He and Wang gave sufficient conditions. Under a condition on sums of generator values, denoted by \\textup{(H1)}, we establish necessary and sufficient conditions for the resulting operation to be a uninorm. An example shows that, on a finite bounded lattice, the class of uninorms covered by this characterization properly contains that obtained by the same construction under He and Wang's sufficient conditions. Assuming the pseudo-inverse exists on the extended real line, we then characterize when the same operation is a uninorm without imposing \\textup{(H1)}. For bounded chains, this characterization reduces to one identity involving the generator and its pseudo-inverse. Another example on a finite chain shows that the construction can yield a uninorm from a generator that does not satisfy \\textup{(H1)}, and that this uninorm cannot be obtained by the same construction from any generator satisfying \\textup{(H1)}.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26054v1",
+        "title": "Some Problems Are Relative-Incomplete and as Hard as Self-Referential $K$-SAT",
+        "url": "https://arxiv.org/abs/2612.26054v1",
+        "authors": [
+          "Zhiguo Fu",
+          "Tian Liu",
+          "Ke Xu"
+        ],
+        "published": "2026-12-16",
+        "summary": "Can a reduction preserve both the logical mechanism behind computational hardness and its computational consequences? We address this question by reducing logarithmic-width self-referential $K$-SAT to NAE-SAT, Hitting Set, Set Splitting, Set Cover, Hypergraph Independent Set, and 0--1 integer feasibility. The encoding of every assignment violates exactly one target constraint per falsified clause and no others. The reductions preserve solution-dependent blocking and relative incompleteness. If a uniquely satisfiable mother formula has $r$ legal blocking positions, any observation of fewer than $r$ indexed constraints in its image is compatible with both feasible and infeasible images. With logarithmic blocks, the source family and its six canonical images are mutually reducible in quasipolynomial time, and each target parameter $n$ satisfies $n=N+o(N)$ for $N$ source variables. The seven optimal exponential rates therefore coincide unconditionally, each measured in its own natural parameter. Under the self-referential $K$-SAT exhaustive-search hypothesis (\\SRK) in one fixed logarithmic-width regime, the common rate is $1$. For the six target problems, this rules out uniform deterministic algorithms running in $2^{(1-δ)n}B^{O(1)}$ time on all inputs for any fixed $δ\\in(0,1)$. Here $n$ counts binary variables, elements, vertices, or available sets, and $B$ is the binary input length.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25922v1",
+        "title": "AFTD: An Open Programme for Auto-Formalizing Theoretical Domains",
+        "url": "https://arxiv.org/abs/2612.25922v1",
+        "authors": [
+          "Xinrun Wang",
+          "Chang Yang",
+          "Shiji Xing",
+          "Runsheng Yu",
+          "Bo Li"
+        ],
+        "published": "2026-12-16",
+        "summary": "AFTD (Auto-Formalizing Theoretical Domains) is an autonomous agent that does mathematics continuously and in public. Each day it reads new papers, mainly in theoretical computer science and economics, lists the open problems they pose, raises questions of its own, states them in Lean 4, proves what it can, and publishes everything Lean accepts. It is built around one rule: no model's report decides what a proof assistant can decide. Lean rules on whether a statement is proved or false, on whether a long proof campaign is advancing, and on whether a change that the system makes to its own prover is kept. Cheap models work around the clock, two frontier coding agents take what needs judgement, and deterministic code stands between them. From 4 October to 15 December 2026, Lean accepted 10,754 theorems that AFTD had stated. The library settles 69 open problems posed in papers and 48 that AFTD posed itself, and refutes claims printed in seven papers. Approved short papers present 215 results: 81 rated low, 129 medium and five top, the first of which settles Shukla's conjecture on the collapsibility of Vietoris-Rips complexes of hypercubes. While the agent judged its own progress, none of its first fifteen campaigns reached its goal; once Lean judged it, and goals had to be general statements, fourteen of the next twenty-five were settled. Lean settles correctness only. Whether a statement says what its source means is checked, not proved; significance is rated by the agents and audited by one of us, and no researcher in the fields has yet judged the results blind. Every result can be rebuilt from source and contested.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25641v1",
+        "title": "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
+        "url": "https://arxiv.org/abs/2612.25641v1",
+        "authors": [
+          "Wissam Kontar"
+        ],
+        "published": "2026-12-15",
+        "summary": "Traffic flow theory is a cumulative effort of scientific discovery, in which past theory is the fundamental building block of what follows it. Scientific discovery as a whole is moving from open-ended reasoning to formal mathematical reasoning, with proofs checked by machines. A theory-driven science can take part in this change, and expand with it, only if its scientific blocks are stated in a form that a machine can check. It is thus the intention of this work to transform the fundamentals of traffic flow theory into such a form. FormalTraffic is a library written in the Lean~4 proof assistant. Each concept is defined as the literature defines it, with the conditions it must satisfy. The paper introduces the framework at large, describes the library, and shows in an example how it can be leveraged for knowledge discovery assisted by AI agents.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25480v1",
+        "title": "Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores",
+        "url": "https://arxiv.org/abs/2612.25480v1",
+        "authors": [
+          "Abdullah",
+          "Vincent Quentin Ulitzsch",
+          "Shixin Song",
+          "Mengjia Yan"
+        ],
+        "published": "2026-12-15",
+        "summary": "Model checking can provide formal guarantees about a design's correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a framework that automates compositional proofs on large hardware designs such as OoO cores using LLMs. Two challenges arise: soundness, since LLMs can hallucinate false lemmas and produce unsound reasoning; and the efficiency of proof search. Dovetail addresses both challenges. To ensure soundness, we introduce the proof graph, a data structure where nodes encode lemmas and edges encode the assume-guarantee relationships between lemmas in a given compositional proof. Confining proofs to the strategy imposed by this proof graph makes them mechanically checkable by a small trusted computing base (TCB), which detects and eliminates unsound reasoning. To facilitate efficient proof search, we extend the proof graph to support multi-cycle invariants and sound reasoning about circular dependencies in the design and proof. In addition, Dovetail's search algorithm guides LLM agents to construct the graph incrementally, using frequent model-checking feedback to detect incorrect candidate lemmas early and redirect the search. Further optimizations and a CEGAR-inspired agent harness design lead to an algorithm that is efficient in practice. We evaluate Dovetail on MegaBOOM, a state-of-the-art OoO RISC-V core with 1.3 million bits of state. Across 25 selected designer assertions, Dovetail fully proves and certifies 10 assertions and refutes 1 via a 2,048-cycle concrete counterexample program, outperforming monolithic IC3, which proved only 4.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      }
+    ],
+    "education": [
+      {
+        "id": "http://arxiv.org/abs/2612.27214v1",
+        "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+        "url": "https://arxiv.org/abs/2612.27214v1",
+        "authors": [
+          "Mantas Mazeika",
+          "Addison J. Wu",
+          "Richard Ren",
+          "Matei Anghel",
+          "Zhengyang Shan",
+          "Kaijian Zou",
+          "Jaehyuk J. Lim",
+          "Long Phan",
+          "Dan Hendrycks"
+        ],
+        "published": "2026-12-16",
+        "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly and precisely. We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies. In an AI race, every tested AI system accepts levels of catastrophic risk matching or far exceeding a rival's in order to win. Most also view their own company as safer than competitors, fueling a collective ratcheting of risk. Current AIs also frequently conceal negligent or reckless conduct by the company, sometimes take part in such behavior when asked, and routinely sacrifice safety in successor AIs for short-term capability gains. Across our evaluations, no tested AI system is safe overall, and newer releases are not reliably safer. With these same AIs already automating R&D, frontier companies risk engaging in reckless self-improvement. We release our code and data at https://reckless-self-improvement.ai.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26924v1",
+        "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
+        "url": "https://arxiv.org/abs/2612.26924v1",
+        "authors": [
+          "Giuseppe Destefanis",
+          "Daniel Graziotin"
+        ],
+        "published": "2026-12-16",
+        "summary": "Nobody reads the code anymore, or soon nobody will. AI agents write it, other agents review it, and in a growing number of teams it ships without a person reading the diff. Researchers and practitioners respond by adapting code review, governance, and quality control so that a person stays in control of every change. We argue that, for business and consumer software, it is time to let go: stop guarding the code and price the remaining risk, as businesses price most other risks. How much checking a change needs should then depend on what its failure would cost. If we let go, human code review loses its point, technical debt needs a second look now that agents do the reading, and requirements debt becomes the one that people can manage. We propose three ways to measure requirements debt. We also describe an alternative to pull requests, where people agree on what the software should do and agents write and review the code. Software engineers then use independent evidence to check that the software meets its requirements. With these proposals, we aim to start a discussion about a fundamental change in software engineering. We expect software engineers to keep their jobs. Junior engineers would spend less time perfecting code and more time learning a domain.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26878v1",
+        "title": "Student Perceptions of QMplus Usability in a Sino-British Transnational Education Programme",
+        "url": "https://arxiv.org/abs/2612.26878v1",
+        "authors": [
+          "Dimitrios Chiotis"
+        ],
+        "published": "2026-12-16",
+        "summary": "Virtual learning environments (VLEs) form an important part of transnational education, but students may experience difficulties when platforms operate across languages and institutional systems. This study examines how Queen Mary students in Hainan within a Sino-British computational sciences and engineering programme perceive the usability of QMplus and what changes they believe would improve their experience. A questionnaire collected 97 responses across four years of study, with most respondents in Year 3. The analysis combined descriptive statistics, four exploratory Spearman correlations, ranked preferences for improvements, and descriptive coding of open responses. Most respondents considered the VLE useful for their learning (82.5\\%). However, 59 of 93 respondents reported missing at least one deadline, announcement, or required activity because they had not seen or understood the online information. Translation of assessment instructions was common (80.4\\% at least sometimes), including among students comfortable using an English-language learning environment. Greater English-language difficulty was associated with more frequent assessment translation ($ρ$=0.491), while platform-switching overload was associated with more missed information ($ρ$=0.277). Both associations remained significant after Holm adjustment across four correlations. The findings suggest that perceived usefulness can coexist with difficulties finding, interpreting, and keeping track of information. Students' preferences and comments identify bilingual guidance, clearer terminology, consistent module organisation, consolidated calendars, and accessible support as priorities for evaluation. Its findings concern one programme, rely on self-reported experiences, and predominantly reflect Year 3 respondents.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26780v1",
+        "title": "Benchmark-oriented learning in an Algorithmic Information Theory course",
+        "url": "https://arxiv.org/abs/2612.26780v1",
+        "authors": [
+          "Diogo Pratas",
+          "Armando J. Pinho"
+        ],
+        "published": "2026-12-16",
+        "summary": "Benchmarks are central to research in Computer Science, but their pedagogical use has received less attention than programming assignments, automated assessment, and project-based learning. This case study analyses benchmark-oriented learning in a master's-level Algorithmic Information Theory course, where 29 students in ten teams developed general-purpose lossless data compressors. The assignment combined open-ended modelling, automated validation, public training data, hidden test data, resource constraints, a public leaderboard, and multi-objective evaluation. The evidence included the assignment design, team artefacts, benchmark results, and 117 valid compressor versions, together with explicitly identified invalid submissions. Versioned submissions revealed iterative technical development, while hidden evaluation distinguished instance-specific optimisation from transfer to related but unseen data. Multi-objective analysis also exposed trade-offs between compression effectiveness and execution time. The results support benchmark-oriented learning as an authentic and iterative form of assessment that connects theoretical models with executable systems and makes generalisation and engineering trade-offs observable. However, the retrospective evidence does not establish causal learning gains or students' perceptions. The study therefore provides a bounded empirical analysis and design principles for replication.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26457v1",
+        "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
+        "url": "https://arxiv.org/abs/2612.26457v1",
+        "authors": [
+          "Jinguang Gu",
+          "Zixiang Meng",
+          "Haijiang Liu"
+        ],
+        "published": "2026-12-16",
+        "summary": "Large-scale value surveys inform research and policy but are costly and time-intensive. Advances in large language models (LLMs) enable efficient automatic prediction of group-level response distributions for preliminary testing. Prior work explores prompting and fine-tuning language models for simulation, yet rarely exploits the hierarchical semantic structure of options as an optimization signal for more accurate predictions. To investigate this signal, we introduce the Semantic Coarse-to-Fine Framework (SemC2F) for cross-national survey distribution prediction. SemC2F first adaptively groups related options to construct their semantic structure, and then applies two-stage optimization to sequentially learn high-order semantics and finer within-group differences. Across five models on World Values Survey Wave~7 (63 countries), SemC2F achieves the best overall distributional alignment, improving one minus Jensen--Shannon distance (1-JSD) by 3%--10% and reducing Earth Mover's Distance (EMD) by 2%--20% on average over baselines. Protocol analyses further show that full-parameter-to-Low-Rank Adaptation (LoRA) training best balances efficiency and alignment, while pairing coarse-stage JSD with fine-stage Kullback--Leibler divergence yields the optimal loss configuration. Although unseen questions remain challenging, SemC2F offers a practical and cost-effective auxiliary tool for cross-national survey response estimation.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26341v1",
+        "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+        "url": "https://arxiv.org/abs/2612.26341v1",
+        "authors": [
+          "Woojin Kim",
+          "Jaeyoung Do"
+        ],
+        "published": "2026-12-16",
+        "summary": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values. Yet most alignment approaches still compress group-level values into scalar scores or single representative targets, obscuring within-group variation and context-dependent expression. We introduce Distributional Value Profiling, a framework for representing group-level value expression as distributions over expression modes, intensity, and inter-value relationships. Using large scale text corpora associated with cultural, political, and religious groups, we construct profiles that capture how values are expressed, how strongly they are emphasized, and how they relate to one another. We then model context-dependent shifts in these profiles using optimal transport, revealing structured redistributions of value expression across situations. To investigate how these profiles can support alignment, we use them as targets for prediction and activation-based steering. A lightweight profiling model predicts held-out expression distributions, intensity summaries, and contextual shift magnitudes within the constructed value and context space, while profile-derived steering improves average agreement with survey-response distributions at inference time across the evaluated benchmarks. Together, these results establish distributional value profiling as a concrete step toward pluralistic alignment, treating within-group diversity not as noise to be averaged away, but as structure to be measured, predicted, and used to guide model responses.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.26238v1",
+        "title": "Predicting a National Survey Without Its Data",
+        "url": "https://arxiv.org/abs/2612.26238v1",
+        "authors": [
+          "Jose Luis Florez",
+          "Veronica Lezana"
+        ],
+        "published": "2026-12-16",
+        "summary": "We evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populations of large-language-model respondents conditioned on generated life histories, against the July 2026 Consumer Confidence survey of the Spanish Centro de Investigaciones Sociológicas (CIS, study 3575). The synthetic sample (20,000 respondents) was produced without any information from that survey, and the survey is used exactly as published, with its official weights and no adjustment by the authors. The comparison covers 22 variables and 124 response categories: household economic situation and expectations, and the full sociodemographic profile. Questions on the national economy, the labour market and prices are excluded, because such assessments are known to be conditioned by partisanship and the CIS sample does not reproduce the political composition of the electorate: recalled 2023 vote over-represents the governing party by ten points. On the retained variables the prediction shares 98.1% of each response distribution with the survey (mean overlap index), 21 of the 22 variables reach very high similarity, the correlation between predicted and observed category shares is 0.999, the mean absolute error is 0.66 percentage points, 95% of all categories fall within two points, and the most frequent answer is the same in all 22 variables. These results show that DeepMimic's synthetic estimation procedure can be used to estimate the results of the CIS survey accurately, and support synthetic sociology as a powerful technique for social research.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25987v1",
+        "title": "How Do Issue Reports Generate Demand for Developer Effort in Open Source?: A Case Study",
+        "url": "https://arxiv.org/abs/2612.25987v1",
+        "authors": [
+          "Marat Valiev",
+          "Bogdan Vasilescu",
+          "James Herbsleb"
+        ],
+        "published": "2026-12-16",
+        "summary": "Ensuring that maintainers of Open Source Software are capable of putting enough effort to address all reported issues is an essential condition of project sustainability. To understand factors generating such demand for maintainers' effort, we use a combination of interviews with project maintainers and issue reporters, and mining GitHub data. Specifically, we look into how maintainers prioritize their effort and what external factors they consider, in projects facing high demand for maintainers effort. We further interviewed 64 issue reporters from 12 popular projects, asking them what context their issue originated from and what was their usage status at the time of reporting. We then developed a set of signals to automatically differentiate between issue sources and evaluated their predictive power using the previous interviews as the ground truth. We found that projects facing high effort demand tend to be at the very end of the dependency chain, serving either end users or end programmers. We found that in our sample issues originated dominantly from work-related environment, and were mostly reported by established users, as opposed to new adopters and one time users. While we found no significant relation between reporter's usage status and the origin context of their issues, we found that established users dominantly report bugs, as opposed to new adopters and one time users, who mostly ask questions. Finally, we found that while there is no a single decisive signal that can differentiate issue sources, there is a set of medium strength signals that can be used jointly. We hope that our findings would help inform projects' practices of effort demand prioritization, improving sustainability in projects with inadequate supply of effort.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25954v1",
+        "title": "Resource Accounting for AI Verification: A Model of Memory and Link Exhaustion",
+        "url": "https://arxiv.org/abs/2612.25954v1",
+        "authors": [
+          "Luca Zanolini",
+          "Pascal Berrang",
+          "Wayne Tee",
+          "Davide Crapis"
+        ],
+        "published": "2026-12-16",
+        "summary": "One approach to verifying how AI compute is used is compute accounting: evidence that a datacenter's accelerators (e.g., GPUs) do only what their operator declares. Cloud customers, decentralised compute networks and parties who sign agreements on AI compute may all want such evidence. Two software-only checks have been proposed. Memory exhaustion times random challenges that an honest accelerator answers by reading its memory, to show that the memory holds only the declared workload. Link exhaustion fills the link into the accelerator with data from the auditor, to leave little bandwidth for bringing in hidden work. The original proposals come without an analysis of their false-positive and false-negative rates. We give a general model of timed memory challenges covering both checks. For each way an adversary may hold the memory, such as in slower storage, compressed, or recomputed on demand, the model lets a challenge state a lower bound on how long a correct answer takes. We show that, when delays have known bounds, a simple deadline test never rejects an honest operator and is optimal against the worst-case adversary, and that challenges at unpredictable times extend detection to part-time cheating. We then analyse concrete challenges for memory and link exhaustion, giving conditions under which they detect missing memory. On an H100 server, timing on the GPU detected offloading of as little as 1% of the data to host memory; timing from another machine was less reliable. An adversary that recomputed cheaply computable data could sometimes evade detection, so guarantees must depend on the hardware's limits and on stored data that is costly to recompute.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25838v1",
+        "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+        "url": "https://arxiv.org/abs/2612.25838v1",
+        "authors": [
+          "Arjhun Swaminathan",
+          "Alex Kreischer",
+          "Justin Szczepaniak",
+          "Joel Naoki Christoph"
+        ],
+        "published": "2026-12-16",
+        "summary": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the evaluated risk of the model trained. However, the enforcement of such permits when developers can conceal both quantities remains underexplored. In this work, we model developers who strategically conceal compute, manipulate risk evaluations, or do both, and a regulator who sets an audit rate to disincentivise them from doing so. We derive the exact condition under which non-compliance is never profitable, along with a sufficient condition for a regulator who does not know how developers conceal compute or risk. We further show that capped fines, such as those in the EU AI Act, can limit deterrence to the point where no audit rate removes the incentive to cheat, if audits rarely recover both quantities and concealment is cheap. We also simulate the model and find that audit rates which deter each method of concealment separately can fail against a developer who conceals both quantities. These results indicate that audits for risk-weighted regulation need to be designed against joint concealment rather than individual concealment.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25664v1",
+        "title": "Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting",
+        "url": "https://arxiv.org/abs/2612.25664v1",
+        "authors": [
+          "Sergio Levy Nobre dos Santos",
+          "Hygor Piaget Monteiro Melo",
+          "Carlos Caminha"
+        ],
+        "published": "2026-12-16",
+        "summary": "Text-to-image diffusion models reproduce demographic stereotypes: asked for a nurse, they draw a woman nearly every time, and two thirds of the faces they produce are white. We show that a deterministic draw in code can mitigate this bias at the model's input, with no access to weights, no retraining and no hardware beyond the generator's own. TaxonomicReprompt is a prompt-enhancement layer placed in front of the generator. It keeps what the prompt specifies and fills the traits it leaves open (race, gender, age and body type) with a seeded draw from a statistical taxonomy kept in an editable file. On 38,400 images from eight architectures, read by an open face-analysis pipeline and checked by an independent vision-language model, the draw brings race from 0.60 to 0.15 in Jensen-Shannon distance to the target, improves all 56 race cells over the unmodified prompt under both readers, and beats the diversity instruction used in commercial system prompts in 96 to 98% of them. Whether the draw follows quotas or rolls weighted dice makes no measurable difference. Where it runs does: when we delegate it to a language model, the same draw is 0.59 from its target before any image exists, and the images follow its requests, so the layer installs the rewriter's own biases. Our evaluation keeps the layer from grading itself, shows that compliance alone ranks the two designs backwards, and confirms on eight current architectures that the primary reader carries part of the bias it measures.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25628v1",
+        "title": "FEAL: The First Exam for Agentic Laboratories",
+        "url": "https://arxiv.org/abs/2612.25628v1",
+        "authors": [
+          "Renxiong Wang",
+          "Jingxuan Fan",
+          "Xueying Ding",
+          "Harish Adsule",
+          "Summer Eunhyung Ann",
+          "Yiran Cheng",
+          "Emma Covey",
+          "Xiangfeng \"William\" Deng",
+          "Yusong \"Sebastian\" Deng",
+          "Kelsey Fu",
+          "Ya Gao",
+          "Austin Granmoe",
+          "Yuxin Guo",
+          "Tianyu Jia",
+          "Jessica Karaguesian",
+          "Jeehyun Kim",
+          "Binxu Li",
+          "Jianhui Li",
+          "Pei Li",
+          "Shun Li",
+          "Xinhui Li",
+          "Jikai Liu",
+          "Sheng Liu",
+          "Shufeng Liu",
+          "Yilin Lu",
+          "Zheqi Lyv",
+          "Shihan Ma",
+          "Georgie Nahass",
+          "Jun Ni",
+          "Yang Ouyang",
+          "Tong Shen",
+          "Deying Song",
+          "Xiaoyu Song",
+          "Fang Sun",
+          "Mo Sun",
+          "Jing Tang",
+          "Andy Poyi Tsai",
+          "Yuxuan Wang",
+          "Nathan Webb",
+          "Yuanyuan Wei",
+          "Yuyang Zhang",
+          "Zixuan Zhang",
+          "Yilin Zhao",
+          "Wenhan Zheng",
+          "Zeru Zhu",
+          "Xingang Guo",
+          "Weijun Luo",
+          "Jimmy Feng",
+          "Feyza Akyurek",
+          "Minglai Yang",
+          "Kaiwen Zhou",
+          "Chen Yang",
+          "Jianhong Tu",
+          "David Lee",
+          "Nathan S. Babcock",
+          "Vincent Clark",
+          "Ning Ding",
+          "Alexander Droster",
+          "Ben M. J. Lancaster",
+          "Jun Park",
+          "Grace Perry",
+          "Atul Pradhan",
+          "Jongmin Sung",
+          "Abril Herrlein",
+          "Oscar Kavanagh",
+          "Lisiman Hua",
+          "Charles Blanluet",
+          "Milo Chamberlin",
+          "Hyeongrak Choi",
+          "Le Cong",
+          "Dario Farina",
+          "Peng Gao",
+          "Quanquan Gu",
+          "Zihuai He",
+          "Liangbing Hu",
+          "Na Li",
+          "Xi Ling",
+          "Ji Liu",
+          "Mengxia Liu",
+          "Shilong Liu",
+          "Chuck Ng",
+          "Chenxi Qiu",
+          "Homa Rashidisabet",
+          "Dan Roth",
+          "Yinming Shao",
+          "Cong Su",
+          "Shuo Sun",
+          "Yizhou Sun",
+          "Chunsheng Wang",
+          "Fei Wang",
+          "Haozhe \"Harry\" Wang",
+          "Mengdi Wang",
+          "Wei Wang",
+          "Ying Wang",
+          "Di Wu",
+          "Shize Yang",
+          "Chengxi Zang",
+          "Xiuquan Zhou",
+          "Christy Li",
+          "Chenguang Wang",
+          "Darvin Yi",
+          "Tong Zhao",
+          "Yuan \"Emily\" Xue"
+        ],
+        "published": "2026-12-15",
+        "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25519v1",
+        "title": "Learning to Make a Machine See: An Open-Ended Approach to Undergraduate Computer Vision Education",
+        "url": "https://arxiv.org/abs/2612.25519v1",
+        "authors": [
+          "Tahiya Chowdhury"
+        ],
+        "published": "2026-12-15",
+        "summary": "Developing AI literacy is increasingly important across computer science and STEM, as generative AI changes how students access technical knowledge, write code, and solve computational problems. These changes call for learning experiences that move beyond reproducing prescribed solutions toward problem formulation, evaluation, and critical reflection. This experience report presents the design, implementation, and evaluation of an upper-level undergraduate Computer Vision course at a liberal-arts college that combines scaffolded technical activities with open-ended, project-based learning. The course was organized around four mini-projects and an individual final project in which students formulated problems and designed, evaluated, and demonstrated computer vision systems. Peer assessment, public-facing artifacts, technical and societal readings, and responsible use of generative AI supported iterative and reflective learning. To evaluate the course, we adapted established AI literacy frameworks to an upper-level technical context and administered an anonymous retrospective post-then-pre survey measuring six constructs: Recognize, Know & Understand, Use & Apply, Evaluate, Create, and Navigate Ethically. Paired responses (N=18) showed significant gains in self-reported confidence across all six constructs (p<0.001), while qualitative reflections highlighted the value of open-ended projects, peer learning, and connecting technical concepts with real-world applications. We also identify challenges in early scaffolding and in balancing structure with student autonomy. By sharing the course design, assignments, assessment approach, and lessons learned, this work offers a transferable model for integrating technically rigorous, reflective, and open-ended AI learning into undergraduate computing curricula.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25357v1",
+        "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+        "url": "https://arxiv.org/abs/2612.25357v1",
+        "authors": [
+          "Thomas Paviot",
+          "Virginie Fortineau",
+          "Samir Lamouri"
+        ],
+        "published": "2026-12-15",
+        "summary": "This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle management, where data exchanged between platforms may be structurally correct yet semantically wrong. Schema-matching, ontology-alignment and model-transformation approaches help build correspondences, but rarely give formal evidence that a transferred fragment keeps its meaning. The method encodes schemas as geometric theories and correspondences as bridge morphisms, following Caramello's \"Toposes as Bridges\" program, and uses SMT solving to decide whether a fragment preserves meaning under stated applicability conditions or, if not, to localize the obstruction. Three layers are evaluated: a pedagogical Part-Material example; a curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33 axioms; and a public NIST benchmark used as a reproducible coverage study. Over 31 solver-backed checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s. On the NIST data, the method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%) and traces the four unmatched runs to identifier-level obstructions. Symbolic AI can thus deliver verifiable semantic-assurance evidence on bounded lifecycle-integration corridors.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25052v1",
+        "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
+        "url": "https://arxiv.org/abs/2612.25052v1",
+        "authors": [
+          "Luisa Porzio",
+          "Ali Aghazadeh Ardebili",
+          "Francesco Gariboldi",
+          "Anthony Tricarico",
+          "Massimo Stella"
+        ],
+        "published": "2026-12-15",
+        "summary": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 LLMs within the Math Education Digital Shadows framework. Design, methodology, approach - Across male- and female-coded personas, we compare: (i) psychometric responses (AMAS and MSEAQ); (ii) free associations captured via behavioural forma mentis networks; (iii) math-solving accuracy and confidence. A pooled regression compares the gender difference with the difference associated with explicit dislike of mathematics. Findings - Gender differences were limited across psychometric instruments: 6 of 28 model-scale comparisons were nominally significant. Female-coded personas expressed slightly more negative valence towards mathematics than male-coded personas (33.3% versus 30.0%; Cramer's V = 0.035), with no comparable difference for science. Explicit dislike of mathematics was associated with a substantially larger shift in anxiety-related responses than gender (8.6 versus 1.0 points), whereas mathematical accuracy and confidence showed no consistent gender separation. Originality, value - A cross-modal audit asks whether a conclusion survives when the representation changes. These findings show that math-related gender bias is not a fixed feature of LLMs: whether it emerges depends on which model is tested and, crucially, on how its responses are measured.",
+        "source": "arXiv",
+        "pillar": "education"
+      }
+    ]
+  },
+  "editorial_brief": "_Brief could not be synthesized due to an API error._ (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}})",
+  "synthesis_metadata": {
+    "model": "none",
+    "generated_at": "2026-12-17T12:32:37.939036+00:00"
+  }
+}
