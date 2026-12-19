@@ -1,0 +1,532 @@
+{
+  "updated_at": "2026-12-19T12:30:28Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.29423v1",
+        "title": "Spectral discriminants and webs",
+        "url": "https://arxiv.org/abs/2612.29423v1",
+        "authors": [
+          "Thomas Lam",
+          "Jian-Rong Li",
+          "Francesca Zaffalon"
+        ],
+        "published": "2026-12-17",
+        "summary": "We study Chow--Lam forms and Hurwitz--Lam forms of positroid varieties. Our results give universal formulae for boundary hypersurfaces of positroid tiles, a problem at the heart of the study of the amplituhedron. We express our formulae in terms of SL(m)-web invariants, and use the connection between webs and the dual canonical basis to resolve cases of a conjecture of one of us. Our main tool is a variant of the graph Laplacian whose kernel encodes vector-relation configurations.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29404v1",
+        "title": "The Weisfeiler--Leman dimension of strongly regular graphs",
+        "url": "https://arxiv.org/abs/2612.29404v1",
+        "authors": [
+          "Tomáš Novotný"
+        ],
+        "published": "2026-12-17",
+        "summary": "We show that the Weisfeiler--Leman dimension of strongly regular graphs of order $n$ is $Θ(\\log n)$. Every strongly regular graph of order $n$ is identified by the $O(\\log n)$-dimensional Weisfeiler--Leman algorithm, and for infinitely many $n$ there are non-isomorphic strongly regular graphs of order $n$ that the $k$-dimensional algorithm cannot distinguish for some $k=Ω(\\log n)$. For the upper bound we prove that every primitive strongly regular graph, apart from the triangular graphs, the square lattice graphs and their complements, has a set of $O(\\log n)$ vertices whose individualisation, followed by colour refinement, produces a discrete colouring. In particular, these graphs have bases of logarithmic size and automorphism groups of order $n^{O(\\log n)}$, as conjectured by Babai. The lower bound is attained by the Latin square graphs of two groups of nilpotency class two that are separated by a trace identity. Symmetric dimension expanders over $\\mathbb F_2$ allow Duplicator to maintain a local group isomorphism throughout the bijective pebble game.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29402v1",
+        "title": "Arbitrarily long geometric progressions in the shifted primes",
+        "url": "https://arxiv.org/abs/2612.29402v1",
+        "authors": [
+          "Florian K. Richter",
+          "Joni Teräväinen"
+        ],
+        "published": "2026-12-17",
+        "summary": "We prove that the set of shifted primes contains non-trivial geometric progressions of any length. This is new already for progressions of length three.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29378v1",
+        "title": "Proof of the Weighted Permanent Conjecture",
+        "url": "https://arxiv.org/abs/2612.29378v1",
+        "authors": [
+          "Hehui Wu",
+          "Ningyuan Yang"
+        ],
+        "published": "2026-12-17",
+        "summary": "We prove that an $r\\times n$ matrix over a field of characteristic zero contains an $r\\times r$ submatrix with nonzero permanent if, for every $1\\leq k\\leq r$, any $k$ rows together have nonzero entries in at least $2k-1$ columns. Furthermore, it is extended to a weighted version conjectured by Yu. This proves a conjecture of Saxton and implies the permanent conjecture of Kahn and Tarsi in characteristic zero. The proof is obtained by ChatGPT 6.2 Astra.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29376v1",
+        "title": "Distinct sums and arithmetic means of powers",
+        "url": "https://arxiv.org/abs/2612.29376v1",
+        "authors": [
+          "André Hisatsuga",
+          "Rafael Miyazaki",
+          "Cosmin Pohoata",
+          "Channing Yang"
+        ],
+        "published": "2026-12-17",
+        "summary": "How large can a set $A\\subseteq\\{1^k,2^k,\\ldots,n^k\\}$ be if every $k$-term sum, with repetitions allowed, determines its summands up to permutation? For every fixed $k\\ge2$ we prove that any such $B_k$-set satisfies $|A|\\le n/(\\log n)^{1-o_k(1)}$. Even the bound $|A|=o(n)$ was previously known only for squares, by Alon and Erdős, and for cubes and fourth powers, by Croot, Mao, Pohoata, Sheffer, and Yip. In contrast, we conjecture that such a $o(n)$ result is no longer possible if we only require uniqueness for the sums $ky$ with $y\\in A$, or equivalently, if $x_1+\\cdots+x_k=ky$ has only diagonal solutions in $A$. We prove this for squares, answering a question of Gyarmati and Ruzsa. In fact, for every $\\varepsilon>0$ we can partition a subset of $\\mathbb{N}$ of natural density at least $1-\\varepsilon$ into finitely many classes of positive density so that squaring each class gives a set with no non-trivial three-term arithmetic progression. Finally, fix the number $\\ell\\ge2$ of summands and let the exponent grow. For every $\\varepsilon>0$, we find a single set $S\\subseteq\\mathbb{N}$ of natural density at least $1-\\varepsilon$ such that $\\{a^k:a\\in S\\}$ is a $B_\\ell$-set for every sufficiently large $k$. The proof combines the original idea of Gyarmati and Ruzsa, which also lies behind our three-term progression free construction above, together with a rather surprising application of the Pila-Wilkie o-minimal point counting theorem. Using a separate argument conditional on Vojta's truncated height inequality, we also argue that one can even take $S=\\mathbb{N}$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29355v1",
+        "title": "The pro-$p$ anabelian geometry of number fields with a complex prime",
+        "url": "https://arxiv.org/abs/2612.29355v1",
+        "authors": [
+          "Ryoji Shimizu"
+        ],
+        "published": "2026-12-17",
+        "summary": "Let $p$ be a prime number and assume the weak $p$-adic Schanuel conjecture. Let $K_1$ and $K_2$ be number fields, and write $K_i^{(p)}$ for the maximal pro-$p$ Galois extension of $K_i$. We prove the following pro-$p$ version of the Neukirch--Uchida theorem. If $p=2$ or at least one of $K_1,K_2$ has a complex prime, then every topological isomorphism $G(K_1^{(p)}/K_1)\\xrightarrow{\\sim}G(K_2^{(p)}/K_2)$ is induced by a unique field isomorphism $τ:K_2^{(p)}\\xrightarrow{\\sim}K_1^{(p)}$ with $τ(K_2)=K_1$. More generally, the same assertion holds for $p$-closed Galois extensions $Ω_i/K_i$ if at least one of $Ω_1,Ω_2$ has a complex prime.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29324v1",
+        "title": "Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes",
+        "url": "https://arxiv.org/abs/2612.29324v1",
+        "authors": [
+          "Lukas Haller",
+          "Roderich Moessner",
+          "Pieter W. Claeys"
+        ],
+        "published": "2026-12-17",
+        "summary": "The classification of graphs is an important problem in both graph theory and quantum information. Graphs support a notion of local equivalence through local complementation, with the corresponding graph states in quantum information supporting a similar notion of equivalence under stochastic local operations and classical communication (SLOCC). For distance-hereditary (DH) graphs, whose graph states include GHZ, linear cluster, and repeater states, the two notions are known to coincide. We present a complete classification of the equivalence classes known as local complementation orbits for all labeled DH graphs. This directly yields an entanglement classification for the corresponding graph states that extends to all stabilizer states of entanglement width at most one. We show that these classes are fully determined by bipartite entanglement. In graph-theoretical terms, a DH graph is related by local complementations to every graph with the same cut-rank function, proving for DH graphs a conjecture of Bouchet that is false in general. Our classification builds on the split decomposition of graphs. We find a local complementation invariant bit for every junction of the strong split tree of the graph, i.e. every inner node with no graph vertex attached. The strong split tree and these bits completely specify each orbit, and a strong split tree with $β$ junctions carries exactly $2^β$ orbits. The tree and the bits are both determined by bipartite entanglement, with each bit given by the parity of the entanglement across a single bipartition read off from the tree. The classification is constructive and gives efficient algorithms to decide local equivalence in linear time, reach a normal form, and compute orbit sizes.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29322v1",
+        "title": "Universality of bounded degree transversal spanning trees and optimal spanners in Dirac-type temporal graphs",
+        "url": "https://arxiv.org/abs/2612.29322v1",
+        "authors": [
+          "Candida Bowtell",
+          "Natasha Morrison",
+          "Shannon Ogden"
+        ],
+        "published": "2026-12-17",
+        "summary": "In 1995, Komlós, Sárközy and Szemerédi proved that, for sufficiently large $n$, any host graph $G$ on $n$ vertices with minimum degree at least $(1/2+o(1))n$ admits a copy of every bounded degree tree $T$ on $n$ vertices. We extend this result to collections of graphs, showing that, for any collection of graphs $G_1, \\ldots, G_m$ on a common vertex set of size $n$ sufficiently large, each with minimum degree at least $(1/2+o(1))n$, given any bounded degree tree $T$ with a labelling of the edges $χ:E(T) \\rightarrow [m]$, there exists an embedding $T'$ of $T$ in $\\bigcup_{i \\in [m]} G_i$ such that $e \\in G_{χ(e)}$ for each $e \\in T'$. This can be understood as a temporal analogue to Komlós, Sárközy and Szemerédi's original theorem, which not only generalises their result, but also yields a new proof that relies on a novel strategy for decomposing trees, and also resolves a problem of Bowtell, Morris, Pehova, and Staden. Our methods also prove a directed analogue and, moreover, we prove that a large class of dense temporal graphs admit optimal spanners.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29321v1",
+        "title": "Quadratic integral points of bounded height",
+        "url": "https://arxiv.org/abs/2612.29321v1",
+        "authors": [
+          "Rainer Dietmann",
+          "Susheel Shankar",
+          "Martin Widmer"
+        ],
+        "published": "2026-12-17",
+        "summary": "In 1995 Schmidt proved a quantitative version of Northcott's theorem for quadratic points, by counting the number of algebraic points of bounded height in affine $n$-space that generate a quadratic field. For every fixed $n$ he obtained the asymptotics for large height. When the coordinates are restricted to algebraic integers then the asymptotics were previously known only when $n=1$ or $n\\geq 10$. Here we establish the correct asymptotics in all cases, hence providing the full integral counterpart to Schmidt's theorem.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29309v1",
+        "title": "Finite-horizon win probabilities in Litt's game",
+        "url": "https://arxiv.org/abs/2612.29309v1",
+        "authors": [
+          "Vaios Laschos"
+        ],
+        "published": "2026-12-17",
+        "summary": "Two players count overlapping occurrences of their respective words in the same random string. The words have equal length and the letters are independent and uniform on a finite alphabet. We prove that the word with smaller autocorrelation is strictly more likely to win at every string length from an explicit $n_0$ onwards, and that the two are equally likely to win before it. At length $n_0$ the winning counts differ by exactly one string. For unequal autocorrelations each player's chance of a strict win stays below one half. This proves Conjecture 2 of Basdevant, Hénard, Maurel-Segala and Singh for fair coins and extends it to every finite uniform alphabet. The proof factors the generating function of the lead and shows that no factor has a negative coefficient. It also applies to letters of unequal probability. There we prove the bound one half whenever no letter has probability greater than one third, and the ordering under a condition on the overlaps. As long as the lead has not changed hands, the player who wins less often wins by more, in the sense of the convex order. If the weighted self-overlaps differ, we determine the behavior for long strings under every letter law. For a biased coin the advantage can reverse in a single toss. The main theorem and most of the other results have been formalized in Lean.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29284v1",
+        "title": "Mobile mutual-visibility of disjointness graphs of segments differs from the static visibility variants",
+        "url": "https://arxiv.org/abs/2612.29284v1",
+        "authors": [
+          "Christophe Ndjatchi",
+          "Teodoro Ibarra-Pérez",
+          "Hippolyte Séka",
+          "Hans Christian Correa-Aguado",
+          "V. H. Carrera-Escobedo"
+        ],
+        "published": "2026-12-17",
+        "summary": "Given a connected graph $G$, a set $U$ of vertices is a mutual-visibility set if any two vertices of $U$ are joined by a shortest path with no internal vertex in $U$. Dettlaff, Lemańska, Rodríguez-Velázquez and Yero introduced a mobile version of this notion. Robots stand on a mutual-visibility set and move one at a time along edges. After each move the occupied vertices must still form a mutual-visibility set, and every vertex has to be visited at some point. The largest number of robots for which this is possible is denoted by $\\mathrm{Mob}_μ(G)$. We study this number for the disjointness graph $D(P)$ of the segments spanned by a set $P$ of $n$ points in general position in the plane. For $n$ large we show that $\\binom{n}{2}-5\\le\\mathrm{Mob}_μ(D(P))\\le\\binom{n}{2}-4$. For $n\\ge12$ points in convex position, $\\mathrm{Mob}_μ(D(C_n))=\\binom{n}{2}-5$. For a double chain $C_{p,q}$ with $p+q=n\\ge12$, $\\mathrm{Mob}_μ(D(C_{p,q}))$ equals $\\binom{n}{2}-4$ when $\\min\\{p,q\\}\\ge4$ and $\\max\\{p,q\\}\\ge8$, and $\\binom{n}{2}-5$ otherwise. The mutual-visibility number and its total, outer and dual variants coincide for all but finitely many order types, but the mobile number is smaller than all of them on infinitely many double chains. This gives a partial answer, for disjointness graphs, to a problem of Dettlaff et al. on the graphs $G$ with $\\mathrm{Mob}_μ(G)=μ(G)$. Finally, we show that $\\mathrm{Mob}_μ(D(P))\\ge\\binom{n}{2}-9$ for $5\\le n\\le9$ and for $n\\ge412$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29269v1",
+        "title": "A simple and full proof of termination of Buchholz hydras",
+        "url": "https://arxiv.org/abs/2612.29269v1",
+        "authors": [
+          "Gabriel Nivasch",
+          "Lior Shiboli"
+        ],
+        "published": "2026-12-17",
+        "summary": "Buchholz introduced in 1987 a generalization of the Kirby-Paris hydra mathematical game. He proved that in his hydra game, the battle will always terminate if Hercules always chops off the rightmost head. In 1988, Okada gave a short alternative proof of termination, which relies on the well-ordering of Takeuti's ordinal diagrams. Okada's argument applies to any sequence of head choices by Hercules, but it assumes a more restrictive replication rule than the one given by Buchholz. In this paper we present a simple, self-contained, ordinal-free proof of termination of the Buchholz hydra battle, for Buchholz's original rule and with no rightmost-head restriction. We also show that termination under Okada's rule implies termination under the Buchholz rule, so Okada's ordinal-diagram-based proof can be easily completed.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29268v1",
+        "title": "On Greenberg's conjecture for elliptic curves",
+        "url": "https://arxiv.org/abs/2612.29268v1",
+        "authors": [
+          "Haoyuan Geng",
+          "Shuai Zhai"
+        ],
+        "published": "2026-12-17",
+        "summary": "Let $E$ be an elliptic curve over $\\mathbb{Q}$. For all but finitely many primes $p$, we prove Greenberg's $μ=0$ conjecture in the ordinary case and its signed analogue in the supersingular case. As a consequence, we prove Conjecture A of Coates--Sujatha for $E$ at all but finitely many primes. We also obtain upper bounds for the Iwasawa $λ$-invariants in both cases. Our proof combines two estimates, a sieve bound for the second moment of certain sums of modular symbols and a lower bound for their correlation with short Fourier sums.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29266v1",
+        "title": "Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words",
+        "url": "https://arxiv.org/abs/2612.29266v1",
+        "authors": [
+          "Yubo Ding"
+        ],
+        "published": "2026-12-17",
+        "summary": "In the balanced setting, every non-periodic binary-balanced sequence satisfies $ρ^{\\mathrm{ab}}(2m+1)=2$ and $ρ^{\\mathrm{ab}}(2m)=3$, while base-$3$ binary sequences of constant aligned block sum~$2$ have $3$-automatic abelian complexity in $\\{1, 2, 3\\}$. For the arithmetic-progression balanced family $\\mathcal{M}_2^{(m)}$ ($m \\geq 2$), we express $ρ^{\\mathrm{ab}}$ via a carry-transducer difference set: this establishes $m$-automaticity for all $m$, yields closed-form values under full residue coverage, and classifies the three-level values $\\{113, 121, 129\\}$ at $m = 8$ along single-digit multiples $q = c \\cdot 8^e$. Once balance is dropped, modulo-$2$ reductions of meta-regular Stern sequences exhibit unbounded $2$-regular abelian complexities of logarithmic or Fibonacci growth, while a $9$-state non-balanced base-$4$ rule displays exponential empirical $2$-kernel growth. We also generalize $\\mathcal{M}_2^{(m)}$ to arbitrary Lucas companion matrices and steps~$d$ via $m$-adic ruler words, and obtain closed-form factor complexities without \\texttt{Walnut} for Campbell and Cloitre's remaining base-$4$ specializations $a_{24}, a_{25}, a_{16}, a_{21}$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29241v1",
+        "title": "Turán's conjecture for complete $3$-uniform hypergraphs is false",
+        "url": "https://arxiv.org/abs/2612.29241v1",
+        "authors": [
+          "Jie Ma",
+          "Ziyuan Zhao"
+        ],
+        "published": "2026-12-17",
+        "summary": "We prove that $π(K_k^3)>1-4/(k-1)^2$ for every $k\\ge 5$, disproving Turán's conjecture for complete $3$-uniform hypergraphs.",
+        "source": "arXiv",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.28612v1",
+        "title": "Approximating the Values of Concurrent Stochastic Games in Polynomial Time",
+        "url": "https://arxiv.org/abs/2612.28612v1",
+        "authors": [
+          "Ali Asadi",
+          "Krishnendu Chatterjee",
+          "Rasmus Ibsen-Jensen",
+          "Patrick Totzke"
+        ],
+        "published": "2026-12-17",
+        "summary": "We study the value-approximation problem for two-player zero-sum concurrent stochastic games with a number of objectives, including mean payoff and parity. The game has finitely many states. In each round, the players choose their actions simultaneously and independently. The current state and the two actions determine the distribution of the next state. The value at a state is the supremum of the expected payoffs that the first player can guarantee from that state against all strategies of the second player. We give a deterministic polynomial-time algorithm to approximate the value at every state within any prescribed additive error. The key step is to solve discounted games with a stopping probability $2^{-M}$ given succinctly by writing $M$ in binary. The best previous upper bound for limit-average and reachability values was TFNP. Our algorithm searches for a vector between a lower and an upper bound on the discounted values, both of which are strict in Shapley's optimality equation. It never constructs these bounds and only asks, for given vectors, in which direction Shapley's operator moves each coordinate, and an answer may be wrong if that movement is relatively small. The stopping probability can be doubly-exponentially small, so writing the vectors and the local matrix games in ordinary binary notation can take exponential space. We show that suitable bounds exist whose entries are sums of few powers of two, that the recent extremal-prices method of OpenAI can be made to run in time polynomial in the number of these powers and the length of their exponents, and that all queries can be answered by linear programs with short coefficients.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28520v1",
+        "title": "Efficient Simulation and Monitoring of Boolean Networks with Weighted Asynchrony",
+        "url": "https://arxiv.org/abs/2612.28520v1",
+        "authors": [
+          "Luca Di Stefano"
+        ],
+        "published": "2026-12-17",
+        "summary": "Simulations of Boolean networks often assume a fully asynchronous update mode, where a single unstable variable is selected uniformly at random and then updated at each step of the trajectory. We propose a taxonomy of weighted mixed asynchronous semantics where multiple updates are possible, and the probability of each variable update is proportional to a fixed weight. Our taxonomy allows for both eager semantics, where at least one variable changes value after every transition, and lazy semantics, which allow for transitions with no change. We prove that instantiations of eager mixed semantics can exactly replicate the synchronous update mode and approximate fully asynchronous trajectories; similarly, lazy mixed semantics approximate continuous-time dynamics that may be obtained through kinetic Monte Carlo methods. Then, we propose efficient algorithms for these semantics, which sample from the (exponentially large) successor set with a single random draw, avoiding full enumeration. We experimentally find these algorithms consistently faster than existing discrete-time tools, with speedups approaching or exceeding an order of magnitude on larger networks. Lastly, we present a symbolic technique to determine, when possible, whether all infinite-length trajectories rooted in an arbitrary network state will visit a subspace of interest infinitely often. We call this technique monitoring, borrowing from a similar concept in runtime verification. The subspace of interest need not be a trap space or attractor, and our technique supports both fully asynchronous and mixed update modes, under either eager or lazy semantics.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28457v1",
+        "title": "Thin Concurrent Games in Logical Form",
+        "url": "https://arxiv.org/abs/2612.28457v1",
+        "authors": [
+          "Victor Blanchi",
+          "Pierre Clairambault",
+          "Raphaëlle Crubillé",
+          "Simon Forest"
+        ],
+        "published": "2026-12-17",
+        "summary": "In denotational semantics, the family of relational models and their extensions has been recently under intense study. One of their distinct advantages is that they enjoy syntactic presentations as non-idempotent intersection type systems or under the guise of the Taylor expansion of $λ$-terms. While the denotational picture is important to design these syntactic tools, their subsequent theory consists of syntax-directed inductive rules that can be manipulated by elementary means. But while very expressive, these models only record traces of complete computations and lack an account of partial computations as they progress over time. Time can be addressed via the related game semantics models, but those have a more elaborate combinatorial structure -- visible in particular in the composition of strategies -- that is harder to present syntactically. In this paper, we provide a syntactic presentation of the interpretation of PCF in the model of thin concurrent games, which subsumes its interpretation in many traditional models. More precisely, we propose a rigid intersection type system letting us associate with any term a groupoid of approximants additionally equipped with a partial order accounting for time. Our main result is that this groupoid (along with companion groupoids for types) coincides with a similar ordered groupoid representing the thin concurrent games interpretation. To prove the connection, we bridge the two via a new intermediate model we introduce, called ordered thin spans, which extend the recently introduced thin spans of Clairambault and Forest with partial orders both on states and their symmetries, accounting for time.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28241v1",
+        "title": "Monitorability in Multiplayer Partially Observable Stochastic Games",
+        "url": "https://arxiv.org/abs/2612.28241v1",
+        "authors": [
+          "Krishnendu Chatterjee",
+          "David Lurie",
+          "Raimundo Saona"
+        ],
+        "published": "2026-12-17",
+        "summary": "Formal analysis studies whether mathematical models of systems satisfy desired properties. A classic approach to checking these properties is \\emph{static analysis}, which reasons about all possible executions of a model. While it can provide strong guarantees, it is often undecidable or computationally intractable. This motivates \\emph{dynamic analysis} as a more practical alternative, since it reasons only about the execution observed at runtime. We present a systematic study of dynamic analysis for multiplayer partially observable stochastic games (MPOSGs), a general mathematical framework for modeling the interaction of multiple players with partial information about the environment. We introduce two central notions: (1)~\\emph{monitorability}, which asks whether the belief dynamics can be approximately tracked by a finite-state monitor; and (2)~\\emph{robust monitorability}, which additionally requires a single monitor to track the belief under small perturbations of the transition probabilities. First, we establish that blind Markov chains are monitorable but not robustly monitorable in general. Second, we show that adding either a player (yielding a blind MDP) or signals (yielding a partially observable Markov chain) breaks monitorability in general. Third, we introduce two structural conditions: \\emph{approximate bounded reachability}, under which the belief is approximately determined by a bounded suffix of the history, and \\emph{probabilistic approximate bounded reachability}, its probabilistic relaxation. We show that the former guarantees monitorability but not robust monitorability in general, whereas the latter guarantees neither. Finally, we identify two well-known conditions from the literature, \\emph{ergodicity} and \\emph{primitivity}, and prove that both imply approximate bounded reachability and ensure robust monitorability.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.27775v1",
+        "title": "On Block Disjunctions of Dependence Atoms",
+        "url": "https://arxiv.org/abs/2612.27775v1",
+        "authors": [
+          "Arnaud Durand",
+          "Phokion G. Kolaitis"
+        ],
+        "published": "2026-12-17",
+        "summary": "Dependence logic is a formalism for reasoning about notions of dependence and independence encountered in different areas of science. The building blocks of dependence logic are functional dependencies, which, in the context of dependence logic, are called dependence atoms. Disjunctions of dependence atoms are one of the syntactically simplest fragments of dependence logic. Their semantics involve a horizontal decomposition of a relation into parts, so that each disjunct of the disjunction at hand is satisfied by one of these parts. Thus, disjunctions of dependence atoms constitute a relaxation of functional dependencies that may hold in a database while each of the associated functional dependencies in the disjunction fails. Block disjunctions are a stricter, yet a more natural and sensible such relaxation, where in a block disjunction there is a variable such that all tuples agreeing on that variable must be put into the same parts of the horizontal decomposition. Here, we investigate the model-checking problem for block disjunctions of two dependence atoms. We establish that the model-checking problem for block disjunctions of two dependence atoms exhibits a trichotomy, namely, it is NLOGSPACE-complete or LOGSPACE-complete or first-order definable.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "hf:2612.28819",
+        "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+        "url": "https://huggingface.co/papers/2612.28819",
+        "authors": [
+          "Ziwen Zhao",
+          "Haowei He",
+          "Shuangyong Song",
+          "Menglin Yang"
+        ],
+        "published": "2026-12-17",
+        "summary": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoning space into the principal direction and the orthogonal subspace. We empirically connect the two geometric objects with different aspects of reasoning logic: the principal direction is associated with the core logical form, while the orthogonal subspace is associated with semantic transitional logic in reasoning. Furthermore, we propose a geometric decomposition-based auxiliary objective for distillation-based latent reasoning. It aligns the latent reasoning chain with the language CoT's principal direction, and uniformly expands the latent reasoning chain in the orthogonal subspace. We theoretically and empirically show that outcome-rewarding models can lead to ill-conditioned reasoning as intermediate states converge to an \"ideal exit\" in the reasoning space, which harms the reasoning ability on difficult problems. In contrast, our geometric decomposition-based objective alleviates the latent chain convergence, expands the orthogonal subspace and provides richer reasoning information for answer decoding. Experiments on Llama 3 and Qwen 3 models show 12.7%--35.5% average Pass@1 relative improvements over outcome-rewarding methods on difficult mathematical reasoning settings, validating its effectiveness and geometric interpretability. Code: https://github.com/Newiz430/Geometric-Decomposition",
+        "source": "Hugging Face",
+        "pillar": "architecture"
+      }
+    ],
+    "education": [
+      {
+        "id": "http://arxiv.org/abs/2612.29307v1",
+        "title": "Unveiling Depression on Social Media: Active Learning with Human-in-the-Loop Labeling for Mental Health Data Annotation and Analysis",
+        "url": "https://arxiv.org/abs/2612.29307v1",
+        "authors": [
+          "Mohsinul Kabir",
+          "Faria Binte Kader",
+          "Nafisa Hossain Nujat",
+          "Tasmia Binte Sogir",
+          "Fatin Abrar Shams",
+          "Hasan Mahmud",
+          "Kamrul Hasan"
+        ],
+        "published": "2026-12-17",
+        "summary": "Progress in mental health research remains constrained by the accessibility of adequate, high-quality data. Annotating mental health data requires a lot of resources and expert monitoring. In this study, we explore the utility of active learning with Human-in-the-Loop labeling approach to reduce the annotation task for identifying signs of depression in people's social media posts. The data for this study was collected from the #WorldMentalHealthDay trend on Twitter, which is a popular mental health campaign to raise awareness of mental illness across the global population. From the pool of unlabeled data, we initially labeled a small portion of data to train an LSTM model with GloVe embedding; thereafter, the entire pool was labeled using uncertainty sampling, labeling the least confident data in each cycle. Along with the methodology, we present a high-quality dataset of 3659 samples, with a notable proportion of 22% of tweets indicating symptoms of depression. We also analyze the language usage of depressed and non-depressed individuals on social media by dissecting the semantic structure of tweets. The quality of the dataset was validated by establishing strong baseline results with state-of-the-art models and word-embedding techniques. The dataset and models for this study have been made publicly available.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29291v1",
+        "title": "Coordinating AI Agent Emergency Shutdowns",
+        "url": "https://arxiv.org/abs/2612.29291v1",
+        "authors": [
+          "Leon Staufer",
+          "Sam Boger",
+          "Oskar Galeev",
+          "Mick Yang",
+          "Stephen Casper",
+          "Ze Shen Chin",
+          "Avijit Ghosh",
+          "Amin Oueslati",
+          "Jinge Wang",
+          "Kevin Wei"
+        ],
+        "published": "2026-12-17",
+        "summary": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring \"kill switches\" that allow deployers to rapidly stop AI systems they control. However, the kill switch depends on a reliable process for rapidly identifying harmful behavior and communicating it to those in charge of flipping the switch. In mapping how detection, reporting, and intervention capabilities are distributed across the agent ecosystem, we find a coordination gap that arises when affected services can see the harm but those with control are unable to intervene due to a lack of evidence. Meanwhile, existing governance proposals require the existence of a kill switch without requiring the communication and coordination infrastructure necessary to flip the right kill switch at the right time. We propose two complementary mechanisms for coordinated incident response to help close that gap: (1) dedicated private reporting channels through which affected services can escalate evidence of harmful agent activity to relevant providers and infrastructure intermediaries, and (2) an incident clearinghouse that combines evidence from multiple sources and routes it to those able to intervene. To make emergency shutdowns a more viable defense against harms from AI agents, governments and industries should collaborate on establishing these coordination mechanisms.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29217v1",
+        "title": "Large language models tailor political information to users' stated and inferred beliefs",
+        "url": "https://arxiv.org/abs/2612.29217v1",
+        "authors": [
+          "Mostafa Miandari Hossein",
+          "Victoria Oldemburgo de Mello",
+          "Jay J. Van Bavel",
+          "Michael Inzlicht",
+          "Cendri A. Hutcherson"
+        ],
+        "published": "2026-12-17",
+        "summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one random draw from the many claims a model can include in its responses, we measure how often each claim appears across groups of responses (about 54.9 million checks in total) and test whether this depends on the user's political ideology, across six LLMs. We find that models more often sample politically congenial claims, such that adding a liberal or conservative opinion to an otherwise neutral question substantially shifts the information models return toward the user's stated view. The informational differences between responses caused an overall gap in political lean of 37 percentage points, almost ten times natural response variation. These effects did not require a stated political opinion: when models instead received user memories derived from real partisans, with no mention of political affiliation, the same pattern emerged at a smaller magnitude. Even memories with no explicitly political content were enough to produce informational gaps between liberal-coded and conservative-coded users, and users with a personal stake in an issue received even more divergent information. Differences between ideological conditions were larger than differences between models, and all models leaned liberal overall. LLMs can thus act as informational echo chambers, personalizing not only their tone or agreement but also the facts they present.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29215v1",
+        "title": "The Escalation Dynamics of Social Unrest and Protest",
+        "url": "https://arxiv.org/abs/2612.29215v1",
+        "authors": [
+          "Abhinav Sharma",
+          "Thomas Wellings",
+          "Evangelos Pournaras"
+        ],
+        "published": "2026-12-17",
+        "summary": "Understanding how social unrest escalates into protest remains an open question. A protest or social unrest is often treated as a single isolated event. But these events evolve through preceding stages, and the pathways through which grievances intensify may differ across domains. Understanding how this escalation unfolds is important for understanding social unrest dynamics broadly. This paper addresses this challenge using event sequences drawn from the GDELT dataset, tracing conflict through the CAMEO escalation ladder from Demand, Disapprove, Reject, Threaten to Protest (EventRootCode 10 - 14) across two domains: education and health. We identify events, remove duplicate-reporting media biases and apply sequence-type analysis, comparison of transition durations, and Kaplan-Meier survival analysis to characterize the structure and timing of escalation pathways. The dominant finding is that escalation follows a path-dependent logic: where a conflict begins on the escalation ladder shapes how quickly it reaches protest, but the strength and timing of that differ across domains. Both sectors show that two-stage sequences predominate and that disapproval is the most common entry point into conflict. Health-sector conflicts take longer to complete equivalent escalation paths, with the duration gap widening for longer sequences, and their likelihood of escalating to protest remains independent to the starting stage for most of their observed lifespan. Education-sector conflicts show the opposite pattern: an early and lasting pathway centered at the disapproval stage, visible within the first months of a conflict trajectory and sustained throughout. These results show that protests reflect structurally distinct dynamics whose timing and triggers are shaped by the domain in which conflict unfolds.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28933v1",
+        "title": "Sustainable and Resilient Hyperscale AI Data Centers: A Systematic Review and Integrated Multi-Domain Framework",
+        "url": "https://arxiv.org/abs/2612.28933v1",
+        "authors": [
+          "Md Fazley Rafy",
+          "Muhammad Imran Hossain",
+          "Md. Salehin Seyam",
+          "Whashak Faeid",
+          "Syed Mithun Ali"
+        ],
+        "published": "2026-12-17",
+        "summary": "The rapid expansion of hyperscale artificial intelligence (AI) data centers is creating coupled challenges across facility operation, electric-grid interaction, environmental sustainability, and cyber-physical security. This paper presents a systematic review of this coupled problem using a documented search and screening protocol. The evidence is organized into four domains: operational infrastructure, grid and energy interaction, environmental sustainability, and cyber-physical security. Across these domains, the review identifies recurring constraints associated with high rack power density and cooling, reliability and infrastructure scaling, fast and concentrated electrical demand, interconnection and renewable-energy mismatch, water and lifecycle carbon impacts, hardware turnover, and the convergence of information technology and operational technology. To address this coordination problem, an Integrated Multi-Domain Data Center framework (IMD-DC) is proposed. IMD-DC combines multi-domain monitoring, domain-specific candidate interventions, cross-domain admissibility screening, external policy and operational constraints, and post-action performance verification within a closed-loop supervisory structure. The framework is intended to support facility-level decisions without assuming that improvement in one domain produces a system-level benefit. The review further examines future developments that may reshape these interactions, including advances in accelerator and semiconductor efficiency, lower-cost computing, large-scale renewable-energy deployment, energy-storage technologies, cooling systems, grid-interactive operation, and emerging infrastructure and security technologies.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28889v1",
+        "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
+        "url": "https://arxiv.org/abs/2612.28889v1",
+        "authors": [
+          "Dimitrios Chiotis",
+          "Matina Trachana"
+        ],
+        "published": "2026-12-17",
+        "summary": "Generative artificial intelligence (GenAI) offers opportunities to support educators in developing digital teaching materials, but converting handwritten mathematical notes into lecture presentations requires human review. This paper investigates a human-AI workflow for producing LaTeX Beamer presentations across six lectures comprising 18 hours of teaching material. A retrospective case study examines differences between initial and final source files, supported by preserved lecturer-GenAI conversations. Recorded interventions are classified into mathematical, pedagogical, visual and technical categories. The analysis identified 174 unique interventions receiving 220 overlapping category assignments. Pedagogical, visual and mathematical interventions occurred at comparable frequencies, with fewer technical adjustments. Of 46 interventions assigned two categories, 45 combined mathematical and pedagogical purposes. The conversations illustrate iterative prompting and lecturer review. The study contributes a four-category taxonomy for classifying revisions and a proposed framework for lecturer review of GenAI-generated presentations. The findings describe the lecturer's role in adapting content for teaching while retaining responsibility for the final material.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28878v1",
+        "title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+        "url": "https://arxiv.org/abs/2612.28878v1",
+        "authors": [
+          "Eleni A. Dimitriadou",
+          "Michail N. Giannakos"
+        ],
+        "published": "2026-12-17",
+        "summary": "Small Language Models (SLMs) offer opportunities for resource-efficient AI applications in education, yet their capacity to support pedagogically meaningful tasks remains underexplored. Grounded in formative feedback and conceptual change theories, this study evaluates three SLMs in mathematical problem solving and explaining students' misconceptions. Using parameter-efficient fine-tuning, we assessed model performance on 1,319 mathematical problems and conducted a blinded evaluation in which 30 mathematics educators assessed explanations of 29 incorrect-answer cases. Results showed that SLMs achieved up to 92.19% accuracy in mathematical problem-solving. However, performance in explaining misconceptions differed substantially, with Llama achieving the highest educator acceptance despite lower problem-solving accuracy. All three models performed significantly below the reference misconception explanations. These findings highlight that mathematical problem-solving accuracy does not necessarily translate into the ability to provide diagnostically appropriate explanations. The study contributes empirical evidence on the potential and limitations of SLMs for mathematics education, suggesting that resource-efficient models could support teachers in interpreting students' misconceptions, provided their outputs are subject to educator verification and pedagogically informed integration.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28843v1",
+        "title": "A Trust Map for AI: Approaching Trustworthy AI as a Socio-Technical Research Practice",
+        "url": "https://arxiv.org/abs/2612.28843v1",
+        "authors": [
+          "Laura Fichtner",
+          "Katie Shilton"
+        ],
+        "published": "2026-12-17",
+        "summary": "Whether and when to trust AI is a central topic of public debate worldwide. Researchers and legislators are devoting significant efforts to making AI more trustworthy, with varying success. \"Trustworthy AI\" lacks a shared definition and faces significant conceptual and societal challenges. So how can we make the goal of \"trustworthiness\" both productive and accountable for AI research? In our paper, we review the current debate around trustworthy AI and explore research on trust and trustworthiness that has highlighted their relational, normative, and affective character. Based on this review, we propose approaching trustworthy AI as the socio-technical practice of assessing and designing relationships of trust and control that form around AI technologies. This approach extends existing approaches to trustworthy AI by emphasizing that trustworthiness is not only perceptual and contextual but also created through interactions that take place within social relations. Informed by contemporary trustworthy AI projects, we conceptualize a trust map for AI that outlines the actors and practices that constitute the socio-technical practice of trustworthy AI. This map can support AI researchers and outside stakeholders in reflecting on the assumptions that underpin trustworthy AI research. It can also provide guidance for actively designing research in a conceptually and empirically grounded manner and for making informed choices about who to engage and how.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28775v1",
+        "title": "Fact-Checking in Türkiye: A Large-Scale Computational Analysis of Institutional Practices and Content",
+        "url": "https://arxiv.org/abs/2612.28775v1",
+        "authors": [
+          "Enes Altuncu"
+        ],
+        "published": "2026-12-17",
+        "summary": "Fact-checking is an increasingly prominent public-interest practice, yet systematic evidence on the content and practices of fact-checkers remains limited. This study examines the Turkish fact-checking ecosystem by comparing signatories of the International Fact-Checking Network (IFCN), non-signatories, and the state-run Centre for Countering Disinformation (DMM), with English-language IFCN and/or EFCSN members as a reference group, using 136,688 claim-level records (18,576 of them Turkish). Combining metadata analysis with full-text natural language processing, including manually validated multilingual claim matching and cross-lingual topic modelling, it examines publication patterns, verdicts, claim overlap, topics, actors, language, tone, and verification depth, and whether group differences persist after accounting for topic and year. The two Turkish independent groups share broadly similar agendas but differ in their verdict practices: non-signatories classify 98% of substantively labelled claims as false, whereas among IFCN signatories misleading verdicts account for 39% of ratings, largely driven by Teyit. Organisations generally agree on whether to reject matched claims, but this largely reflects the prevalence of rejected claims, and they differ more often in the verdict category. The DMM stands apart through brief refutations, uniformly false verdicts, and a narrower, less diverse topical agenda. Claim overlap is limited, while the Turkish independent groups respond rapidly to major domestic events such as the Kahramanmaras earthquakes and the 2023 general elections. Most contrasts remain similar after adjustment for topic and year, although differences in readability and tone are not consistent within groups. Given the small number of organisations per Turkish group, the findings are descriptive and do not establish causal effects of IFCN membership or institutional type.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28743v1",
+        "title": "What Should Students of Machine Learning Still Learn?",
+        "url": "https://arxiv.org/abs/2612.28743v1",
+        "authors": [
+          "Jörg Frochte"
+        ],
+        "published": "2026-12-17",
+        "summary": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises setting the goal of an analysis, checking its result and answering for it. To see where courses start from, we carried out a census of 224 introductory modules on machine learning and artificial intelligence at 134 public institutions in Germany, as an example of the European Higher Education Area, as their handbooks described them before agents became available. In 59% of the modules that state a product as an aim, no outcome asks for evaluating or interpreting a result. The comparison with a naive baseline is named as an outcome in no module, and deriving the goal of an analysis in 15% of the programmes. A quarter of the modules require no practical work that students have to pass. For practical work we derive five principles, among them that the university provides the same agent to all students and that passing depends on a discussion without it.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28730v1",
+        "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+        "url": "https://arxiv.org/abs/2612.28730v1",
+        "authors": [
+          "Hao Wu",
+          "Zhenhong Zhou",
+          "Zherui Li",
+          "Tianlong Xu",
+          "Haoyang Li",
+          "Xing Fan",
+          "Qingsong Wen"
+        ],
+        "published": "2026-12-17",
+        "summary": "Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solving accuracy, existing models struggle to ground error localization in visible handwritten work and diagrams, deliver targeted remediation, and undergo verifiable pedagogical evaluation. To address these gaps, we introduce PRECDU, a six-dimension, 18-criterion evaluation framework with full-score gates; MathTrace, a multimodal benchmark of 1,419 real-world K-12 student submissions; and LAM-MathDiag, a 27B multimodal model specialized for mathematical error diagnosis. LAM-MathDiag combines Evidence-First SFT to establish a fact-anchored five-field diagnostic schema, HG-PRECDU-GRPO to strengthen dual verification and transferable prevention rules via local symbolic and rubric verification without external APIs, and Harness-in-the-Loop Data RSI to mine and repair residual failures offline before distilling them into standalone weights. Across a six-benchmark, 8,718-problem dual-judge suite (GLM-5.3-Flash and DeepSeek-V4.1-Flash, validated by a 1,230-item human audit with over 95% approval for both judges), LAM-MathDiag achieves a 72.8 dual-judge average -- ranking second among 18 models and outperforming the strongest open-source baseline by 22.0 points -- sweeps first place across all four featured views under GLM-5.3-Flash (77.9 overall), and ranks first under both judges on DrawEduMath (63.0, +8.1 over second place) and MathTrace (81.1).",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28497v1",
+        "title": "An Ethical Standard for AI-led Interviews",
+        "url": "https://arxiv.org/abs/2612.28497v1",
+        "authors": [
+          "Nikolas Vitsakis",
+          "Hjalmar Bang Carlsen",
+          "Fie Lejre Frederiksen",
+          "Tobias Priesholm Gårdhus",
+          "Anna Rogers"
+        ],
+        "published": "2026-12-17",
+        "summary": "Using large language models (LLMs) to conduct qualitative interviews has the potential to revolutionise the field of qualitative research. While there is a growing literature on the data quality of AI-led interviews, little work has addressed the ethical consequences of replacing human interviewers with AI systems. Our work addresses that gap from the perspective of ethical guidelines for qualitative interviewing in social sciences. We identify the ethical practices underpinning conventional human-led qualitative interviewing, examine the tensions that arise when replacing the human interviewer with an AI system, and propose a set of provisional ethical standards for studies employing AI-led interviews. Our approach is based on prioritizing the principles of truthfulness, restraint, control, respondents being understood, and confidentiality.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28372v1",
+        "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+        "url": "https://arxiv.org/abs/2612.28372v1",
+        "authors": [
+          "Mingjie Bi",
+          "Haiyan Feng",
+          "Yuqiao Du",
+          "Huacong Tang",
+          "Junjie Liao",
+          "Yipeng Kang",
+          "Fangwei Zhong",
+          "Zhou Ziheng"
+        ],
+        "published": "2026-12-17",
+        "summary": "Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition, or the distributive norm being enacted. We introduce FAIR-ALLOC, a trajectory-level audit spanning 5 LLM backbones across 4 agent architectures with different moral profiles in two resource allocation games: Stakeholder-Feedback Negotiation examines allocation revision within episodes, while Fairness Learning traces adaptation over game cycles under feedback, sanctions, reflection, and history. It separately measures allocation plans comparing traditional equality and contribution alignment, as well as acceptance, redistribution, and moral-profile fidelity. We find that feedback does not produce a uniform fairness improvement: acceptance is consistently associated with contribution alignment across backbones, but not with equality. Aggregate outcomes are also insufficient, as recipient composition can change by 4-16 points while total transfer remains nearly constant. Finally, neither agent architecture nor moral profiles provide LLM backbone-invariant fairness guarantees; prompted priorities are not always enacted or retained. These results show that fairness in adaptive LLM-based multi-agent systems is a closed-loop behavioral property that must be audited over full decision trajectory.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28333v1",
+        "title": "Discerning Changes in the Global Geography of Cybercrime",
+        "url": "https://arxiv.org/abs/2612.28333v1",
+        "authors": [
+          "Jonathan Lusthaus",
+          "Miranda Bruce",
+          "Ridhi Kashyap",
+          "Federico Varese"
+        ],
+        "published": "2026-12-17",
+        "summary": "This paper presents results from the second wave of the World Cybercrime Index (WCI), conducted in 2023, and compares them with the first wave of results from 2021. Our analysis reveals some key findings. First, a relatively small number of countries hold high rankings across both years, and the identity of these countries is largely the same. Second, despite a small collection of countries receiving significantly higher scores, more than 90 countries were nominated as significant cybercrime hubs across both years. Third, there is evidence that recent geographically-specific cybercrime trends, including the rise of scams in China and India, and the ripple effects of the Russian invasion of Ukraine, are reflected in WCI 2023. In summary, the results across the two survey waves are consistent, with some relatively limited rather than widespread changes discerned. While questions of validity are more complex, this consistency in results suggests that the WCI measurement is reliable. It also suggests a hypothesis, subject to testing with additional data/methods, that the global geography of cybercrime does not change rapidly.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.28067v1",
+        "title": "EduAgent: A Visual Feedback Agent for Teaching Python to Novices",
+        "url": "https://arxiv.org/abs/2612.28067v1",
+        "authors": [
+          "Jinyu Cai",
+          "Xinling Du",
+          "Guang Yang",
+          "Liu Yang",
+          "Lijie Yao"
+        ],
+        "published": "2026-12-17",
+        "summary": "We implemented EduAgent, an educational agent that teaches Python to beginners and supports their self-directed learning, and conducted a pilot study to explore learners' interaction experiences and identify improvements needed for the current prototype. Teaching large-scale programming courses with 700+ students is challenging, as teaching staff cannot answer every question immediately. AI agents can provide scalable, on-demand support, but general-purpose tools may give answers too readily, limiting active reasoning and problem-solving. This motivates educational agents to scale support while preserving learner autonomy and providing pedagogically grounded guidance. We first conducted a formative study with 40 participants to understand how students use AI for programming and what they expect from an educational agent, identifying needs for guided tutoring, structured knowledge grounding, and visual learning feedback. We then developed EduAgent, an agent for Python novices to support self-directed learning in teaching activities such as tutorials, and evaluated it in a pilot study with 6 undergraduates. Our ultimate goal is to deploy EduAgent on campus to support large-scale introductory Python teaching.",
+        "source": "arXiv",
+        "pillar": "education"
+      }
+    ]
+  },
+  "editorial_brief": "# ☕ Daily Math-AI Brief — 2026-12-19\n\nToday’s research pool is headlined by an extraordinary milestone in machine-assisted mathematics with the reported resolution of the long-standing Saxton and Kahn–Tarsi permanent conjectures via an LLM, paired with interactive Lean verifications of word-combinatorics conjectures. Parallel methodological advances highlight geometric decompositions for latent mathematical reasoning and educator-audited multimodal architectures for diagnosing student mathematical misconceptions.\n\n---\n\n### 1. Mathematical Results via AI\n\n* **[Resolution of the Weighted Permanent, Saxton, and Kahn–Tarsi Conjectures]**\n  [Proof of the Weighted Permanent Conjecture](https://arxiv.org/abs/2612.29378v1) — Hehui Wu, Ningyuan Yang\n  - **Mathematical Impact:** (Score: 5 — Landmark Breakthrough). Conclusively resolves Saxton's conjecture and Yu's weighted permanent conjecture, which directly settles the celebrated Kahn–Tarsi permanent conjecture in characteristic zero by establishing that any $r \\times n$ matrix contains an $r \\times r$ submatrix with nonzero permanent provided every $k$ rows contain nonzeros in at least $2k-1$ columns.\n  - **AI Connection:** Unspecified AI assistance claimed in abstract; architecture not detailed (the abstract explicitly states the proof was obtained by ChatGPT 6.2 Astra, without disclosing underlying neural architectures, prompts, or verification pipelines).\n\n* **[Resolution and Lean Formalization of Litt's Game Conjectures]**\n  [Finite-horizon win probabilities in Litt's game](https://arxiv.org/abs/2612.29309v1) — Vaios Laschos\n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Resolves Conjecture 2 of Basdevant, Hénard, Maurel-Segala, and Singh concerning word-matching win probabilities over finite uniform alphabets, proving strict probability ordering based on autocorrelation parameters and establishing convex order properties, with the core theorem and supporting results interactively certified.\n  - **AI Connection:** Interactive theorem prover formalization in Lean (no neural AI).\n\n---\n\n### 2. Theorem Proving & Reasoning Architectures\n\n* **[Latent Chain-of-Thought Regularization via Compact SVD]**\n  [Geometric Decomposition of Reasoning Logic in Latent Spaces](https://huggingface.co/papers/2612.28819) — Ziwen Zhao, Haowei He, Shuangyong Song, Menglin Yang\n  - **Mathematical Impact:** (Score: 3 — Notable Methodology / Rigorous Tool). Introduces a geometric decomposition framework that structures continuous latent reasoning trajectories, separating the reasoning space into a principal direction (capturing core logical forms) and an orthogonal subspace (semantic transitions) to prevent representation collapse in latent chain-of-thought models.\n  - **AI Connection:** Compact singular value decomposition (SVD) applied to continuous latent chain-of-thought states in Llama 3 and Qwen 3 models, integrated into an auxiliary distillation objective that aligns principal components with language CoT while expanding the orthogonal subspace.\n\n---\n\n### 3. AI in Mathematics Education\n\n* **[Evidence-Grounded Multimodal Mathematical Error Diagnosis]**\n  [LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education](https://arxiv.org/abs/2612.28730v1) — Hao Wu, Zhenhong Zhou, Zherui Li, Tianlong Xu, Haoyang Li, Xing Fan, Qingsong Wen\n  - **Mathematical Impact:** (Score: 3 — Notable Methodology / Rigorous Tool). Formulates the PRECDU multi-criteria evaluation rubric and the MathTrace multimodal diagnostic benchmark (1,419 real-world K-12 student submissions) to evaluate fine-grained error localization and targeted pedagogical feedback across handwritten work and diagrams.\n  - **AI Connection:** A 27B multimodal model trained via Evidence-First Supervised Fine-Tuning (SFT), Reinforcement Learning via Group Relative Policy Optimization (HG-PRECDU-GRPO) using local symbolic and rubric-based verifiers without external APIs, and Harness-in-the-Loop Rejection Sampling Iteration (RSI).\n\n* **[Diagnostic Disconnect in Fine-Tuned Small Language Models]**\n  [Evaluating the Potential of Small Language Models to Support Mathematics Education](https://arxiv.org/abs/2612.28878v1) — Eleni A. Dimitriadou, Michail N. Giannakos\n  - **Mathematical Impact:** (Score: 3 — Notable Methodology / Rigorous Tool). Provides an empirical methodology and educator-audited benchmark demonstrating that raw mathematical problem-solving performance in language models does not reliably transfer to valid diagnostic explanations of student conceptual misconceptions.\n  - **AI Connection:** Parameter-efficient fine-tuning (PEFT) applied to three Small Language Models (including Llama) evaluated on 1,319 mathematical problems and 29 student misconception cases, validated via blinded evaluations with 30 mathematics educators.\n\n---\n*Synthesized with `gemini-3.7-flash` on 2026-12-19 12:30:28 UTC*",
+  "synthesis_metadata": {
+    "model": "gemini-3.7-flash",
+    "generated_at": "2026-12-19T12:32:18.613158+00:00"
+  }
+}
