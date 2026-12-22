@@ -1,0 +1,633 @@
+{
+  "updated_at": "2026-12-22T12:30:34Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.35520v1",
+        "title": "New lower bounds for the parity of multipartitions",
+        "url": "https://arxiv.org/abs/2612.35520v1",
+        "authors": [
+          "Liuquan Wang"
+        ],
+        "published": "2026-12-21",
+        "summary": "Let $p_k(n)$ count the $k$-multipartitions of $n$. For each fixed $k\\ge1$, we prove that the numbers of even and odd values of $p_k(n)$ for $0\\le n<X$ are both $\\gg_k X^{4/5}/\\log X$. For ordinary partitions this raises the exponent from $3/4$ to $4/5$. Let $d$ be the largest power of two dividing $k$. In every residue class modulo $t$ containing a multiple of $d$, both counts are $\\gg_k X^{4/5}/(t^{9/5}\\log X)$ uniformly for powers of two $t\\leδ_k X^{1/6}$, where $δ_k>0$ depends only on $k$. The key estimate concerns polynomials in $1/η(24z)$ over $\\mathbb F_2$ where $η(z)$ is the Dedekind eta function. A norm argument in a cyclic extension bounds the sum of the least exponents in specified residue classes independently of the degree. This allows a single pair of primes to yield many values of both parities in each progression.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35504v1",
+        "title": "Resolutions of random designs and regular hypergraphs",
+        "url": "https://arxiv.org/abs/2612.35504v1",
+        "authors": [
+          "Jianfeng Hou",
+          "Yixiao Zhang"
+        ],
+        "published": "2026-12-21",
+        "summary": "A resolution of a hypergraph is a partition of its edge set into perfect matchings. We give a general criterion for a regular $k$-uniform hypergraph to admit a resolution. Under the same assumptions, we also obtain an asymptotically sharp lower bound on the number of resolutions. Our results have the following applications. (i) For fixed $2\\le t<k<2t$, almost every Steiner system $S(t,k,n)$ is resolvable as $n$ tends to infinity through admissible multiples of $k$. In particular, almost every Steiner triple system of order $n\\equiv3\\pmod6$ is resolvable, proving a conjecture of Ferber and Kwan. (ii) For the same $t$ and $k$, a uniformly random orthogonal array $\\operatorname{OA}(q^t,k,q,t)$ decomposes into $q^{t-1}$ transversals with high probability. This extends the result of Bowtell and Montgomery on Latin squares to Latin hypercubes and more general orthogonal arrays. (iii) For fixed $1\\le\\ell<k$, we give asymptotically sharp Dirac conditions for the resolvability of regular $k$-uniform hypergraphs in terms of the minimum $\\ell$-degree and the minimum positive $\\ell$-degree. We also treat the balanced $k$-partite case. These results answer a question of Cheng, Glock and Lane and confirm their conjecture on $1$-factorizations of regular $k$-partite hypergraphs. (iv) In each case, our lower bound on the number of resolutions matches the entropy upper bound of Dai, Divoux and Kelly up to a factor of $\\exp(o(m))$, where $m$ is the number of edges. This confirms the counting conjecture of Cheng, Glock and Lane for Dirac hypergraphs and answers two questions of Tang and Zhao on random Steiner triple systems and Latin squares.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35498v1",
+        "title": "On subgraph thresholds in random Cayley sum graphs",
+        "url": "https://arxiv.org/abs/2612.35498v1",
+        "authors": [
+          "Felix Joos",
+          "John Larkin",
+          "Letícia Mattos"
+        ],
+        "published": "2026-12-21",
+        "summary": "For $n \\geq 3$ prime and $S \\subseteq \\mathbb{Z}_n$, the Cayley sum graph $Γ_S$ has vertex set $\\mathbb{Z}_n$, with two distinct vertices $x,y$ adjacent if and only if $x+y \\in S$. In 2005, Green asked the following question: to what extent does choosing a $p$-random subset $S \\subseteq \\mathbb{Z}_n$ and forming $Γ_S$ simulate the selection of a binomial random graph on $n$ vertices? Motivated by this problem, we show that in the random Cayley sum graph $Γ_p$, the thresholds for containing $K_k$ and $C_\\ell$ coincide with those in $G_{n,p}$ for all $3 \\le k = o(\\log n)$ and $5 \\le \\ell \\le n/15$. For cycles, this follows from a deterministic statement: if $n$ is sufficiently large, then $Γ_S$ contains $C_\\ell$ for every such $\\ell$ and every 4-set $S$. In contrast, and perhaps surprisingly, the thresholds differ for $K_{s,t}$ whenever $2 \\le s \\le t \\le e^{O(s)}$ and $st =o(\\log n)$. Inspired by the work of Green, our main tool is a linear-algebraic method for counting sets and pairs of sets with small restricted sumsets, based on rank bounds for matrices which encode sumset collisions.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35427v1",
+        "title": "Cut-off for the nxnxn Rubik's cube walk",
+        "url": "https://arxiv.org/abs/2612.35427v1",
+        "authors": [
+          "Bob Hough"
+        ],
+        "published": "2026-12-21",
+        "summary": "Consider the $n\\times n\\times n$ cube in which every sticker carries its own label, scrambled by independent signed quarter turns of single slices. For the uniform choice among the $6n$ moves we prove total variation cutoff at \\[ t_{\\mathrm{mix}}=\\frac{\\log(24!/2)}{4}\\,\\frac{n^2}{\\log n}\\bigl(1+O(\\log\\log n/\\log n)\\bigr), \\] for both parities of $n$. The constant is exactly what counting words forces: a random word supplies $\\log(6n)$ nats per step and the group has $\\tfrac14\\log(24!/2)\\,n^2+O(n)$ nats. When the frequency of outer (face) turns is allowed to vary, a second mechanism competes: the relative permutation of two centre orbits is randomized only by faces, at rate $\\log(23/15)$ per face, and the cutoff location is the larger of the two times. Conditioning on the face calendar separates the mechanisms and yields a Gaussian profile when faces dominate. Forbidding the middle slices of an odd cube changes the face constant. The upper bound rests on a conditional entropy inequality for one row of centre pairs, a timing estimate that extracts the entropy hidden in the arrival times of turns, and a single truncation of the path measure that controls all projections on sparse pair graphs simultaneously. Finite group and character calculations enter as exact, replayable computations.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35425v1",
+        "title": "Local heights on non-split Cartan modular curves",
+        "url": "https://arxiv.org/abs/2612.35425v1",
+        "authors": [
+          "Jennifer S. Balakrishnan",
+          "J. Steffen Müller",
+          "Jan Vonk"
+        ],
+        "published": "2026-12-21",
+        "summary": "We prove that the modular curves $X_{ns}^+(19)$ and $X_{ns}^+(23)$ each have precisely seven rational points, and that $X_{ns}^+(29)$ and $X_{ns}^+(31)$ each have eight rational points, all of which are CM. The proof uses quadratic Chabauty, relying on an explicit determination of the local heights at the prime of bad reduction. For arbitrary prime levels $N$, we establish an instance of the Jacquet--Langlands correspondence for non-split Cartan modular curves, identifying the cohomology of the supersingular components of a semistable model with subspaces of a certain quaternionic Brandt module. This yields an algorithm for computing the local heights at the bad prime in the family $X_{ns}^+(N)$. We describe how large language models were used to search for plane models suitable for the remaining $p$-adic computations and to optimise our earlier algorithms for quadratic Chabauty.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35409v1",
+        "title": "On Boyd's conjecture and the spectrum of the Mahler measure for non-reciprocal polynomials",
+        "url": "https://arxiv.org/abs/2612.35409v1",
+        "authors": [
+          "Paul M Voutier"
+        ],
+        "published": "2026-12-21",
+        "summary": "We prove that the smallest limit point of the set of Mahler measures of irreducible non-reciprocal integer polynomials is $M(1+x+y)=1.38135644\\ldots$, establishing the irreducible case of a conjecture of Boyd (which, together with a strong form of Lehmer's conjecture, implies the full Boyd conjecture). This follows from a sharp strengthening of a conjecture of Flammang, which enables us to determine the entire spectrum of such Mahler measures below $1.39567805\\ldots$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35366v1",
+        "title": "On Tate--Shafarevich groups of one-dimensional families of semi-abelian varieties over global function fields",
+        "url": "https://arxiv.org/abs/2612.35366v1",
+        "authors": [
+          "Ziyang Zhang"
+        ],
+        "published": "2026-12-21",
+        "summary": "Let $C$ be a smooth geometrically integral curve over a global function field $k$ of characteristic $p>0$, and let $K=k(C)$. We study Tate--Shafarevich groups defined by local triviality at the completions of $K$ associated with closed points of $C$. Under suitable hypotheses, we prove their finiteness for constant semi-abelian varieties, extending results of Harari and Szamuely over number fields to global function fields. In the abelian case, our results include the $p$-primary torsion and extend the prime-to-$p$ finiteness theorem of Saïdi and Tamagawa. Finally, we exhibit a constant smooth connected wound unipotent group with an infinite Tate--Shafarevich group over a supersingular elliptic curve.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35345v1",
+        "title": "Logarithmic lower bound for longest path transversals",
+        "url": "https://arxiv.org/abs/2612.35345v1",
+        "authors": [
+          "Yanmohan Wang",
+          "Ziyuan Zhao"
+        ],
+        "published": "2026-12-21",
+        "summary": "For each fixed positive integer $r$, we construct arbitrarily large $r$-connected graphs on $n$ vertices in which every vertex set meeting all longest paths or all longest cycles has size $Ω(\\log n)$. This gives a negative answer to a question of Walther and Zamfirescu in a strong form.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35337v1",
+        "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+        "url": "https://arxiv.org/abs/2612.35337v1",
+        "authors": [
+          "Nhan Pham",
+          "Harikrishna Sivvala",
+          "Manisha Verma",
+          "Biswa Sengupta"
+        ],
+        "published": "2026-12-21",
+        "summary": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic graphs (DAGs), our guarantee requires non-harm for every parent-correctness configuration. Counterexamples show how local improvements can be reversed downstream and why pooled checks across task types can fail. We analyze fixed-round loops and stopping at first acceptance, and derive criteria for loop placement, verifier quality, and certification from finite data. Lean~4 with Mathlib checks central results under these assumptions; written extensions are identified separately. Exploratory experiments on Grade School Math 8K (GSM8K) found equal observed accuracy across four policies and the lowest realized cost for one-pass generation. A controlled tool-call study compares checking and repair policies across several settings with injected errors.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35335v1",
+        "title": "The minimum degree of a point of period five for a quadratic polynomial over the rationals",
+        "url": "https://arxiv.org/abs/2612.35335v1",
+        "authors": [
+          "Chatchawan Panraksa"
+        ],
+        "published": "2026-12-21",
+        "summary": "A point that first returns to itself after five iterations of a quadratic polynomial over the rationals has degree at least five. For $z^2+c$ with rational $c$, equality holds precisely at the fifteen points on the three known cycles for $c=-2,-16/9,-64/9$. This proves the conjecture of Wang and Zhang on quadratic fields. The obstruction in degrees two, three and four comes from pairs and triples of cycles with the same parameter. On the genus-two curve parametrizing cycles, we choose a coordinate at each pole of the parameter function. For points with the same parameter the coordinates then agree up to sign. This allows us to determine the first nonzero term of a sum of $p$-adic integrals. We also show that for each quadratic polynomial over the rationals, the primes $p$ at which it has no point of exact period five over the $p$-adic numbers have natural density at least one third.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35334v1",
+        "title": "Nonvanishing of Siegel Poincaré Series of Arbitrary Degree",
+        "url": "https://arxiv.org/abs/2612.35334v1",
+        "authors": [
+          "Yujiao Jiang",
+          "Qizhi Zhang"
+        ],
+        "published": "2026-12-21",
+        "summary": "Let $n\\ge2$ be an integer and let $T$ be a positive definite half-integral symmetric $n\\times n$ matrix. We prove that the Siegel Poincaré series of weight $k$ and index $T$ on $\\mathrm{Sp}_{2n}(\\mathbb{Z})$ is nonzero for all sufficiently large even $k$ whenever $\\det T\\le\\exp(c_n\\sqrt{k})$, where $c_n>0$ depends only on $n$. For odd $n\\ge3$, this range extends to $\\det T\\le\\exp(c'_n k)$, with $c'_n>0$ depending only on $n$, whenever the $2$-adic valuation of $\\det T$ is at most $1$ and the odd part of $\\det(2T)$ is squarefree. For $n=1$ and every even $k\\ge16$, we prove that the $m$-th Poincaré series of weight $k$ on $\\mathrm{SL}_2(\\mathbb{Z})$ is nonzero whenever the odd part of $m\\ge1$ is at most $\\exp(k/50)$. The proofs construct cusp forms with nonzero Fourier coefficients from Siegel Eisenstein series by iterating the theta operator modulo an odd prime and taking linear combinations across weights modulo powers of $2$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35331v1",
+        "title": "Pure discrete spectrum of one-dimensional $S$-adic tilings",
+        "url": "https://arxiv.org/abs/2612.35331v1",
+        "authors": [
+          "Valérie Berthé",
+          "Clemens Müllner",
+          "Yasushi Nagai",
+          "Wolfgang Steiner",
+          "Jörg Thuswaldner"
+        ],
+        "published": "2026-12-21",
+        "summary": "Let $S$ be a set of substitutions over a finite alphabet. Sequences of substitutions from this set, i.e., elements of $S^\\mathbb{N}$, define $S$-adic sequences and tilings of the line by intervals, so-called $S$-adic tilings. We give a combinatorial criterion for an $S$-adic tiling flow to have pure discrete spectrum. This criterion extends known criteria in the sense that it also works for nonunimodular substitutions. Moreover, it is easier to state than the criteria that have been established so far. Using this new criterion, we provide a metric result on pure discrete spectrum of $S$-adic tiling flows (again including the nonunimodular case) under a Pisot type condition. Our proofs are completely different from the proofs employed to obtain pure discrete spectrum of $S$-adic tiling flows in the unimodular case. They are based on a criterion for discreteness of diffraction measures that goes back to Gouéré (2005). We apply our results to the Reverse algorithm, a multidimensional continued fraction algorithm that generates sequences of matrices that are not all unimodular. Superimposing substitutions on these matrices, we exhibit a class of nonunimodular $S$-adic sequences that give rise to $S$-adic tiling flows having pure discrete spectrum. In further examples we show pure discrete spectrum results for $S$-adic sequences defined in terms of Fibonacci and Thue--Morse substitutions, as well as for regular Toeplitz sequences.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35329v1",
+        "title": "Farey fractions, triangular numbers, and two conjectures of Yang on random toric surfaces",
+        "url": "https://arxiv.org/abs/2612.35329v1",
+        "authors": [
+          "Doan Quang Tien"
+        ],
+        "published": "2026-12-21",
+        "summary": "For an integer $h\\ge 1$ let $Σ_h$ be the complete fan in $\\mathbb{R}^2$ whose rays are spanned by all primitive lattice vectors of sup-norm at most $h$. Jay Yang conjectured that the proportion of rays $ρ$ of $Σ_h$ whose torus-invariant divisor satisfies $D_ρ^2\\le -k$ tends to $2/T_k$ as $h\\to\\infty$, where $T_k=k(k+1)/2$ is the $k$-th triangular number. We prove this in a sharp form: the number of such rays is exactly eight times the number of primitive lattice points in an explicit triangle of area $h^2/T_k$, and it equals $48h^2/(π^2T_k)+O((h/k)\\log h)$ uniformly in $k$. The proof rests on a dictionary: $Σ_h$ consists of eight copies of the Farey sequence of order $h$, and $-D_ρ^2$ is the index of a Farey fraction in the sense of Hall and Shiu. In this language the conjectured limit is a consequence of a theorem of Hall and Shiu from 2003, a connection that seems to have gone unnoticed. We then use the dictionary in both directions. On the toric side we prove Yang's second conjecture, on singularities of prescribed index of random toric surfaces, determine the limiting probability of smoothness inside both threshold windows of Yang's model, and show that the limit $2/T_k$ does not depend on the norm used to truncate the fan. On the arithmetic side we find that Hall and Shiu's identity for the sum of the Farey indices is Noether's formula for the surface $X(Σ_h)$, and we obtain a new exact identity: for $h\\ge 2$ the fan $Σ_h$ has as many rays with $D_ρ^2=-1$ as rays with $D_ρ^2\\le -3$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35306v1",
+        "title": "The maximum size of a two-distance set in dimension 23",
+        "url": "https://arxiv.org/abs/2612.35306v1",
+        "authors": [
+          "Chin-Yen Lee",
+          "Wei-Hsuan Yu"
+        ],
+        "published": "2026-12-21",
+        "summary": "We prove that every two-distance set in the twenty-three-dimensional Euclidean space has at most 277 points. The construction of Ge, Koolen, and Munemasa attains this bound. The upper bound follows from an arithmetic obstruction for integral squared distances, combined with the Larman--Rogers--Seidel theorem. We also obtain necessary binary rank conditions for extremal configurations. Together with a theorem of Yi, the result determines the maximum size of an isosceles set in $\\mathbb R^{23}$ as 278.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35291v1",
+        "title": "LU Factorization Criterion via Rank Profile Matrices",
+        "url": "https://arxiv.org/abs/2612.35291v1",
+        "authors": [
+          "Pavel Okunev"
+        ],
+        "published": "2026-12-21",
+        "summary": "We prove that an $n\\times n$ matrix over a field admits an LU factorization if and only if, for each $1\\le k\\le n$, the union of the first $k$ rows and the first $k$ columns of its rank profile matrix contains at most $k$ ones. We recover the Johnson-Okunev rank criterion as a corollary.",
+        "source": "arXiv",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.35042v1",
+        "title": "From Reduction-Free to Algorithmic Normalisation in Dependent Type Theory",
+        "url": "https://arxiv.org/abs/2612.35042v1",
+        "authors": [
+          "Thiago Felicissimo",
+          "Meven Lennon-Bertrand",
+          "Yann Leray"
+        ],
+        "published": "2026-12-21",
+        "summary": "Type theory implementations decide conversion by means of normalisation algorithms that compute normal forms incrementally, alternating between eta-expansions and weak-head reductions. On the other hand, recent works have proposed conceptual proofs of reduction-free normalisation, an abstract property that does not directly justify these algorithms. In this work we show that algorithmic normalisation can be proven from reduction-free normalisation, plus injectivity and disjointness of type formers. Our analysis isolates the property of completeness of weak-head reduction as the main required lemma, for which we give a proof based on rewriting. We also discuss how our results can be used to justify practical conversion checkers. In short, our work bridges the gap between modern normalisation proofs (which focus on the reduction-free statement) and the kinds of checkers found in popular proof assistants such as Lean, Rocq and Agda.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34760v1",
+        "title": "Formal Theorem Proving with Lean World Models",
+        "url": "https://arxiv.org/abs/2612.34760v1",
+        "authors": [
+          "Lazar Milikic",
+          "Etienne Bamas",
+          "Vladyslav Shashkov",
+          "Rares-Darius Buhai",
+          "Radu Vintan",
+          "Ola Svensson",
+          "Emmanuel Abbe",
+          "Viktor Kunčak"
+        ],
+        "published": "2026-12-21",
+        "summary": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. Many also use informal reasoning distilled from larger, more expensive models before writing Lean proofs. We propose to train a \\emph{Lean world model}, where the prover predicts Lean's goal states and error messages alongside its proof steps, learning explicit \\emph{Lean-level reasoning} from Lean's feedback rather than from a large LLM teacher. Because it predicts errors, it can repair a proof within the same response, using the failed attempt and its predicted diagnosis. We train 4B and 8B Qwen3 models by supervised fine-tuning on feedback-annotated proofs followed by reinforcement learning (GRPO), and compare them with a standard prover trained through the same stages on targets without Lean annotations. After GRPO, the 8B world-model prover reaches $75.54\\%$ mean pass@32 on miniF2F and $16.35\\%$ on ProofNet, against $70.36\\%$ and $13.93\\%$ for the standard prover. Without informal reasoning, the world-model prover nearly matches the standard prover with distilled reasoning on miniF2F and leads it on ProofNet. As a bonus, the world-model prover can spot many of its own mistakes before Lean checks its proofs. It flags $70.6\\%$ of attempts that Lean rejects on miniF2F ($98.5\\%$ precision) and $58.7\\%$ on ProofNet ($100\\%$ precision). We release the data and models on Hugging Face and the code on GitHub.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34346v1",
+        "title": "Prequadratic Diophantine Satisfiability: Is NEXPTIME-Complete",
+        "url": "https://arxiv.org/abs/2612.34346v1",
+        "authors": [
+          "Domenico Cantone"
+        ],
+        "published": "2026-12-21",
+        "summary": "A prequadratic Diophantine system consists of linear integer constraints together with inequalities of the form $x\\le yz$ over the nonnegative integers. Givan, McAllester, Witty, and Kozen proved that the satisfiability problem for such systems is in NEXPTIME and conjectured that it is in NP. We prove that it is NEXPTIME-complete. A short prequadratic system can force a doubly exponential integer, which in turn allows us to express exact multiplication on a large bounded domain. Using the Chinese remainder theorem, we then represent exponentially long Boolean tables and certify their positions by arithmetic constraints. This yields a polynomial-time reduction from dependency quantified Boolean formulas. As a consequence, consistency of XML specifications with absolute primary multi-attribute keys and unary foreign keys is NEXPTIME-complete, even for nonrecursive document type definitions, document trees of depth at most one, and keys of arity at most two.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34236v1",
+        "title": "Interpolation in the Logic of Here and There",
+        "url": "https://arxiv.org/abs/2612.34236v1",
+        "authors": [
+          "Christoph Wernhard"
+        ],
+        "published": "2026-12-21",
+        "summary": "The logic of here and there (HT), or Gödel's $G_3$, is a three-valued superintuitionistic logic that plays a central role in logic programming. We prove Craig interpolation, right-uniform interpolation and left-uniform interpolation for HT, with constructive proofs intended as foundation for practical applications of interpolation in answer set programming. Our technical framework is three-layered, bridging HT and classical logic with a three-valued mediator logic, NHNNF. The interpolation theorems then specify how to construct an interpolant at each layer from one at the layer below, using classical logic as base where constructions are known and implemented. The construction of an HT interpolant involves a formula transformation that semantically strengthens the underlying NHNNF interpolant to an HT formula. We investigate this in detail. A semantic characterization of NHNNF linked to that of HT indicates that NHNNF is more than an ad-hoc tool. Semantically, it generalizes HT. Its natural syntax is a negation normal form with a straightforward correspondence to classical logic. The mediator logic enables to address advanced reasoning tasks, such as interpolation, largely within a three-valued nonclassical framework, while supporting the transfer of results from classical logic and the use of implemented classical automated reasoning tools.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.33645v1",
+        "title": "Beyond Verified Code: Residual Proof Admission for Agentic Engineering",
+        "url": "https://arxiv.org/abs/2612.33645v1",
+        "authors": [
+          "Christopher Koch"
+        ],
+        "published": "2026-12-20",
+        "summary": "A proof-producing agent may satisfy a verifier while establishing less than the approved requirement demands. Residual Proof Admission (RPA) combines scope-aligned conditional certificates over a fixed operating domain and returns the forbidden outcomes they do not exclude. We characterize adequacy, repair, requirement transport, and exact loss of adequacy under certificate withdrawal. Exclusion-support sets identify minimal withdrawal cuts; shared checker dependencies are treated as common causes, not independent evidence. A finite implementation agrees with a separate implementation-enumerating oracle on 425,984 configurations. A further 786,432 withdrawal configurations validate the support index, including 160,356 checks of the cut characterization from adequate baselines. An SMT-LIB prototype executes 123 queries with Z3 on 23 constructed expression-level cases and four diagnostics. All 27 local contract checks for the 23 main cases pass, yet nine programs violate their requirements; RPA rejects those cases and separately identifies five correct programs with insufficient evidence. Integer cases use unbounded arithmetic rather than finite lookup tables. We retain separate trust-eligibility and effect-authorization checks, and model lost acknowledgments without assuming a cross-network atomic transaction. The contribution is a change-aware, residual-producing evidence interface, not a new proof logic. The experiments do not establish native-code verification, production enforcement, or benefits on industrial tasks.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.33466v1",
+        "title": "Lean Proofs of Two Generalizations of the Brocard-Ramanujan Conjecture",
+        "url": "https://arxiv.org/abs/2612.33466v1",
+        "authors": [
+          "Florent Tariolle"
+        ],
+        "published": "2026-12-20",
+        "summary": "We give unconditional, machine-checked proofs in Lean 4 of two classifications that generalize the Brocard-Ramanujan conjecture and resolve equations (9) and (10) of Kihel and Luca (2008) as well as the odd double-factorial equation $(2m-1)!!+1=y^2$. First, setting $T(n)=\\prod_{d\\mid n}d$, we show that for all positive integers $n,Q$ with $Q\\mid T(n)$ and all $y\\in\\mathbb{N}$, the equation $n!/Q+1=y^2$ holds if and only if $(n,Q,y)$ is one of nine explicit triples. Second, for Gauss factorials $G(n,d)=\\prod_{1\\le k\\le n,\\,\\gcd(k,d)=1}k$, we show that for all positive integers $n,d$ with $d\\mid n$ and all $y\\in\\mathbb{N}$, the equation $G(n,d)+1=y^2$ holds if and only if $(n,d,y)$ is one of seven explicit triples. Analytically, we combine weighted spectral height inequalities at gaps $1$ and $2$ with self-contained Chebyshev and least-common-multiple estimates to reduce both families to explicit finite ranges. The remaining cases are discharged inside the Lean kernel via exact Farey-interval certificates over squarefree divisor cores and modular non-residue sieves. Both classifications depend solely on Lean's three standard axioms, with no additional hypotheses.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.33397v1",
+        "title": "SyntZoo: Synthesis Benchmarks from the Wild",
+        "url": "https://arxiv.org/abs/2612.33397v1",
+        "authors": [
+          "Maximilian Prokop"
+        ],
+        "published": "2026-12-20",
+        "summary": "We present SyntZoo, a collection of benchmarks for reactive synthesis. It contains 116 parametric families with a total of 63 500 specifications in LTL, LTLf, and the prefix-quantified logics LTLf+ and PPLTL+, covering 15 domains ranging from hardware, over robotics and medical devices, to smart contracts and games. The families are (i) adopted directly from the literature, (ii) formalised from precise sources such as papers or standards, (iii) inspired by the literature but modelled by us, or (iv) of our own design. To validate the benchmarks, we kept synthesis tools in the loop throughout the modelling and replayed synthesised LTL controllers against the intended behaviour. Furthermore, almost every specification comes with an expected verdict. The collection is available at https://gitlab.com/live-lab/software/synthesis-data/-/releases.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.32970v1",
+        "title": "Modal Logics for Covering Systems in Rough Set Theory",
+        "url": "https://arxiv.org/abs/2612.32970v1",
+        "authors": [
+          "Md. Aquil Khan"
+        ],
+        "published": "2026-12-20",
+        "summary": "We investigate modal logics for five covering systems in rough set theory, comprising two dual and three nondual systems. We obtain sound and strongly complete Hilbert-style deductive systems using bounded morphic representations, auxiliary Kripke models, and canonical covering constructions. Three of these systems use finitely many axiom schemes, while the other two use infinite families of schemes. Four logics admit alternative deductive characterizations via translations into the normal modal systems KTB, S4, and KDB. We also give an equivalent axiomatization of one logic using theoremhood in $\\mathrm{S5}$. All five logics have the finite-model property and are decidable. The results illustrate how relational representations and bounded morphisms can be employed in the study of nonnormal modal logics.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.32948v1",
+        "title": "Multiplayer Lotteries Without Advanced Cryptography",
+        "url": "https://arxiv.org/abs/2612.32948v1",
+        "authors": [
+          "Jonas Lindstrøm",
+          "Kostas Kryptos Chalkias",
+          "Lam-Anh Phan"
+        ],
+        "published": "2026-12-20",
+        "summary": "Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We define coalition dominance: for every coalition and threshold, its probability of collecting at least that amount is no greater than in the ideal lottery. We show that natural multi-winner designs (single tournaments or networks with several survivors, and parallel tournaments) violate this property. Sequential rounds, in which a win removes one ticket rather than the whole player, satisfy it when tickets are fixed before round one. With joins, top-ups, exits, or trades, we obtain fairness in expectation only. A composition theorem shows that a duel fair up to error e yields an n-player lottery fair up to about (n-1)e per prize, under adaptive pairing, late joins, top-ups, and early exits, with stake shares measured against a total-stake cap. We instantiate it with a hash-only duel whose commitments bind each secret to its lottery, duel, and role. We prove fairness in the random-oracle and quantum random-oracle models, assuming bounded transaction-inclusion delay. For an ideal oracle, 512-bit secrets and commitments, and up to 2^64 queries, e < 2^-186. A reverse hash chain lets each player commit once. The composition theorem (apart from its local-to-global lemma), multi-winner analysis, and classical random-oracle proofs are machine-checked in Lean 4, with stated exceptions. Quantum proofs are by hand; extraction and one-way-to-hiding lemmas are formalization hypotheses. We implement and test the smart contract on the Sui blockchain and report its execution costs.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.32945v1",
+        "title": "Polylogarithmic velocity bounds and multiscale stability estimates for the Kuramoto--Sivashinsky equation on the real line",
+        "url": "https://arxiv.org/abs/2612.32945v1",
+        "authors": [
+          "Zihao Li",
+          "Qiao Ke",
+          "Zhongpu Qiu",
+          "Xin-Ya Zhang"
+        ],
+        "published": "2026-12-20",
+        "summary": "The Kuramoto--Sivashinsky equation combines long-wave instability, nonlinear transport, and short-wave dissipation. We investigate how these competing mechanisms constrain the growth of individual solutions and the amplification of perturbations on the real line. For the velocity equation $U_t+UU_x+U_{xx}+U_{xxxx}=0$, Galaktionov, Mitidieri, and Pohozaev established an exponential pointwise bound for sufficiently regular initial data. We improve this estimate to a polylogarithmic bound and extend it to arbitrary finite-energy initial velocities. Combining Hopf--Lax comparison, estimates along discrete minimizing paths, and local energy estimates, we prove that $\\|U(t)\\|_\\infty\\leq C_S(1+\\log t)^{13}$ for $t>2$, uniformly over all real initial velocities satisfying $\\|U_0\\|_2\\leq S$. Thus, despite the exponential growth permitted by the linearized dynamics, the maximum velocity grows more slowly than every positive power of time. We then ask whether this control of individual solutions can constrain the separation of nearby trajectories. In revisiting Tadmor's 1986 stability theorem, we identify a quantitative gap in the iteration of short-time estimates, which does not directly yield a uniform exponential rate. To resolve this difficulty, we develop a multiscale weighted energy method that confines the velocity-dependent cost to a single endpoint contribution. This establishes a quantitative connection between amplitude growth and perturbation amplification and yields an all-time exponential $H^2$ slope stability estimate with constants depending only on the initial $L^2$ slope bound. We formally verify the principal results in Lean 4, together with global well-posedness and regularity.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.32446v1",
+        "title": "A machine-checked weighted Möbius bound for the short-divisor Goldbach reduction",
+        "url": "https://arxiv.org/abs/2612.32446v1",
+        "authors": [
+          "Shuyue Wei"
+        ],
+        "published": "2026-12-19",
+        "summary": "We formalize in Lean 4 a lower bound for a weighted M\"obius sum in a short-divisor approach to Goldbach's conjecture. For every even integer $n>50{,}000$, set $q(n)=\\lfloor n^{1/4}\\rfloor$ and $D(n)=\\lfloor\\sqrt{\\lfloor n/q(n)\\rfloor}\\rfloor$. We prove $-\\sum_{1\\le d\\le D(n), \\gcd(d,n)=1}μ(d)\\log d/\\varphi(d)>1$. For $D<2^{20}$ we use finite arithmetic certificates. For larger cutoffs a Dirichlet convolution reduces the bound to explicit estimates for $\\sum_{d\\le x}μ(d)/d$. The proof for $D(n)\\le 10^{10}$ uses Mertens and Chebyshev certificates and covers every even integer from $50{,}002$ to $4.64\\times10^{26}$. For the full range we also use a port of an external Lean proof of the Riemann hypothesis. The resulting declaration has no unproved hypotheses. Lean reports only the axioms of propositional extensionality, classical choice and quotient soundness. We extensionality, classical choice and quotient soundness. We describe the transfer estimates, the exact integer checks and the scope of the source and kernel replays. The result establishes the main-term inequality H1. The prime distribution estimate required by the reduction remains open in this approach.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.32439v1",
+        "title": "Compositional RTL Verification with Theorem Proving and Model Checking",
+        "url": "https://arxiv.org/abs/2612.32439v1",
+        "authors": [
+          "Yu Zeng",
+          "Todd Swanson"
+        ],
+        "published": "2026-12-19",
+        "summary": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete? Teams answer it only indirectly, with formal coverage, mutation scores and bug hunts. We present AssertALL, a flow in which an LLM agent does the heavy work and a theorem prover keeps it honest, so that completeness is proved rather than argued. The agent writes, in Lean, a functional specification of the block, a design-faithful model that follows the RTL, and a proof that the model meets the specification. A design-independent generator turns the proved model into per-clock SVAs, which a commercial model checker proves on the RTL. A machine-checked bridge theorem states that if every generated SVA holds, the RTL's port behaviour is allowed by the specification, so the many small model-checking results compose into one block-level guarantee. We applied the flow to a 14-module data-routing block of a production tensor engine, using Claude Code with Claude Opus 5.5; one engineer reviewed only the specification and the signal map. Measured with standard sign-off metrics against the block's mature hand-written suite (482 assertions), the generated suite (182 assertions) puts 65% of the functional registers into its formal core (hand-written: 53%). It detects 92% of functional mutation faults (89%). It catches every historical RTL bug in our experiments except one. The work also uncovered new specification, testbench and RTL issues.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.32432v1",
+        "title": "$π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse",
+        "url": "https://arxiv.org/abs/2612.32432v1",
+        "authors": [
+          "Teerth Sharma"
+        ],
+        "published": "2026-12-19",
+        "summary": "When a language model fails to retrieve a fact, different entities often collapse onto the same answer. We show that this collapse proves a lower bound on the number of wrong answers without any ground truth. Pull the discrete topology on answers back along the model's answer map $f\\colon E\\to A$. The connected components $π_0$ of the resulting space are the groups of entities that share an answer, and every reader that sees only the answer is a continuous map that cannot separate them. If distinct entities have distinct correct answers, at least $n-|π_0|$ of the $n$ answers are wrong. Given the correct answers as an unordered set, the bound improves to $n-m^\\ast$. We prove that this bound is exact if and only if the model never gives one entity the correct answer of another entity that it gets wrong, and that no sound bound computed from the same information is larger. We also prove precision and recall floors for the flagged answers and three limits on what any method can certify. Every result is formalized in Lean 4 over Mathlib. The 51 trusted statements, 16 of which are certificates about the first-token answers of DistilGPT-2, SmolLM2-135M and Qwen2.5-0.5B, are accepted by lake comparator --paranoid under the Lean kernel and four independent re-implementations. The certified bounds hold on all 16 runs.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.32411v1",
+        "title": "Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic",
+        "url": "https://arxiv.org/abs/2612.32411v1",
+        "authors": [
+          "Teerth Sharma",
+          "Aman Bhardwaj"
+        ],
+        "published": "2026-12-19",
+        "summary": "A predictor can get every observed future right and still forget which way the system moved. We show this for a sampled Hamiltonian rotor, then ask what a latent state must keep to answer a specified family of future tests. This is the problem facing a joint-embedding predictive architecture (JEPA) in joint-embedding self-supervised learning (JSSL). For a finite controlled Markov model, a row-space construction gives exact predictive coordinates. On a compact state set, every continuous, minimal, exact realization into a Hausdorff latent has the same reachable topology, although its distances may differ. We then give sharp costs for merging incompatible homotopy classes and for retaining physical structure under joint sensor and memory budgets. An independent arithmetic example recovers prime gaps from the Betti profile of a divisibility graph; its exact finite decoder requires no hypothesis on zeta zeros. Lean checks the core constructions and bounds. The results concern exact task sufficiency, not the performance of a trained model.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "hf:2612.32252",
+        "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+        "url": "https://huggingface.co/papers/2612.32252",
+        "authors": [
+          "Lai Wei",
+          "Xiangyu Zou",
+          "Linghe Kong",
+          "Weiran Huang"
+        ],
+        "published": "2026-12-19",
+        "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at https://github.com/waltonfuture/Riemann-8K.",
+        "source": "Hugging Face",
+        "pillar": "architecture"
+      }
+    ],
+    "education": [
+      {
+        "id": "http://arxiv.org/abs/2612.35465v1",
+        "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+        "url": "https://arxiv.org/abs/2612.35465v1",
+        "authors": [
+          "Markus Jakobsson",
+          "Chanathip Namprempre",
+          "Keir Finlow-Bates"
+        ],
+        "published": "2026-12-21",
+        "summary": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice is based on a collection of technical constructions that provide enough security. For example, while it is imperative to base hash-based signature schemes on well-analyzed hash primitives (such as SHA-256), the security offered by such primitives vastly exceeds the security needs for the application considered: to authenticate and authorize a token transfer. Using a structure in which hash outputs are truncated to a length corresponding to a security parameter, and where public keys are only disclosed at the time of a transfer, we obtain a signature that meets the security needs to protect against forgery for a duration that conservatively exceeds the time between a signature being submitted to the mempool of a blockchain until the slowest plausible network having logged it. Furthermore, if each key pair is only used for one transaction, a practice advocated in the original Bitcoin white paper, additional benefits are obtained: One-time signature schemes result in a simplified structure, which in turn translates to reduced complexity and associated enhanced security. We provide a configuration with 198-byte signatures that would take more than 1.42 years to break by an adversary with a computational power around 1 ZettaHashes per second, an estimate exceeding the current collective hash rate; and a 227-byte version that would take 335 years for an adversary with the same computational power. The name of our scheme pays tribute to Winternitz, on whose initial structures the scheme is based, while also indicating the hope the authors have that it may signal the end of dark days for Bitcoin.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35406v1",
+        "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+        "url": "https://arxiv.org/abs/2612.35406v1",
+        "authors": [
+          "Jingwu Tang",
+          "Xingzhi Guo",
+          "Chen Henry Wu",
+          "Zhiwei Steven Wu",
+          "Fei Fang",
+          "Joo-Kyung Kim"
+        ],
+        "published": "2026-12-21",
+        "summary": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems where RLVR rarely receives positive reward. In practice, however, on-policy self-distillation (on-policy SD) often fails on long chain-of-thought tasks such as mathematical reasoning. Privileged information induces a distribution gap -- the teacher reasons very differently than the student, causing the student's reasoning to collapse. Prior methods constrain the teacher with token-level similarity rewards, which are easily reward-hacked and fail to semantically preserve thinking patterns of the student. To address this challenge, we introduce Jupiter, where we use the frozen base model as a judge to reward traces that reason faithfully and match the student's own thinking pattern. Jupiter teachers produce traces that reliably improve the student's reasoning performance without reasoning collapse. On hard reasoning problems where RLVR receives little reward signal (e.g., problems the model cannot get correct in 64 attempts), students trained from Jupiter surpass GRPO, whereas on-policy SD and existing pedagogical-teacher methods cause reasoning collapse. Notably, we find that once the self-teacher is trained in the right way, on-policy SD is not required to learn from this teacher -- supervised fine-tuning (SFT) on teacher traces becomes a strong default. Furthermore, on-policy distillation from the SFT student back into the original model mitigates the slight distribution shift SFT introduces and can outperform SFT alone on out-of-distribution benchmarks, including hard problems from a domain it was not trained on.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35349v1",
+        "title": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
+        "url": "https://arxiv.org/abs/2612.35349v1",
+        "authors": [
+          "Angana Borah",
+          "Zara Burzo",
+          "Ron Eglash",
+          "Mahzad Khoshlessan",
+          "Zhijing Jin",
+          "Ramaswami Mahalingam",
+          "Joan Nwatu",
+          "Minal R. Patel",
+          "Álvaro Vega-Hidalgo",
+          "Tiffany Wu",
+          "Laura Lein",
+          "Rada Mihalcea"
+        ],
+        "published": "2026-12-21",
+        "summary": "Poverty is consistently identified as one of the world's most pressing challenges. Although recent years have brought significant advances in AI with impact across many disciplines, we still have limited understanding of how AI can help address poverty and conversely, how it may amplify existing or create new inequalities. In this paper, we examine where AI may complement and contribute to addressing core barriers faced by individuals and communities living in poverty, including limited basic resources, unequal access to healthcare and education, limited mobility and infrastructure, and structural imbalances in representation and power. We also identify key risks associated with the use of AI, such as widening socio-economic gaps, reinforcing systemic biases, and accelerating job displacement, and suggest strategies to mitigate these harms. Finally, we outline research opportunities that connect the above domains through shared goals of community participation, accessible design, accountability and greater agency for low-income communities. Our aim is to chart a path for AI innovation that contributes meaningfully to poverty alleviation without reinforcing existing inequalities or introducing new disadvantages.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35051v1",
+        "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
+        "url": "https://arxiv.org/abs/2612.35051v1",
+        "authors": [
+          "Sihoo Yoon",
+          "Kanghyeok Yang",
+          "Changbum Ryan Ahn",
+          "Namgyun Kim"
+        ],
+        "published": "2026-12-21",
+        "summary": "Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site management arrangements. To this end, this study examined construction practitioner perspectives on humanoid robot autonomy, operational integration, and safety management. Six critical management dimensions were identified through a two-round expert review. Survey responses from 56 experienced construction practitioners were examined using descriptive, cross-tabulation, and exploratory subgroup analyses. The findings revealed that practitioners valued task flexibility while favoring clearly defined boundaries on autonomous decision-making. Practitioners distinguished stakeholder responsibilities for task assignment, coordination, emergency intervention, and restart authorization. They also emphasized workforce training, supporting infrastructure, and work-planning adjustments while generally favoring robots that adapt to existing construction processes. These findings were synthesized into six integrated management principles and a conceptual framework, whose application was illustrated through a hypothetical material handling and on-site transportation scenario. This study provides practitioner-based insights into how the construction industry and its jobsites need to evolve, what capabilities humanoid robots should possess, and how their autonomy, authority, and operations should be governed. The proposed framework integrates these considerations into task-specific operating arrangements to support the effective and safe integration of humanoid robots into construction practice.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35005v1",
+        "title": "A sociotechnical analysis of the influence of the Santos Dumont supercomputer on Brazilian scientific production and collaboration",
+        "url": "https://arxiv.org/abs/2612.35005v1",
+        "authors": [
+          "Roger de Souza Passos",
+          "Antonio Tadeu Azevedo Gomes"
+        ],
+        "published": "2026-12-21",
+        "summary": "The Santos Dumont supercomputer (SDumont) is a strategic research infrastructure in Brazil. Despite its role in promoting cutting-edge research, there is still no quantitative assessment of its impact on the Brazilian scientific community. Public investments in large-scale research infrastructures such as SDumont demand credible evaluation methods to inform policymakers, funding agencies, and infrastructure managers. However, it is difficult to quantify their impact, particularly structuring effects, i.e., how such infrastructures reshape scientific collaboration networks. This study proposes a statistical inference framework for network data to examine how infrastructures such as SDumont influence collaboration patterns. We constructed a weighted co-authorship network from 877 SDumont publications and 4018 external publications from the same user cohort (2016-2022). We measured changes in structural indices (e.g., giant component size, diameter, edge frequency) after removing SDumont publications and compared the observed changes with a reference distribution generated by removing equivalent samples of external publications using a cross-classified stratification design. Empirical results show that SDumont publications exert a statistically significant integrative effect on the network: they expand the giant connected component, reduce network fragmentation, shorten collaboration paths, and increase edge frequency. Notably, SDumont publications disproportionately introduce weak ties that bridge otherwise disjoint research groups. By framing a facility like SDumont as a factor that influences the structure of scientific collaboration networks, this study quantifies an impact dimension beyond tracking output volume, supporting evidence-based public investment in research infrastructures and national research capacity.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34998v1",
+        "title": "Signature-Style",
+        "url": "https://arxiv.org/abs/2612.34998v1",
+        "authors": [
+          "Danny Friedmann"
+        ],
+        "published": "2026-12-21",
+        "summary": "When generative AI systems allow users to prompt the name of a well-known artist and instantly generate images in that artist's recognizable style, the resulting outputs may function as market substitutes for human authorship. The harm does not lie in copying any single work, but in the systematic reproduction of expressive patterns that identify an author across an oeuvre. Existing copyright doctrine struggles to address this phenomenon because it focuses on output-level similarity rather than on the upstream practices that enable expressive substitution at scale. This Article introduces the concept of surrogate-style to describe this dynamic. A signature-style reflects a durable, author-specific expressive identity forged through time, judgment, and social recognition. By contrast, generative AI systems produce surrogate-styles: stylistic simulations that extract expressive value without undergoing the developmental, personal, or normative processes traditionally associated with authorship. Surrogate-style is therefore not rivalrous imitation among human creators, but a form of surrogate extraction--the appropriation of value generated under conditions of human agency while bypassing those conditions. Departing from accounts that treat AI training as non-consumptive or normatively neutral, the Article reframes training on copyrighted works as the legally salient act when it functions as extraction rather than analysis. It evaluates existing doctrinal pathways--including merger, moral rights, \"look and feel\" analysis, plagiarism norms, trademark law, and unfair competition--and explains why each gestures toward, but ultimately fails to resolve, the problem of surrogate-style when considered in isolation.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34787v1",
+        "title": "Combining ABC and XYZ Analysis to Prioritise CO2 Reduction in Municipal Procurement: Concept and Initial Implementation in Two Austrian Municipalities",
+        "url": "https://arxiv.org/abs/2612.34787v1",
+        "authors": [
+          "Robert Sposato",
+          "Wilfried Elmenreich",
+          "Anja Adamitsch",
+          "Stefan Hohnwald",
+          "Michael Has",
+          "Renate Hübner"
+        ],
+        "published": "2026-12-21",
+        "summary": "This paper analyses the CO2 emissions from public procurement in small municipalities in southern Austria to contribute to the development of strategies to reduce the environmental footprint based on the municipal accounting data. We investigate whether an indicator such as CO2 equivalents can help develop procurement strategies that reduce the climate impact of public procurement. The analysis is based on the purchase records of two municipalities in the climate and energy model region and climate change adaptation model region (KEM/KLAR!) Carnica Rosental (2018-2022) for durable goods and consumables. To assess climate impacts, a structured analysis of CO2 equivalents was performed, followed by ABC and XYZ analyses to identify key emission sources and potential reductions that could be quickly implemented. This paper presents the concept and an initial implementation of this approach. The first results illustrate how the combination of ABC and XYZ analyses points to the goods that deserve attention first, and show that the estimated emissions of both municipalities are concentrated in very few categories of goods. In municipality A, flocculants and de-icing salt cause about 81% of the estimated CO2 equivalents of consumables; in municipality B, de-icing salt causes about 83%. The approach can help make targeted adjustments in the procurement process and serves as a model for other regions. Future work can extend it with product-specific emission factors, recorded quantities and further municipalities.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34661v1",
+        "title": "SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education",
+        "url": "https://arxiv.org/abs/2612.34661v1",
+        "authors": [
+          "Kwan Hui Lim",
+          "Jing Ren",
+          "Yimiao Zhang",
+          "Stefanie Chye",
+          "Amy Wong"
+        ],
+        "published": "2026-12-21",
+        "summary": "We present SAGE (Scaffolded, Audited, Guided Education), a deployable guardrailed LLM tutoring system for adult learners. Left unrestricted, chat assistants often hand over the answer, which can improve in-the-moment performance but may erode the self-regulation that supports durable learning. SAGE wraps a commercial LLM in interface-level guardrails that require learners to engage before the model answers: a lightweight intent classifier routes each turn to one of three self-regulated-learning scaffolds (write-your-approach-first, paraphrase-before-proceeding, attempt-before-reveal), so a request to \"just give me the answer\" is held behind a guided step rather than answered outright. As a secondary safeguard, an online counterfactual fairness audit checks whether the guardrailed tutor responds differently across age band, language dominance, prior education, and digital fluency, while an agentic rectifier regenerates any flagged turn; a pseudonymous interaction log supports per-cohort analytics. The demonstration runs the same business-education prompt through an unrestricted LLM and through SAGE side by side, allowing an attendee to watch the scaffold gate hold the answer, then exercise the counterfactual swap, inspect the per-attribute audit panel, and trigger the rectifier. The system is open-source and available at https://github.com/kwanhui/public-llmLearnFair-CIKM2026 to allow other groups to deploy and audit their own scaffolds.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34578v1",
+        "title": "Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics",
+        "url": "https://arxiv.org/abs/2612.34578v1",
+        "authors": [
+          "Hector M. Ramírez Contreras",
+          "Ravinithesh Annapureddy",
+          "Daniel Gatica-Perez"
+        ],
+        "published": "2026-12-21",
+        "summary": "LLMs increasingly serve as general-purpose information systems, including for factual queries about public statistics. In high-stakes domains such as migration, where data accuracy shapes both policy and public attitudes toward at-risk populations, models may answer queries about social groups unequally. We evaluate this concern empirically using GPT-4 Turbo, GPT-4o, GPT-5 chat, and GPT-5.1 on migration-related education statistics. Each model receives zero-shot queries on educational-attainment distributions for national and foreign citizens aged 25--54 across 34 European countries from 2020--2023. We compare outputs against official Eurostat data using RMSE, total variation distance (TVD), cosine similarity, distributional analysis, and response-coverage rates. Across models, results show a consistent gap between plausibility and accuracy: all models preserve broad distributional structure (cosine similarity > 0.93), while deviating substantially from ground-truth values (RMSE 10--14 and TVD 12--16 percentage points). We characterize this combination of structural plausibility and numerical error as an output-level analog of the illusion of competence. GPT-4 models also produce explicit non-answers for 30--78\\% of responses, with refusals (explicit non-answers) up to 3.4 times as frequent for foreigners than for nationals. GPT-5 models eliminate refusals but return hallucinated values. These findings show that pluralistic evaluation must distinguish legitimate human variation from unsupported model variation and assess whether factual information remains comparably available and reliable across social groups.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34453v1",
+        "title": "CliSO: An Ontology for Climate Services, from Climate Data to Hazards, Impacts and Risk",
+        "url": "https://arxiv.org/abs/2612.34453v1",
+        "authors": [
+          "Miguel Ceriani",
+          "Andrea Giovanni Nuzzolese",
+          "Vito Trianni"
+        ],
+        "published": "2026-12-21",
+        "summary": "Climate services turn climate data into information for decisions on adaptation and risk management. This requires connecting kinds of knowledge that data portals, metadata standards and domain vocabularies keep apart: the datasets produced by chains of simulations, downscalings and statistical transformations; the variables and indices they provide; the climate phenomena and hazards that these quantify; and the assets, vulnerabilities and impacts that a risk assessment considers. We present the Climate Services Ontology (CliSO), an OWL ontology aligned with DOLCE+DnS Ultralite that covers these aspects in one model. CliSO describes climate projections and observational datasets through the processes that produce them: projections with the models they use and the emission scenarios or global warming levels they refer to; observations with the phenomena they record and their use as baselines and for bias correction. It relates climate phenomena and hazard types to the indicators that characterise them, represents the potential impacts of hazards on assets, given their vulnerabilities, and models the risks, requests and assessments of a climate service. CliSO builds on VDS (Variables and Dimensional Spaces), an ontology of variables and datasets that co-evolved with it. We describe the evolution of VDS and its alignments with standard vocabularies. Both ontologies were developed with the eXtreme Design methodology together with climate service experts, and their competency questions are verified on the Climate Change Knowledge Graph, which describes about 616,000 datasets of CMIP5, CORDEX and UKCP18 projections, and on example data. Both are published under CC BY 4.0 with persistent IRIs and Zenodo releases.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34295v1",
+        "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+        "url": "https://arxiv.org/abs/2612.34295v1",
+        "authors": [
+          "Emilio Ferrara"
+        ],
+        "published": "2026-12-21",
+        "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against matched shams, models forecast their own shifts no better than blinded external observers (beating them in only 2 of 28 direct cells). Surprisingly, chain-of-thought acts as an alibi: it curbs verifiable wrong-key gaming yet preserves social and register biases, while collapsing matched-observer attribution (e.g., 0.89 to 0.02 on register). Linear probes show that model-specific swap precursors can exist in hidden states yet stay unreachable by verbal reports, single-layer ablation, or direct-readout LoRA reporters (0.458--0.526 macro AUROC vs. 1.000 on cue detection). Reliable auditing therefore requires controlled behavioral counterfactuals and mechanistic inspection.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34283v1",
+        "title": "KMAP-E: A Knowledge-Graph Controlled LLM Peer Learning System with Evidence Traces",
+        "url": "https://arxiv.org/abs/2612.34283v1",
+        "authors": [
+          "Kosei Nakazono",
+          "Qiang Ma"
+        ],
+        "published": "2026-12-21",
+        "summary": "Large language model (LLM) tutors can reduce learners' opportunities to explain and correct ideas when they disclose answers too early. We present KMAP-E, an evidence-reporting extension of the KMAP multi-agent peer-learning architecture. KMAP-E controls the educational context supplied to LLM agents with a prerequisite graph, scoped peer subgraphs, and access changes based on recorded dialogue evidence. An eight-state interaction record, an explicit action inventory, and turn constraints expose the policy used to select speakers and moves. These records are control variables rather than validated measures of learner knowledge, and graph scoping cannot remove an LLM's parametric knowledge. We report a formative between-subjects pilot with nine students. In 60-minute sessions, KMAP-E's mean test-score gain was 56.7 score units, compared with 100.0 for a definition-focused baseline and 126.7 for a prompt-based knowledge-control baseline. KMAP-E received the highest perceived dialogue-diversity rating (4.67/5), but showed neither a short-session test-gain advantage nor a group-level advantage in exploratory LLM-coded dialogue labels. Thus, the contribution is an auditable control design and a transparent account of its observed trade-offs, not evidence of learning effectiveness.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34280v1",
+        "title": "Language Models as Observers of Their Own Bias",
+        "url": "https://arxiv.org/abs/2612.34280v1",
+        "authors": [
+          "Emilio Ferrara"
+        ],
+        "published": "2026-12-21",
+        "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply. Third, on BBQ, Qwen's SELF lead (+0.064) transfers equally to Mistral (+0.057) and more strongly to Gemma (+0.107). Bias self-reports thus reflect self-simulation and egocentric projection of a shared assistant persona rather than introspection, meaning safety audits must benchmark self-reports against outside observers and keep behavioral testing as the reference.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34021v1",
+        "title": "From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation",
+        "url": "https://arxiv.org/abs/2612.34021v1",
+        "authors": [
+          "Leon Yang"
+        ],
+        "published": "2026-12-21",
+        "summary": "When can a language model's preference for one response over another support a claim of system improvement? We audit two aspects of pairwise evaluation using synthetic records from an offline teaching lab. First, we ask whether consistent judgments satisfy the stated criteria. A simulated judge selects the same answer in both presentation orders for nine of 12 diagnostic pairs. Only one of those nine decisions matches the teaching key. Requiring three further judgments to confirm each choice leaves five pairs, still with just one match. Second, we trace how a change in protocol affects a comparison of two systems on 20 separate items. The initial judge favours B over A on 17 items. The audited protocol gives each system eight wins, with two ties and two referrals for human review. The totals permit five to eight direct switches from B to A. Matching decisions by item identifies exactly five. These examples show why an audit should report which decisions survive each check and how individual verdicts change. They do not estimate deployed model performance or learning gains.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.34010v1",
+        "title": "YatCC-AI: LLM Empowered Computer Education Platform and Practice",
+        "url": "https://arxiv.org/abs/2612.34010v1",
+        "authors": [
+          "Kan Wu",
+          "Haoquan Chen",
+          "Jinkai Zheng",
+          "Yipeng Ouyang",
+          "Qitong Lin",
+          "Zhixin Zhu",
+          "Yuhao Gu",
+          "Xianwei Zhang"
+        ],
+        "published": "2026-12-21",
+        "summary": "Large-language-model (LLM) assistants are transforming programming, yet students still struggle to cross the chasm between classroom exercises and production-grade systems work: tool-chains evolve faster than textbooks, documentation is fragmented, and local setup remains prohibitive. We present YatCC-AI, an LLM-empowered platform based on in-school HPC clusters that compresses this entire pipeline into a single browser tab. A containerized IDE (LLVM/Clang, CMake, VS Code) is coupled with DeepSeek-R1 tutors that provide context-aware chat, code, and experiment guidance, while auto-graded labs scale elastically on HPC resources to return feedback in seconds. Beyond scaffolding, YatCC-AI embeds LLM-guided optimization experiments--students prompt models to invent passes, autotune heuristics, and analyze speed-ups--thereby expanding their mental model of LLMs from \"pair programmer\" to \"systems co-designer\". A two-semester study with 265 compiler-course students raised average lab-completion from 83.7% to 92.3%, and for a representative task from 73.8% to 91.7%, while reducing learning variance.",
+        "source": "arXiv",
+        "pillar": "education"
+      }
+    ]
+  },
+  "editorial_brief": "# ☕ Daily Math-AI Brief — 2026-12-22\n\nToday's candidate pool highlights substantive intersections of formal verification and neural architectures, featuring LLM-assisted rational point computation on Cartan modular curves alongside major Lean 4 formalizations spanning nonlinear PDEs and generalized Diophantine problems. Key architectural advances focus on internalizing proof environments through Lean world models and bootstrapping verified neural provers from massive formalization corpora.\n\n---\n\n### 1. Mathematical Results via AI\n\n* **[Rational Points on Non-Split Cartan Modular Curves]**  \n  [Local heights on non-split Cartan modular curves](https://arxiv.org/abs/2612.35425v1) — Jennifer S. Balakrishnan, J. Steffen Müller, Jan Vonk  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Explicitly determines that the modular curves $X_{ns}^+(19)$ and $X_{ns}^+(23)$ have exactly seven rational points, while $X_{ns}^+(29)$ and $X_{ns}^+(31)$ have eight (all CM). The advance relies on quadratic Chabauty by computing local heights at bad reduction primes via an explicit Jacquet–Langlands correspondence for non-split Cartan modular curves.  \n  - **AI Connection:** Unspecified AI assistance claimed in abstract; architecture not detailed. The authors explicitly state that large language models were employed to search for plane models suitable for $p$-adic computations and to optimize quadratic Chabauty algorithms.\n\n---\n\n### 2. Theorem Proving & Reasoning Architectures\n\n* **[Formal Theorem Proving with Lean World Models]**  \n  [Formal Theorem Proving with Lean World Models](https://arxiv.org/abs/2612.34760v1) — Lazar Milikic, Etienne Bamas, Vladyslav Shashkov, Rares-Darius Buhai, Radu Vintan, Ola Svensson, Emmanuel Abbe, Viktor Kunčak  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Proposes a closed-loop theorem-proving framework where an agent predicts Lean proof states and diagnostic error messages alongside proof tactics, enabling single-turn error detection and repair; achieves $75.54\\%$ pass@32 on miniF2F and $16.35\\%$ on ProofNet.  \n  - **AI Connection:** 4B and 8B Qwen3 architectures trained via supervised fine-tuning on Lean proof steps paired with compiler feedback annotations (intermediate proof states and error messages), followed by reinforcement learning using Group Relative Policy Optimization (GRPO).\n\n* **[Lean 4 Resolution of Generalized Brocard–Ramanujan Equations]**  \n  [Lean Proofs of Two Generalizations of the Brocard-Ramanujan Conjecture](https://arxiv.org/abs/2612.33466v1) — Florent Tariolle  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Establishes unconditional, kernel-checked Lean 4 proofs resolving two classifications extending the Brocard–Ramanujan conjecture (Kihel–Luca equations (9) and (10) and the odd double-factorial equation $(2m-1)!!+1=y^2$), reducing the parameter space via weighted spectral height inequalities and discharging the remaining instances inside the Lean kernel.  \n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI); finite parameter instances are verified directly in the Lean 4 kernel using exact Farey-interval certificates over squarefree divisor cores and modular non-residue sieves.\n\n* **[Polylogarithmic Velocity and Stability Bounds for Kuramoto–Sivashinsky in Lean 4]**  \n  [Polylogarithmic velocity bounds and multiscale stability estimates for the Kuramoto--Sivashinsky equation on the real line](https://arxiv.org/abs/2612.32945v1) — Zihao Li, Qiao Ke, Zhongpu Qiu, Xin-Ya Zhang  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Resolves open growth bounds for the Kuramoto–Sivashinsky equation on $\\mathbb{R}$, replacing prior exponential bounds with a polylogarithmic velocity bound $\\|U(t)\\|_\\infty \\leq C_S(1+\\log t)^{13}$, resolves a gap in Tadmor's stability theorem via multiscale weighted energy estimates, and delivers complete formal machine-verification of the principal results in Lean 4.  \n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI); principal stability bounds, global well-posedness, and regularity theorems are formally verified inside the Lean 4 interactive theorem prover.\n\n* **[Mining Verified Corpora from Large-Scale Formalizations]**  \n  [Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://huggingface.co/papers/2612.32252) — Lai Wei, Xiangyu Zou, Linghe Kong, Weiran Huang  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Constructs an aligned formal reasoning dataset consisting of 8,058 verified demonstration pairs over 4,139 intermediate theorems mined from Alpöge's formalization of the Riemann hypothesis, pushing Qwen3.8-27B pass@4 performance from $39.34\\%$ to $70.49\\%$ on miniF2F and $8.60\\%$ to $22.04\\%$ on ProofNet.  \n  - **AI Connection:** Four unspecified teacher language models propose candidate proofs for intermediate goal states extracted from the formal Lean library, verified against the Lean compiler, and used to fine-tune open-weight models including Qwen3.8-27B.\n\n---\n\n### 3. AI in Mathematics Education\n\nNo qualifying submissions met the threshold today.\n\n---\n*Synthesized with `gemini-3.7-flash` on 2026-12-22 12:30:34 UTC*",
+  "synthesis_metadata": {
+    "model": "gemini-3.7-flash",
+    "generated_at": "2026-12-22T12:32:01.206057+00:00"
+  }
+}
