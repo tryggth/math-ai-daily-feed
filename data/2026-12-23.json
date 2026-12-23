@@ -1,0 +1,628 @@
+{
+  "updated_at": "2026-12-23T12:30:37Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.37713v1",
+        "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
+        "url": "https://arxiv.org/abs/2612.37713v1",
+        "authors": [
+          "Xiaonan Liu",
+          "Zhiyu Wang",
+          "Xingxing Yu"
+        ],
+        "published": "2026-12-22",
+        "summary": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37690v1",
+        "title": "A proposed involution exchanging area and bounce on Dyck paths",
+        "url": "https://arxiv.org/abs/2612.37690v1",
+        "authors": [
+          "Einar Steingrímsson"
+        ],
+        "published": "2026-12-22",
+        "summary": "We describe a proposed involution on Dyck paths exchanging area and bounce. To a path $P$ of semilength $n$, with area $A$ and bounce $B$, we assign a partition $λ(P)$ of $\\binom n2-A-B$. Our procedure uses each partition at most once for given $n,A,B$, so that for fixed $n$ the triple $(A,B,λ(P))$ determines $P$ whenever the procedure succeeds. We conjecture that it always succeeds and that interchanging $A$ and $B$ gives the same set of partitions. If the conjecture holds, matching paths with the same partition gives the desired involution and hence a bijective proof of the symmetry of the $(q,t)$-Catalan numbers. We have verified the conjecture for all $n\\le14$. For $n=15$ we bypassed the labeling procedure in two cases, pairing singleton classes directly and mapping every path with $A=B$ to itself. We verified that the resulting map is an involution exchanging area and bounce. A proposed proof of the conjecture will be presented in a companion paper. We also pose questions about possible simplifications of the procedure for assigning partitions to paths. In particular, can $λ(P)$ be determined directly from $P$, without considering any other path?",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37687v1",
+        "title": "Advances on Class 0 Pebbling Properties in Kneser Graphs",
+        "url": "https://arxiv.org/abs/2612.37687v1",
+        "authors": [
+          "Selin Deniz Akdogan",
+          "Carl Yerger"
+        ],
+        "published": "2026-12-22",
+        "summary": "This paper investigates a conjecture of Hurlbert stating that all Kneser graphs of the form $K(2t+1,t)$ for $t\\geq 3$ are Class 0 graphs. We look at two of the smallest cases when $t=3$ and $t=4$. We improve the known pebbling upper bound of $K(7,3)$ to 35, proving that it is Class 0. We also improve the upper bound for the pebbling number of $K(9,4)$ to 139. For each of these results, we use custom weight function strategies. Lastly, we automate calculating the pebbling bound for all Kneser graphs of the form $K(2t+1,t)$ by presenting code that gives the upper bound for any $t\\geq 4$ obtained from generalized tree structure weight function strategies.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37684v1",
+        "title": "From Markov's inequality to Schur's inequality",
+        "url": "https://arxiv.org/abs/2612.37684v1",
+        "authors": [
+          "Tomasz Beberok"
+        ],
+        "published": "2026-12-22",
+        "summary": "Paul~Nevai asked whether Schur's inequality can be deduced from Markov's inequality by an elementary argument independent of the proofs of Schur's and Bernstein's inequalities. In this note we show that, for each fixed $n \\ge 1$, Markov's inequality for polynomials of degree at most $n$ implies Schur's inequality with constant $n$ for polynomials of degree at most $n - 1$. As a consequence, we obtain an elementary proof of the equivalence of the three inequalities.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37675v1",
+        "title": "Full-row presentations and biautomatic structures for Catalan monoids",
+        "url": "https://arxiv.org/abs/2612.37675v1",
+        "authors": [
+          "Nohra Hage"
+        ],
+        "published": "2026-12-22",
+        "summary": "We construct a finite, reduced, convergent presentation for every Catalan monoid of finite rank. The generators are indexed by nonempty, strictly increasing rows. The rewriting rules are defined by a single formula using union, intersection, and shift on row supports. Each ordered pair of rows that does not form a full $N$-tableau rewrites to the normal form of its product. The normal forms are precisely the row-generator readings of full $N$-tableaux. We give single-pass procedures for multiplying a normal form by a row generator on either side. The resulting finite-state transducers yield an explicit biautomatic structure with uniqueness. We deduce algorithms for normalization, multiplication, the word problem, and one-sided divisibility.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37666v1",
+        "title": "Counting equality cases in a bound for the $p$-adic valuation of the sum of divisors",
+        "url": "https://arxiv.org/abs/2612.37666v1",
+        "authors": [
+          "Han Chen",
+          "Chang Liu"
+        ],
+        "published": "2026-12-22",
+        "summary": "Let $σ(n)$ denote the sum of the positive divisors of $n$, and let $E(x)$ be the number of integers $2\\leq n\\leq x$ such that $ν_p(σ(n))=\\lceil\\log_p n\\rceil$ for some odd prime $p$. Write $B(x)$ for the number of integers in this range with $σ(n)$ prime, and $D(x)$ for the number of distinct primes up to $x$ in the image of $σ$. We prove that both $E(x)-B(x)$ and $B(x)-D(x)$ are $O_\\varepsilon(x^\\varepsilon)$ for every $\\varepsilon>0$. Let $P(y)$ be the number of primes $q\\leq y$ such that $q^2+q+1$ is prime. For each $F\\in\\{E,B,D\\}$ we obtain $F(x)=P(\\sqrt{x})+O(x^{1/4}/(\\log x)^2)$ and the unconditional bound $F(x)\\ll\\sqrt{x}/(\\log x)^2$. The proof combines a bound uniform in $p$ with finiteness theorems for repunits of fixed length that are perfect powers or take equal values.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37665v1",
+        "title": "Independent sets in hypergraphs with forbidden intersections and degree bounds",
+        "url": "https://arxiv.org/abs/2612.37665v1",
+        "authors": [
+          "Nikita Lebedev"
+        ],
+        "published": "2026-12-22",
+        "summary": "If every edge of an $n$-vertex hypergraph has size $k$ and no two edges meet in exactly $\\ell$ vertices, how large an independent set must it contain? We determine the exponent of $n$ for every $1\\le\\ell<k$. For $k=6$ and $\\ell=2$ the sharp order is $n^{5/7}(\\log n)^{2/7}$. For odd $\\ell\\ge3$ and $k=2\\ell$ we disprove a conjecture of Bohman, Liu and Mubayi by attaining order $n^{\\ell/(2\\ell-1)}$. When the forbidden sizes form an interval, the exponent is given by an optimization over binary subspaces, and relaxing to polymatroids leaves the value unchanged. For every interval of at least two sizes we determine the order up to constants, including the logarithmic factor. An entropy formula covers arbitrary lists, simultaneous degree bounds and forbidden sunflower kernels. Without degree bounds, every list containing two but not one gives a logarithmic gain over the power bound. Two examples on thirteen positions separate the three optima. One disproves a conjecture of Kupavskii and Terekhov on the number of edges. With only a maximum $j$-degree bound $D$, the sharp order is $(y\\log(\\mathrm e y))^{1/(k-1)}$ for $y=n^{k-j}/D$, $2\\le j<k$ and $1\\le D\\le n^{k-j}$. We also show that the normalized minimum $j$-degree threshold for partitioning the vertices into $q$-cliques is $1-Θ_k((\\log q)/q^{k-1})$ as $q\\to\\infty$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37655v1",
+        "title": "A Stern-Brocot index for $q$-deformed rationals",
+        "url": "https://arxiv.org/abs/2612.37655v1",
+        "authors": [
+          "Florin P. Boca",
+          "Cristian Cobeli",
+          "Alexandru Zaharescu"
+        ],
+        "published": "2026-12-22",
+        "summary": "We define a polynomial-valued index for the vertices of a Stern--Brocot array in the setting of the Morier-Genoud and Ovsienko $q$-deformation of rationals. Negative continued fractions are used to provide explicit formulas for these indices. Their moments are expressed in terms of Stirling numbers.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37642v1",
+        "title": "On the Random Friend Tree",
+        "url": "https://arxiv.org/abs/2612.37642v1",
+        "authors": [
+          "Tom Bohman",
+          "Quentin Dubroff",
+          "Lutz Warnke"
+        ],
+        "published": "2026-12-22",
+        "summary": "The Random Friend Tree on vertex set $ \\{1,2, \\dots, n\\}$ is generated by the following procedure. We begin with an edge joining vertices 1 and 2, and successively add vertices $3, \\dots, n$. When vertex $i \\ge 3$ joins, we first choose a vertex $u$ from $ \\{1, \\dots, i-1\\}$ uniformly at random, then choose a vertex $w$ uniformly at random from the current neighbors of $u$, and finally attach the new vertex $i$ to $w$. While it has been established that the Random Friend Tree has features that distinguish it from related models, such as the Uniform Random Recursive Tree and the Preferential Attachment Tree, we do not currently have a satisfactory asymptotic description of the Random Friend Tree. Addario-Berry, Briend, Devroye, Donderwinkel, Kerriou, and Lugosi recently showed that the number of non-leaf vertices in the Random Friend Tree is bounded between $ n^{1/10}$ and $ n^{9/10}$ with high probability, and that the diameter of the tree is $ Θ( \\log n)$ with high probability. We improve on these bounds: to be precise, we improve the exponents in the upper and lower bounds on the number of non-leaf vertices and we improve the constants in the upper and lower bounds on the diameter. We also establish an anitconcentration result regarding the number of non-leaf vertices in the Random Friend Tree and resolve two questions of Addario-Berry et al. regarding the degree sequence of the Random Friend Tree. Our proofs use martingale arguments based directly on the evolution of the Random Friend Tree, whereas Addario-Berry et al. use a coupling with generalized Pólya Urns (and results of Janson regarding these urns).",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37640v1",
+        "title": "Remarks on Stanley's conjecture for Macdonald polynomials",
+        "url": "https://arxiv.org/abs/2612.37640v1",
+        "authors": [
+          "Nikita Safonkin"
+        ],
+        "published": "2026-12-22",
+        "summary": "If the Macdonald Littlewood--Richardson coefficient $f_{λ,μ}^ν(q,t)$ is a product of factors $1-q^i t^j$ and their inverses, where $i,j$ are nonnegative integers with $i+j>0$, then the ordinary Littlewood--Richardson coefficient $c_{λ,μ}^ν$ is one, as follows by setting $t=q$ and then $q=0$. Stanley's conjecture for Macdonald polynomials asserts the converse. In this short note we announce an explicit product formula for $f_{λ,μ}^ν(q,t)$ when $c_{λ,μ}^ν=1$. The formula implies the conjecture and is symmetric in $λ$ and $μ$, reflecting the commutativity of the algebra of symmetric functions. We also describe an involution that explains the interplay between our formula and the action of Macdonald's transposition automorphism $ω_{q,t}$, given by $P_λ(q,t)\\mapsto Q_{λ'}(t,q)$, where $λ'$ denotes the transpose of the Young diagram $λ$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37639v1",
+        "title": "Standard factorization of clustering words",
+        "url": "https://arxiv.org/abs/2612.37639v1",
+        "authors": [
+          "Myles Dugas",
+          "Mélodie Lapointe"
+        ],
+        "published": "2026-12-22",
+        "summary": "Clustering words generalize Christoffel words over a larger alphabet through a characterization of Christoffel words based on their Burrows-Wheeler transform. In this paper, we prove that every clustering Lyndon word admits a unique factorization as a product of two clustering Lyndon words, extending the classical standard factorization of Christoffel word. Furthermore, we use this factorization to construct a forest of infinite binary trees labelled by clustering Lyndon words similar to the Christoffel tree.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37637v1",
+        "title": "Explicit $abc$ inequalities via inter-universal Teichmüller theory",
+        "url": "https://arxiv.org/abs/2612.37637v1",
+        "authors": [
+          "Zhong-Peng Zhou"
+        ],
+        "published": "2026-12-22",
+        "summary": "This is a preliminary version. Let $a,b,c$ be coprime positive integers satisfying $a+b=c$. We use the log-volume estimates of the $μ_6$-version of inter-universal Teichmüller theory to prove $$\\log c<\\log\\mathrm{rad}(abc)+6(\\log c)^{2/3}.$$",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37635v1",
+        "title": "Refinement of Lower Bound for the Number of Zeros in the Character Table of the Symmetric Group",
+        "url": "https://arxiv.org/abs/2612.37635v1",
+        "authors": [
+          "Jayanta Barman",
+          "Kamalakshya Mahatab"
+        ],
+        "published": "2026-12-22",
+        "summary": "Let $Z(N)$ denote the number of zeros in the character table of the symmetric group $S_N$, and let $p(N)$ denote the number of partitions of $N$. We prove $$ Z(N)\\geq \\frac{2p(N)^2}{\\log N} \\left(1-\\frac{4\\log\\log N-B}{2\\log N} +O\\left(\\frac{(\\log\\log N)^4}{(\\log N)^2}\\right)\\right), $$ where $B=2-4γ+4\\log\\frac{2π}{\\sqrt{6}}$ and $γ$ is the Euler--Mascheroni constant. This result refines the authors' earlier lower bound.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37630v1",
+        "title": "Shifted convolutions, cycle integrals and nearly holomorphic modular forms",
+        "url": "https://arxiv.org/abs/2612.37630v1",
+        "authors": [
+          "Soumya Das",
+          "Vaibhav Kalia"
+        ],
+        "published": "2026-12-22",
+        "summary": "In this paper, we establish the modularity properties of the generating series of automorphic objects (with integral weights) in the following two situations: (i) A suitably weighted generating series of the shifted convolution of an elliptic cusp form with a nearly holomorphic form (at special values) under mild conditions -- this is a weakly holomorphic modular form of integral weight. (ii) Certain generating series of traces of cycle integrals of nearly holomorphic modular forms -- this is a holomorphic modular form of half integral weight. In both cases, we employ the method of holomorphic projection. We work out several special cases and examples where e.g. one gets explicit (or asymptotic) values of the traces. The holomorphic nature of the generating series plays an important role here.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37629v1",
+        "title": "The dimensions behind a rosette: Planar cell rearrangements from metric graphs",
+        "url": "https://arxiv.org/abs/2612.37629v1",
+        "authors": [
+          "Türkü Özlüm Çelik"
+        ],
+        "published": "2026-12-22",
+        "summary": "We propose metric graphs, together with the Voronoi tessellations they induce, as a geometric reference model for planar cell rearrangements coupled to an underlying graph. The edge lengths of a metric graph with $g$ independent cycles determine a Voronoi tessellation of its $g$-dimensional cycle space, with the integral cycles as sites, and a fixed planar section of this tessellation gives the arrangement of cells. As the edge lengths vary, the cells rearrange, and graphs of arbitrary genus, hence tessellations of arbitrary dimension, are observed in the plane. As a first step, we study in this model the rearrangements known from tissue morphogenesis as T1 transitions and as the formation and resolution of multicellular rosettes. We consider metric graphs degenerating through a flower: a spanning tree contracts to a vertex, and the vertex expands into a tree, possibly with a different identification of the cycles. In an $r$-cell path exchange, a path of interfaces contracts to a common junction of $r$ cells and a new path opens, changing which cells share an interface while preserving their cyclic order. We prove that such a deformation can realize an $r$-cell path exchange in genus $g$ if and only if $r$ is even and $4 \\le r \\le 2g$. Thus, in this family, the number of cells at the junction bounds the number of independent cycles of the graph from below: two for a T1 transition, three for a six-cell rosette. In each case, the same planar exchange can be realized in every higher genus. For every admissible pair $(g,r)$ we give explicit constructions.",
+        "source": "arXiv",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.37711v1",
+        "title": "Lower Bounds for the Weisfeiler--Leman Algorithm via Implicit Parity Systems",
+        "url": "https://arxiv.org/abs/2612.37711v1",
+        "authors": [
+          "Radu Curticapean",
+          "Mingjun Liu",
+          "Daniel Neuen",
+          "Tim Seppelt"
+        ],
+        "published": "2026-12-22",
+        "summary": "The $k$-dimensional Weisfeiler--Leman algorithm ($k$-WL) is a simple combinatorial algorithm that was originally designed as a heuristic for the graph isomorphism problem, but which also has surprising connections to areas such as logic, homomorphism counts, linear programming, proof complexity, (symmetric) algebraic complexity, and machine learning. In this work, we obtain several new lower bounds in the context of WL: For every fixed $k \\geq 3$, whether two given graphs $G_0,G_1$ are distinguished by $k$-WL cannot be decided (unconditionally) in time $O(n^{k-1-\\varepsilon})$ for any $\\varepsilon > 0$. This lower bound almost matches the classical upper bound of $O(n^{k+1}\\log n)$. Also, when $k$ is part of the input, the problem is EXPTIME-complete and XP-complete. The iteration number of $k$-WL is $Ω(n^{k-1})$. This improves over a previous lower bound of $Ω(n^{k/2})$ [JACM 2025] and precisely matches a recently obtained upper bound. We obtain an almost optimal lower bound of $2^{Ω(n^{k-1})}$ on the witness size for homomorphism indistinguishability over the class of graphs of treewidth at most $k$, which is known to characterize $k$-WL. All results are obtained via a unified framework. We introduce the notion of implicit parity systems, which are succinctly represented equation systems over $\\mathbb{F}_2$. For each implicit parity system with $k$ coordinate blocks, we construct a pair of graphs such that $k$-WL exactly simulates a unit propagation process of the underlying equation system. This unit propagation process is sufficiently general to allow modeling of arbitrary computations. We expect this machinery to have further applications in related areas such as proof complexity.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37305v1",
+        "title": "Network Satisfaction for Normal Symmetric Relation Algebras: a Complexity Trichotomy",
+        "url": "https://arxiv.org/abs/2612.37305v1",
+        "authors": [
+          "Manuel Bodirsky",
+          "Matěj Konečný",
+          "Paul Winkler"
+        ],
+        "published": "2026-12-22",
+        "summary": "We classify the computational complexity of all constraint satisfaction problems of $3$-bounded homogeneous structures $\\mathfrak{B}$ whose basic relations are all unions of a finite partition of $B^2$ into symmetric binary relations (whose relation symbols we call colours), one of which is equality: they are $\\mathbf{NP}$-complete, $\\mathbf{P}$-complete, or in $\\mathbf{L}$. Path consistency solves the last two cases. In the first case, $\\mathfrak{B}$ pp-constructs the not-all-equal structure $(\\{0,1\\}; \\mathrm{NAE})$. For countable homogeneous $\\mathfrak{B}$, path consistency solves $\\mathrm{CSP}(\\mathfrak{B})$ if and only if $\\mathfrak{B}$ has a ternary pseudo weak near-unanimity polymorphism. Our result has the following consequence in the theory of relation algebras: the network satisfaction problem for a finite symmetric relation algebra with a normal representation is either solved by path consistency or $\\mathbf{NP}$-complete.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37071v1",
+        "title": "Lean-Formalized Proof of the Internal Language Conjecture for Homotopy Type Theory and Elementary $\\infty$-Toposes",
+        "url": "https://arxiv.org/abs/2612.37071v1",
+        "authors": [
+          "Yoshihiro Maruyama",
+          "Kiyoshi Seya"
+        ],
+        "published": "2026-12-22",
+        "summary": "We present a Lean-formalized proof of the internal language conjecture for elementary $\\infty$-toposes and homotopy type theory with enough univalent universes. The proof uses context localization to identify the $\\infty$-category of strict models localized at weak equivalences with that of elementary $\\infty$-toposes. Translations correspond to functors preserving finite limits and dependent products, and homotopies between translations correspond to natural equivalences. The formalization develops a boundary criterion for equivalences of spaces and a finite approximation criterion for equivalences of localizations.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37070v1",
+        "title": "Submodel Enumeration of Kripke Structures in Modal Logic",
+        "url": "https://arxiv.org/abs/2612.37070v1",
+        "authors": [
+          "Nicolas Fröhlich",
+          "Arne Meier"
+        ],
+        "published": "2026-12-22",
+        "summary": "Enumeration complexity (Johnson et al. 1988) is about finding algorithms that produce all solutions to a given problem. Moreover, one strives for a stream of solutions that should be as uniform as possible without much waiting time in between two output solutions and avoiding duplicates. In this paper, we study the problem of model checking in modal logic from this point of view. We consider a particular submodel satisfaction relation that keeps the reference to the transition relation of the original model. Then, we distinguish between enumerating subtrees and subgraphs of Kripke structures that satisfy a modal logic formula. We devise enumeration algorithms for both problems that sort them into the class DelayP.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36986v1",
+        "title": "Prelinearity and Russell's Paradox: The Inconsistency of Cantor--Łukasiewicz Set Theory",
+        "url": "https://arxiv.org/abs/2612.36986v1",
+        "authors": [
+          "Takahiro Sanada"
+        ],
+        "published": "2026-12-22",
+        "summary": "We prove that MTLset, the naive set theory obtained by adding rules for universal quantification and unrestricted comprehension to monoidal t-norm logic MTL, is inconsistent. As a corollary, we answer the consistency question for Cantor--Łukasiewicz set theory in the negative. The key observation is that prelinearity can partially substitute for contraction. More precisely, if $B$ is derivable from finitely many copies of $\\neg A\\to A$, then $B$ is derivable from two copies of $A$. We use this observation to reconstruct Russell's paradox and derive a contradiction without contraction.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36950v1",
+        "title": "Automating Entailment in Probabilistic Separation Logic",
+        "url": "https://arxiv.org/abs/2612.36950v1",
+        "authors": [
+          "Flavio Ascari",
+          "Emanuele D'Osualdo"
+        ],
+        "published": "2026-12-22",
+        "summary": "Probabilistic separation logics (PSLs) bring the compositional reasoning of separation logic to the verification of probabilistic programs, but proofs in these logics are still constructed by hand. We take a first step towards automating PSLs with SBB, a new tool that proves entailments in the unary fragment of the Bluebell PSL. Two approaches to this problem suggest themselves, and neither works on its own. The semantic approach encodes the meaning of an entailment as a first-order formula for an SMT solver, but the encoding contains quantifier alternations that solvers cannot handle. The deductive approach applies Bluebell's inference rules, but these are not syntax-directed, so naive proof search fails. Our key insight is that a single property, precision, makes both approaches workable. A precise assertion has a least model, which serves as the witness that eliminates existential quantifiers in the SMT encoding, and justifies the steps that make proof search syntax-directed. SBB combines the two: proof search splits goals along independence and delegates small ones to the SMT solver. We evaluate SBB on a representative set of benchmarks, demonstrating its viability.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36758v1",
+        "title": "Quantified Logic of Team Properties",
+        "url": "https://arxiv.org/abs/2612.36758v1",
+        "authors": [
+          "Fredrik Engström"
+        ],
+        "published": "2026-12-22",
+        "summary": "In Quantified Logic of Team Properties (QLTP) a predicate denotes a family of relations. We show that uniform substitution preserves consequence. Requiring each predicate to denote the powerset of a relation gives Team Logic with lax semantics. We give a normal form for QLTP in which quantification over supplements of a team precedes quantification over individuals. We use it to relate Kontinen and Yang's logic FOT, Independence Logic and Team Logic and to determine when the possibility operator can replace split disjunction. Finally, we characterize the consequences of Team Logic preserved under all uniform substitutions, allowing fresh predicate symbols. Over finite structures this schematic fragment coincides with QLTP. Over arbitrary structures it strictly contains QLTP, already for sentences with a single unary predicate.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36541v1",
+        "title": "Ambiguity Is Not Difficulty: Benchmarking Ambiguous Natural-Language-to-LTL Translation",
+        "url": "https://arxiv.org/abs/2612.36541v1",
+        "authors": [
+          "Lawrence Liu",
+          "Zhiyu Ni"
+        ],
+        "published": "2026-12-22",
+        "summary": "A verifier can check a system against a formal specification, but it cannot check that the specification says what its author meant. We study this gap in natural-language-to-LTL translation, where one English requirement often admits several valid formulas and a model silently picks one. The usual remedy, sampling several translations and flagging disagreement, does not work, because outputs also disagree when a requirement is clear but hard to translate. In 9,150 sampled translations from five models, self-consistency flags 42.9% of difficult clear requirements, nearly as many as difficult ambiguous ones (48.1%), and misses 74.7% of easy ambiguous ones. We introduce a benchmark of 97 ambiguous requirements with 294 judge-voted readings, each paired with a Spot-verified unambiguous rewrite, so that recognizing ambiguity is scored separately from translating. Six models translate the clear rewrites well (85.8%-98.6%), yet none lists every reading of an ambiguous requirement more than 30.3% of the time, and four of them recognize a run on which the readings disagree less than 35% of the time. Fine-tuning three open model families on domain-disjoint data raises this recognition rate from under 3% to 88.3%-89.3%. We also describe a clarification loop that settles the intended reading by asking the user about concrete runs instead of formulas. The dataset is available at https://huggingface.co/datasets/zyni2001/ambiguity-in-nl2ltl and the code at https://github.com/murpyl/ambiguity-in-nl2tl",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36078v1",
+        "title": "Machine-Checked Type I Error Control: Bounding Decision Uncertainty in Adaptive Clinical Trial Designs",
+        "url": "https://arxiv.org/abs/2612.36078v1",
+        "authors": [
+          "Lei Yang",
+          "Fei Jiang",
+          "Yi Wang",
+          "Tianyu Ding"
+        ],
+        "published": "2026-12-22",
+        "summary": "Confirmatory adaptive clinical trials must keep the type I error rate, the probability that chance alone produces a false claim of efficacy, at most a prespecified level $α$; this bound is the trial's guarantee on the uncertainty of its conclusion. Adaptive designs put the bound at risk, because interim decisions react to the same data the bound describes, and the conditions that preserve it are checked by hand. We present AdaptCert, a Lean 4 formalization of adaptive clinical trial theory that uses only Lean's standard axioms. It proves the Müller-Schäfer conditional error principle, inverse-normal and Bauer-Köhne Fisher combination tests, two-stage group-sequential stopping, and strong family-wise error rate (FWER) control for adaptive closed testing (weighted Bonferroni, graphical, co-primary, Simes under PRDS, and equicorrelated Dunnett). Machine-checked counterexamples show that data-dependent weights, reuse of stage-1 patients, design-dependent stage-1 cut-offs and omitted intersection tests can each inflate the error. On these proofs we build adaptcert-check, which tests a structured protocol description against the theorems' conditions; each certificate names the theorems it rests on and lists the remaining modeling assumptions, and each rejection names the failed condition. We encoded two of three trials from the literature and 14 of 41 adaptive trials found by screening 3,143 protocols and statistical analysis plans posted on ClinicalTrials.gov. Of these 16, 12 had a certified encoding: five directly and seven under additional assumptions or restricted scope. Rejections named gaps such as data-dependent weights (IMPACT), a design-dependent follow-up cut-off (MACiTEPH secondaries) and a redacted intersection test (NAVIGATE). A certificate makes this bound on decision uncertainty a machine-checked theorem and states the conditions under which it holds.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36035v1",
+        "title": "Strict Rule-Implication over Grounded Arithmetic",
+        "url": "https://arxiv.org/abs/2612.36035v1",
+        "authors": [
+          "Bryan Ford"
+        ],
+        "published": "2026-12-22",
+        "summary": "Grounded arithmetic allows conditional proof only from a provably decided hypothesis; without that restriction, conditional proof yields Curry's paradox. This paper adds to Inductive Grounded Arithmetic (IGA) one formula former, a strict rule-implication: \"from the antecedent that a fixed table assigns to a constant at given arguments, conclude $b$\". It is introduced by conditional proof from that antecedent, at arguments that are provably numbers, and eliminated by modus ponens. A table meets two conditions: a guard on self-mention, and accessibility along the guard's order. At every table over orders computed by terms of the system, the system, the host, is sound and complete for an evaluation whose certificates are its own proofs, hence consistent; with primitive recursive table coders, proof checking is decidable. At named tables it derives sentences that IGA does not: well-foundedness of orders of ordinal notations, IGA's consistency sentence, and a reflection sentence for IGA. In a family of tables, each host derives the consistency sentence of the checker of the host before it, which that host does not derive. For each hypothesis of the soundness theorem, a control shows the two rules deriving $0=1$ where it alone fails. These results are machine-checked in Isabelle/HOL. The orders come from the proof-theoretic literature, a Veblen notation for the ordinals below $Γ_0$ and Buchholz's system at each finite level and over all finite levels, except the last, which extends Buchholz's system at level $ω$. A host proves two sentences that $\\mathrm{ID}_ω$ and $(Π^1_1\\text{-}\\mathrm{CA})+\\mathrm{BI}$ do not prove: well-foundedness of that last order, and Buchholz's termination sentence at $ω$. This non-provability rests on a machine-checked proof of Buchholz's bound theorem and on short steps labeled cited or argued; upper bounds on the hosts are predicted only.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35917v1",
+        "title": "Goldblatt--Thomason Theorems for Finite-Variable Modal Languages",
+        "url": "https://arxiv.org/abs/2612.35917v1",
+        "authors": [
+          "Qianli Zeng"
+        ],
+        "published": "2026-12-21",
+        "summary": "We first present a simple observation: an analogue of the Goldblatt--Thomason theorem for elementary classes of frames definable by modal theories whose formulas contain at most $n$ propositional variables. Reflection of ultrafilter extensions is replaced by reflection of the canonical frames of subalgebras generated by at most $n$ elements. Analogous characterizations are given for the universal modality and for relative definability on finite frames. In particular, a modally definable class is definable by variable-free formulas if and only if it reflects surjective bounded morphisms, answering a question of Goldblatt about constant modal logics. We distinguish definability by theories from definability by single formulas and give a counterexample to a recent conjecture of van Benthem, ten Cate and Yang. As applications, we recover exact variable bounds for several familiar frame conditions and obtain bounds for height-dependent branching and cluster size. We show that variable minimization is undecidable even when both a first-order and a modal definition are given.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35881v1",
+        "title": "Logical Ecumenism Through Inferential Reinterpretation: a Play in Three Acts",
+        "url": "https://arxiv.org/abs/2612.35881v1",
+        "authors": [
+          "Victor Barroso-Nascimento"
+        ],
+        "published": "2026-12-21",
+        "summary": "It has recently been argued that ecumenical systems may be obtained either by interpreting the connectives of a logic into another or by interpreting its very notion of proof. This paper advances a novel perspective in which ecumenism is achieved through reinterpretation of contested inferences, arguing that it allows the difference to be characterised in an interesting way. It also shows that this idea can be implemented both in natural deduction and in sequent calculus, producing very different results in each setting. Following a long tradition of dialogical presentations in logic and philosophy, the paper is written in the form of a play. The ideas are presented through a humorous dialogue between two fictional characters, the French philosopher Louis Charles Perrault and the British mathematician Eleanor Pembridge.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35870v1",
+        "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+        "url": "https://arxiv.org/abs/2612.35870v1",
+        "authors": [
+          "Bernardo Aceituno"
+        ],
+        "published": "2026-12-21",
+        "summary": "Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside a proof-checker kernel without introducing ungrounded axioms or collapsing genuine interpretive disputes into a single reading? This paper studies whole-corpus legal formalization through a two-layer architecture implemented in Lean 4 over the complete Babylonian Talmud. At the structural layer, we construct decidable canonical coordinate trees that verify pagination completeness, cross-reference integrity, and dialectical markers directly in the kernel. At the semantic layer, we encode legal doctrines inside closed, string-free decidable kernels whose opinion parameters explicitly represent competing rabbinic authorities, so that consistency, separation, and bilateral refutation are proved without custom axioms. To scale formalization from individual arguments to an entire canon while suppressing hallucinated mappings, we combine domain routing with three-pass provenance-checked consensus and extend the resulting kernels into a two-tier live verifier for natural-language legal queries. We validate this approach across all thirty-seven tractates of the Babylonian Talmud, revealing structural anomalies in the open link graph, compiling over three thousand consensus theorems across fourteen closed kernels, and confirming live bilateral verification across all four divisions of classical Jewish law.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35751v1",
+        "title": "Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning",
+        "url": "https://arxiv.org/abs/2612.35751v1",
+        "authors": [
+          "Qinwen Ge",
+          "Ping He",
+          "Anne Tumlin",
+          "Soheil Kolouri",
+          "Taylor Johnson",
+          "Tyler Derr"
+        ],
+        "published": "2026-12-21",
+        "summary": "Many real-world systems are inherently relational. Graph neural networks (GNNs) exploit these relationships to improve predictive utility, but their message-passing operations introduce dependencies that make formal verification computationally expensive or even infeasible. Conversely, conventional multilayer perceptrons (MLPs) are generally easier to verify but sacrifice predictive utility by ignoring graph structure. In this work, we investigate whether graph-informed MLPs can provide a favorable balance by retaining relational information without requiring message passing in the learned prediction architecture. We examine two complementary approaches: (i) GNN-to-MLP knowledge distillation, which transfers graph-informed knowledge through training, and (ii) graph feature precomputation, which decouples graph aggregation from learned nonlinear transformations. For the latter, we develop an exact projection-composition formulation that enables formal verification against perturbations of the original node features. Using CORA, we systematically evaluate predictive utility, certified robustness, and verification efficiency across five graph-learning benchmarks. Graph feature precomputation can substantially improve predictive utility while retaining efficient verification under localized perturbations. On CiteSeer, for example, SIGN achieves 71.8\\% accuracy with a 96.0\\% certified rate, compared with 55.2\\% accuracy for a conventional MLP. However, knowledge distillation provides substantial predictive improvements on four of the five benchmarks but yields lower certified rates than conventional MLPs at $\\varepsilon=0.01$, while all-node perturbations reveal significant verification challenges for SIGN arising from input dimensionality. These findings demonstrate that the benefits depend on how relational information is incorporated and the perturbations being verified.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35739v1",
+        "title": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
+        "url": "https://arxiv.org/abs/2612.35739v1",
+        "authors": [
+          "Xuheng Li",
+          "Elaine Li",
+          "Jason Nieh"
+        ],
+        "published": "2026-12-21",
+        "summary": "The protected KVM (pKVM) hypervisor in the Android Linux kernel protects security-critical workloads from a compromised host. Its guarantees rest on a lowvisor deployed on millions of devices but assured to date only through code review and testing. We present the first machine-checked verification of pKVM, proving both its security and its correctness. For security, we prove confidentiality and integrity of protected VM CPU and memory state against a malicious host. For correctness, we prove conditional virtualization equivalence, a reformulation of the classical Popek-Goldberg property that establishes lowvisor correctness without verifying the rest of KVM. To verify pKVM, we develop new techniques: (1) ownership-conditional rely-guarantee reasoning for objects whose lock changes; (2) a concurrent ideal/real paradigm for the security of non-atomic operations; (3) a virtualization-aware Arm machine model that compares virtualized and bare-metal executions, including SMMU-mediated DMA; (4) relaxed-memory verification conditions that keep sequentially consistent proofs valid on Arm despite changing page tables; (5) lens projections that verify pointer-based data structures in isolation; and (6) a multi-agent interactive proof harness that lets AI agents build and check Rocq proofs incrementally and in parallel. We mechanically translate pKVM's unmodified C code into Rocq specifications and use AI agents to generate higher-level abstractions and hundreds of thousands of lines of refinement, security and equivalence proofs, all checked independently by Rocq, requiring no trust in AI. Our verification uncovers over forty bugs, including security vulnerabilities, some exploitable through Iago attacks. These results show that new verification techniques and AI-assisted proof construction can make machine-checked security verification practical for complex, unmodified production systems.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      }
+    ],
+    "education": [
+      {
+        "id": "http://arxiv.org/abs/2612.37735v1",
+        "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+        "url": "https://arxiv.org/abs/2612.37735v1",
+        "authors": [
+          "Adnan Faisal",
+          "Shiti Chowdhury",
+          "Ajwad Abrar"
+        ],
+        "published": "2026-12-22",
+        "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 84,000 images generated from 420 occupational prompts across four T2I models. Gender, age, and racial representation are assessed using DeepFace, FairFace, and zero-shot CLIP, supported by human validation. Prompt-based and embedding-based approaches are evaluated for gender debiasing. Baseline results reveal substantial male overrepresentation, with female representation ranging from 6.9% to 15.7% across all prompting conditions. Under neutral occupational prompts, prompt-based mitigation increases female representation from 5.3-17.5% to 41.5-50.8%, reducing Mean Absolute Deviation (MAD) from gender parity by 81-98% across the four models. Religion-conditioned prompts show lower female representation than neutral prompts, highlighting the influence of contextual framing. These findings demonstrate that improved overall gender balance does not necessarily eliminate occupation-specific disparities, emphasizing the importance of culturally sensitive demographic auditing and responsible T2I evaluation.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37647v1",
+        "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+        "url": "https://arxiv.org/abs/2612.37647v1",
+        "authors": [
+          "Dimitri Staufer",
+          "Meira Gilbert",
+          "Mareike Lisker",
+          "Hadi Asghari",
+          "Bettina Berendt",
+          "Kirsten Morehouse"
+        ],
+        "published": "2026-12-22",
+        "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g., directly identifiable), and Purpose (what the CA is asked to do, e.g., edit or transform material). We develop a pipeline that screens messages for CTPs and annotates them along these dimensions. Applied to WildChat-4.8M, the pipeline classified 65% of screened messages (200,829 of 308,962) as involving CTPs and found more than 370,000 directly identifiable CTP referent annotations. DRIP subcategories co-varied: how and why CTPs are discussed often depends on the referent type (e.g., fictional character vs. named other). This co-variation points to cross-sections of DRIP that may pose a greater risk of privacy violations and other harms. To illustrate, we examine real WildChat messages from these cross-sections and show how targeted harm assessments could be conducted. Ultimately, we argue that evaluating and governing CAs requires looking beyond the user to the people who are discussed but absent, and that risk is concentrated in particular kinds of CTP references rather than spread evenly across them. DRIP offers a shared vocabulary for identifying those cases and directing safeguards toward them.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37380v1",
+        "title": "Opinion Dynamics Across Coupled Topics: A Multidimensional Friedkin-Johnsen Model of Polarization, Disagreement, and Algorithmic Filtering",
+        "url": "https://arxiv.org/abs/2612.37380v1",
+        "authors": [
+          "Isabela Tellechea Coluccio",
+          "Mircea Petrache",
+          "Andrés Abeliuk"
+        ],
+        "published": "2026-12-22",
+        "summary": "Models of polarization and filter bubbles usually describe each person with a single opinion, yet people hold views on many related topics that influence each other. We introduce a multidimensional Friedkin-Johnsen (FJ) model in which a neighbor's opinion on one topic can influence a user's opinion on another. We call this cross-topic influence coupling, and show that the main one-dimensional results still hold. The equilibrium is unique, is reached geometrically, and minimizes disagreement plus internal conflict. Two mechanisms are new. First, mean opinion moves between topics, which adds a mean-energy term to the conservation law of polarization, disagreement, and internal conflict. Second, when coupling is uniform, meaning that it is the same fraction of same-topic influence for every pair of neighbors, polarization splits into two parts. One is common to all topics and cannot grow as coupling gets stronger. The other captures the contrasts between topics, which coupling shrinks. Experiments on 2,545 synthetic networks and a two-topic Reddit network show the consequences. Conflict concentrates on the topics where communities disagree, and coupling spreads it across topics while reducing overall polarization to about a quarter. Coupling also limits filter bubbles. A recommender that minimizes disagreement, adapted from Chitra and Musco, sharply increases polarization only when topics are independent, and on Reddit coupling turns this amplification into a reduction. Overall, polarization depends not only on who is connected to whom, but also on how the issues themselves are connected.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37190v1",
+        "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
+        "url": "https://arxiv.org/abs/2612.37190v1",
+        "authors": [
+          "Maxim Pugachev",
+          "Kristina Popova",
+          "Ilya Karsakov",
+          "Mikhail Semenov"
+        ],
+        "published": "2026-12-22",
+        "summary": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and validation of a hybrid AI platform that integrates image preprocessing, LLM-based criteria generation, and an AI grader capable of assigning partial scores without using reference solutions. Experimental evaluation on 192 solution-expert score pairs from 60 applicants demonstrates substantial agreement between AI and expert assessments (Q = 85.9%, $κ= 0.815$). A systematic underestimation bias (-9.9%) is identified and attributed to stricter adherence to criteria, which can be mitigated by calibrating grading rules in advance. The proposed system offers a viable path toward reducing routine grading workload while achieving consistency with expert judgments in this experimental setting.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37174v1",
+        "title": "More Than Meets the Label: An Outlet-Level Framework for Estimands, Inference and Evaluation in Source-Labeled News",
+        "url": "https://arxiv.org/abs/2612.37174v1",
+        "authors": [
+          "Ana-Maria Luisa Mocanu",
+          "Ciprian-Octavian Truica",
+          "Elena-Simona Apostol"
+        ],
+        "published": "2026-12-22",
+        "summary": "Misinformation research often compares groups of outlets defined by source labels by pooling their articles, often without stating whether it estimates a group's content or its typical outlet, and testing as if articles or outlets were exchangeable. We propose an outlet-level methodology: two explicit estimands and the condition under which they diverge, a model-based check of candidate tests under the observed design, and outlet-disjoint evaluation of classifiers. Across 144 simulated designs, a studentized permutation test of the typical-outlet difference holds its level unless one group is far more dispersed or a few of its outlets lie far from the rest, whereas pooled-difference tests reject a true null in up to 39% of samples. In 335 420 articles from 21 established Romanian newsrooms and 10 outlets from a 2017 list of disinformation sites, listed outlets differ clearly in topics and tone when counted by articles or mentions. As descriptions of these 31 outlets, with only their within-outlet error, up to 11 of 15 typical-outlet differences are significant; as statements about outlets of this kind, only one survives correction, and not robustly. A classifier trained on the label largely recognizes outlets (macro-F1 0.86 on random splits vs. 0.66 on unseen outlets). We recommend naming the estimand and the target of inference, checking tests under the observed design and evaluating classifiers on unseen outlets, and we release an open-source Python package for these checks.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37043v1",
+        "title": "Weighing the scales: Language models as judges of regulatory impact assessments",
+        "url": "https://arxiv.org/abs/2612.37043v1",
+        "authors": [
+          "Maxwell Wegelin Sarmento de Carvalho",
+          "Flavio Saab",
+          "Luiz Felipe Monteiro Seixas",
+          "Henrique Cavalieri da Silva",
+          "Marne Santos de Melo"
+        ],
+        "published": "2026-12-22",
+        "summary": "Choosing a language model to evaluate regulatory impact assessments requires deciding which judgment it should reproduce. We compare five models with a human reference across 21 Brazilian reports and 50 criteria; three other judges scored seven of these reports. The models agree with one another more than with the reference. Where the reference gives zero, they give a positive score in about two-thirds of evaluations. The human judges also diverge: the model that agreed most with the reference was the one that agreed least with another judge. The results place the choice and disclosure of the human reference at the center of governing automated evaluation. It falls to the institution to define the interpretation of the criteria it intends to apply and to let it guide the selection, adjustment and monitoring of models.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36989v1",
+        "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+        "url": "https://arxiv.org/abs/2612.36989v1",
+        "authors": [
+          "Xiao Zhan",
+          "Yifan Xu",
+          "Shijing He",
+          "Rongjun Ma",
+          "Jose Luis Martin-Navarro",
+          "Jose Such"
+        ],
+        "published": "2026-12-22",
+        "summary": "Romantic AI companion platforms facilitate intimate disclosure and relational engagement, yet governance of the associated data and risks remains underexplored. To address this, we examine 42 romantic AI companionship apps through policy analysis, task-based UX/UI walkthroughs, and a user-facing traceability analysis comparing policy statements to observable interface features. We find that platforms retain broad authority while users receive fragmented control over conversations, memories, and downstream data use. Policy and implementation correspond more closely for routine account management than for relationship-specific controls. We also find that most policies did not recognize intimate interaction as generating distinctive data-protection needs, a pattern we term an intimacy recognition gap. These findings reveal an imbalance between users' relational agency to shape companion relationships and their governance agency to understand and influence how relationships are governed. We offer implications for relationship-sensitive controls, traceable commitments, and accountable governance of AI-mediated intimacy.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36904v1",
+        "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+        "url": "https://arxiv.org/abs/2612.36904v1",
+        "authors": [
+          "Ahmed Sheikh",
+          "Hima Umayya",
+          "Ahmed El-Naggar",
+          "Zain Ul Abideen Tariq",
+          "Farhan Chak",
+          "Mowafahouseh"
+        ],
+        "published": "2026-12-22",
+        "summary": "Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education. Existing AI-powered tools address isolated stages of this pipeline, slide design, narration, or assessment generation, but none integrate these capabilities into a single cohesive workflow. This paper presents HikmaProf, an end-to-end AI platform that automatically converts uploaded documents into structured slide presentations, narrated video lectures, multi-speaker educational podcasts, interactive assessments, and an on-demand document-intelligence suite comprising a grounded AI tutor, structured summarization, and certified-assessment generation. The system integrates document parsing, large language model-driven content structuring, programmatic PowerPoint rendering, multilingual text-to-speech synthesis with voice cloning, AI presenter-avatar compositing, and quiz, true/false, and flashcard generation within one unified pipeline. HikmaProf leverages DeepSeek language models for content generation, XTTS v2 for personalized voice synthesis, and FFmpeg for video compositing. A structured feature-based evaluation against six competing platforms, Beautiful.ai, Gamma, Presentations.AI, Canva AI, Kimi Slides, and NotebookLM, demonstrates that while each competitor excels in narrow capabilities, none offers full-pipeline integration within the evaluated configurations. HikmaProf achieves complete coverage across all ten evaluated feature dimensions, establishing a practical foundation for scalable, personalized AI-driven educational content production.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36623v1",
+        "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+        "url": "https://arxiv.org/abs/2612.36623v1",
+        "authors": [
+          "Jonathan Kuzmanko"
+        ],
+        "published": "2026-12-22",
+        "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings, two levels of situational context and three prompting techniques. The 1,080 recommendations were coded for decision-process quality (PrOACT, 0-5), blind to model and technique, with 25% independently double-coded. Differences between scenarios accounted for more variance (28%) than all prompt and model choices combined (17%). About 95 added words of situational detail raised quality by 0.77 points, compared with 0.44 for a chain-of-thought instruction (difference 0.33, 95% CI [0.14, 0.52]), and improved the mean in 19 of 20 scenarios. A rich brief with a plain instruction outscored a basic brief with step-by-step reasoning (3.09 vs. 2.79). The context effect kept 92% of its size after adjustment for response length, whereas the difference between the two highest-scoring models became nonsignificant. Role framing and single-pass self-refinement produced no average gain. Selecting and communicating decision-specific information appears to be a central managerial contribution to LLM decision support.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36396v1",
+        "title": "Decision Model for Automatic Short Answer Grading",
+        "url": "https://arxiv.org/abs/2612.36396v1",
+        "authors": [
+          "Michael Lawrence Castanares",
+          "Princess Angel Ventures",
+          "Allan Tan"
+        ],
+        "published": "2026-12-22",
+        "summary": "Scaling Automated Short Answer Grading (ASAG) across diverse student responses remains challenging because generative Large Language Models (LLMs) have high response latency and cost in production. Decision Models (DMs) offer a fast, low-cost alternative by framing assessment as direct classification over closed options. While frontier LLMs achieve high grading accuracy, they have 200-800 ms latency (inference time) and are sensitive to dataset shift. We evaluated DMs (Jev and Laya) and LLMs on the ASAG2024 benchmark and the novel BetterEd2026 oral-assessment dataset. Jev matched LLM accuracy (MAE ~ 0.20) at roughly one-tenth the latency (~20 ms). We also show that writing rubrics that are atomic and explicit yields moderate agreement between Jev and human ratings (Cohen's kappa = 0.54). Overall, these findings highlight the potential of pairing Decision Models with careful rubric design to enable fast and scalable ASAG models for conversational assessment.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36061v1",
+        "title": "Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map",
+        "url": "https://arxiv.org/abs/2612.36061v1",
+        "authors": [
+          "Guangsheng Dong",
+          "Wenqing Hu",
+          "Xinglei Wang",
+          "Junyuan Liu",
+          "Hongping Zhang",
+          "Changcheng Kan",
+          "Tao Cheng",
+          "Huayi Wu"
+        ],
+        "published": "2026-12-22",
+        "summary": "Web-map interactions such as panning, zooming, and searching generate large volumes of tile requests that reflect collective spatial attention. Forecasting these requests across multiple zoom levels is useful for both virtual-activity analysis and map-service optimization, yet existing spatio-temporal models rarely exploit the deterministic hierarchy of web-map tiles or explicitly represent time-varying spatial autocorrelation. We propose MP-STGNet, a Moran-guided Pyramid Spatio-Temporal Graph Network for multilevel OpenStreetMap tile-access forecasting. The model uses global and local Moran's I to characterise spatial clustering within each historical window and to condition both node representations and graph propagation. It also incorporates the native quadtree parent-child relationships between adjacent zoom levels through gated cross-scale feature fusion, while avoiding any assumption that tile-access volumes are conserved across levels. Temporal dynamics are represented using raw, trend, periodic, and residual components and modelled with dilated causal convolution and multi-order graph propagation. Experiments on 329 daily observations from Rome, Milan, Vienna, San Francisco, and Seoul, covering zoom levels 14-17, show that MP-STGNet achieves the lowest RMSE in all five cities and the lowest MAE in four. Relative to the strongest baselines, MAE and RMSE decrease by an average of 3.20% and 5.20%, respectively. Ablation results indicate that Moran guidance provides more consistent cross-city benefit, while pyramid fusion is more city- and scale-dependent.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.36039v1",
+        "title": "Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children",
+        "url": "https://arxiv.org/abs/2612.36039v1",
+        "authors": [
+          "Abhinaya S. B.",
+          "Meghna Gupta",
+          "Anupam Das",
+          "Jason Yip",
+          "Franziska Roesner"
+        ],
+        "published": "2026-12-22",
+        "summary": "Children's use of generative AI is rapidly rising, driven by easy access to general-purpose chatbots, a growing ecosystem of child-specific GenAI apps, and increasing adoption of GenAI in educational contexts. However, parents have limited control over their children's consumption of AI content, with non-standardized parental controls across tools and vague content filters. We systematically study the GenAI parental control ecosystem, identify what aspects of children's GenAI interactions parents want to control, and how children's desires align or contrast with those of parents. We use \"app walkthroughs\" to analyze parental controls across 24 tools. Using these real-world controls as a seed, we design and conduct a survey (N=281) with parents and a co-operative inquiry session with 6-11 year old children (N=21) to understand their preferences toward GenAI parental controls. Our findings reveal gaps in current parental control capabilities and inform the design of more effective, caregiver- and child-aligned GenAI safety enforcement.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35984v1",
+        "title": "Jevons reconsidered: does the coal question apply to digital services in road transport?",
+        "url": "https://arxiv.org/abs/2612.35984v1",
+        "authors": [
+          "Dietmar Janetzko",
+          "Horacio González-Vélez"
+        ],
+        "published": "2026-12-21",
+        "summary": "In 1865 Jevons argued that a more economical use of coal would raise its consumption. The same worry can be raised against digital technology in transport. We examine six doubts that a finding about Victorian coal fits a navigation app or an automated lorry, using a simple accounting identity for one digital measure in road transport and illustrative values. We keep apart three ideas that are often merged: rebound, backfire, and Jevons's claim about a whole economy. Jevons's own mechanism, growth across an economy, does not carry over. Backfire can still arise at the level of one service. Digital services often save little fuel but cut the time and burden of travel. If travel responds to that burden even a third as strongly as to travel time, this channel outweighs the fuel channel for services that mainly save time, while the fuel channel alone would need responses far above those measured. Computing adds a loss of its own. Energy backfire and emissions backfire part company where the extra energy comes from a clean grid, and only a binding cap on the whole system stops the second. Jevons is not a law of digitalisation, but his warning holds where a service saves mainly time, where much of its promise is never realised, where its computing runs on fuel, and where nothing holds travel back.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35937v1",
+        "title": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision",
+        "url": "https://arxiv.org/abs/2612.35937v1",
+        "authors": [
+          "Keith Dinga"
+        ],
+        "published": "2026-12-21",
+        "summary": "Social bots have been used to spread misinformation and manipulate online discussion, and bots powered by large language models (LLMs) post human-like content that static classifiers can fail to detect. A dynamic, platform-neutral bot detection method, OMNI-A, is developed that integrates transformer-based language modeling with behavioral feature engineering to detect machine-generated text and social bots without relying on externally labeled bot account datasets. A three-part ensemble comprised of logistic regression, a multilayer perceptron (MLP) on TF-IDF, and an MLP on semantic sentence embeddings from a transformer model, trained on the Human-ChatGPT Comparison Corpus (HC3), scores each comment posted by an account. A two-sided threshold converts the share of flagged comments into a derived account label, and the derived labels alone train a platform-specific random forest over behavioral features such as vocabulary diversity, repetition and readability. On held-out accounts with external labels, OMNI-A attains an AUC-ROC of 0.963 on Reddit and 0.997 on Twitter (fox8-23), where OMNI-A calls 97.7% of 1,808 accounts correctly. OMNI-A is shown to be modular and platform-neutral on the two platforms: the text ensemble is applied to Twitter without retraining, the two limits of the threshold are recalibrated through iterated harvests against the labels of the Twitter dataset, and the forest is refitted on the fields of the new platform.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.35898v1",
+        "title": "How Stable Are the Baselines? A Reproducibility and Generalization Audit of YOLO Detectors on SCB-Dataset3-S",
+        "url": "https://arxiv.org/abs/2612.35898v1",
+        "authors": [
+          "Tryfon Sivenas"
+        ],
+        "published": "2026-12-21",
+        "summary": "Automatic detection of student behaviour with YOLO-family detectors is an active strand of multimodal learning analytics, in which new models are usually reported to outperform a baseline by 2 to 5 points after a single training run. This study examines how reliable the baselines, and the behaviour counts derived from them, are on SCB-Dataset3-S. Six YOLO models were each trained with five seeds, on the split distributed with the dataset and on a recording-level split (60 runs). On the distributed split, a model varied by up to 1.75 mAP50 points across seeds, and the ranking of the nano models changed between seeds. Judging by file names, all validation images come from recordings that also appear in training. On separate recordings, mAP50 fell by 7.7 to 8.6 points in all six models. Of 25 published baselines, 23 were below our weakest run on the distributed split and 24 above our best run on the recording-level split. Behaviour counts were unstable: two runs of the same model disagreed on the number of raised hands in about one third of the images, and the instability persisted at all four confidence thresholds examined. We propose a reporting protocol for classroom behaviour detection studies.",
+        "source": "arXiv",
+        "pillar": "education"
+      }
+    ]
+  },
+  "editorial_brief": "_Brief could not be synthesized due to an API error._ (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}})",
+  "synthesis_metadata": {
+    "model": "none",
+    "generated_at": "2026-12-23T12:32:01.297223+00:00"
+  }
+}
