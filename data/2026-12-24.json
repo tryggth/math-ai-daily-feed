@@ -1,0 +1,563 @@
+{
+  "updated_at": "2026-12-24T12:30:32Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.39753v1",
+        "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+        "url": "https://arxiv.org/abs/2612.39753v1",
+        "authors": [
+          "Abdulaziz E. Alsalem"
+        ],
+        "published": "2026-12-23",
+        "summary": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39750v1",
+        "title": "Tight examples for the Szemerédi--Trotter theorem",
+        "url": "https://arxiv.org/abs/2612.39750v1",
+        "authors": [
+          "József Solymosi",
+          "Jonathan Tidor"
+        ],
+        "published": "2026-12-23",
+        "summary": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation. We show that this construction is part of a 2-dimensional family of tight examples for the Szemerédi--Trotter theorem. This family interpolates between Erdős's construction, Elekes's construction, and this new symmetric construction. We also show that there is an analogous family of tight examples defined over each algebraic number field with a real embedding. Inspired by these constructions, we state a precise conjecture that describes the structure of configurations of $n$ points and $m$ lines with $Θ(n^{2/3}m^{2/3})$ incidences. Very recently this structural conjecture was resolved by AI.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39748v1",
+        "title": "Prescribing the shortest trade in a simple game",
+        "url": "https://arxiv.org/abs/2612.39748v1",
+        "authors": [
+          "Bing Han"
+        ],
+        "published": "2026-12-23",
+        "summary": "A trade of length $q$ in a simple game consists of $q$ winning and $q$ losing coalitions, with repetitions allowed, such that each voter appears equally often on both sides. We prove that the minimum number of voters needed to make $q$ the shortest trade length is asymptotic to $2\\log q/\\log\\log q$. Put $Φ(N)=\\frac12 N\\log N-N\\log 2$. For some absolute constant $C>0$ and all sufficiently large $N$, every integer $q$ with $2\\le q\\le\\exp(Φ(N)-\\sqrt{N}\\exp(C\\sqrt{\\log N}))$ occurs as the shortest trade length of a complete simple game on $N$ voters. For each such pair $(N,q)$ the game can be chosen so that every trade is a positive integer multiple of one primitive trade up to reordering. Thus the largest shortest trade length $f(N)$ among nonweighted simple games satisfies $\\log f(N)=Φ(N)+O(N^{1/2+o(1)})$. We embed a large integer relation in an affine circuit whose affine hull contains no other Boolean points. The increase in length is fixed before we encode the remainder of the target. In the same range, the least absolute coefficient of a single quadratic term in an integral threshold test realizing shortest length $q$ is $2$ for even $q$ and $3$ for odd $q$. Under the additional requirement that every identification of two voters gives a threshold function, we realize intervals of dimensions up to the sharp upper endpoints.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39746v1",
+        "title": "An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture",
+        "url": "https://arxiv.org/abs/2612.39746v1",
+        "authors": [
+          "Yangyan Gu",
+          "Rongxing Xu"
+        ],
+        "published": "2026-12-23",
+        "summary": "A coloring has defect at most $d$ if each vertex has at most $d$ neighbors of its own color. For an integer $t\\ge2$, let $λ(t)$ be the least integer $d$ such that every $K_{t+1}$-minor-free graph has a $t$-coloring of defect at most $d$. Define $λ_\\ell(t)$ analogously, requiring each vertex to receive a color from an arbitrary list of $t$ colors assigned to it. Clearly, $λ(t)\\leλ_\\ell(t)$. Edwards, Kang, Kim, Oum and Seymour \\hyperlink{cite.EKKOS2015}{\\mbox{[\\emph{SIAM J. Discrete Math.}, 2015]}} proved that $λ(t)=O(t^2\\ln t)$. Their proof also gives $λ_\\ell(t)=O(t^2\\ln t)$. For ordinary coloring, van den Heuvel and Wood \\hyperlink{cite.HW2018}{\\mbox{[\\emph{J. Lond. Math. Soc.}, 2018]}} improved the bound to $λ(t)\\le t-1$ for $t\\ge3$. We prove that \\[ λ_\\ell(t)=(1+o(1))\\frac{\\ln t}{\\ln\\ln t}. \\] For all sufficiently large $t$, this also improves the upper bound on $λ(t)$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39733v1",
+        "title": "The Sharper Erdős-Turán Inequality",
+        "url": "https://arxiv.org/abs/2612.39733v1",
+        "authors": [
+          "Emanuel Carneiro",
+          "Micah B. Milinovich"
+        ],
+        "published": "2026-12-23",
+        "summary": "We prove the sharp Erdős-Turán inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. The optimal constant is expressed in terms of a special value of a Dirichlet $L$-function, and equality holds exactly for polynomials whose zeros all coincide at a point of the unit circle. Our method uses tools from harmonic analysis, including extremal properties of Hilbert transforms. Using a variation of this method, we give a simple proof of the recent theorem of Shu and Wang, who proved a sharp inequality in terms of the maximum size of a polynomial on the unit circle.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39726v1",
+        "title": "The Cauchy Distribution of Fixed-Denominator Dedekind Sums",
+        "url": "https://arxiv.org/abs/2612.39726v1",
+        "authors": [
+          "Daniel El-Baz",
+          "Andreas Strömbergsson",
+          "Hao Wu"
+        ],
+        "published": "2026-12-23",
+        "summary": "Let $a$ be chosen uniformly from the reduced residue classes modulo $Q$. We prove that the normalized Dedekind sum $2πD(a/Q)/\\log Q$ converges in distribution to the standard Cauchy law. This refines Vardi's limit theorem (IMRN, 1993) by removing the averaging over denominators. We show that the point processes associated with the large digits in the continued fraction expansion converge to a Poisson point process. The key arithmetic tool is a power-saving estimate for bilinear forms in Kloosterman sums over short intervals, where we extend Shkredov's result for prime moduli (J. Number Theory, 2021) to arbitrary moduli. Concurrent independent work of Kim and Lee (arXiv:2612.32020) establishes fixed-denominator central limit theorems using closely related arithmetic estimates and a partially overlapping strategy.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39719v1",
+        "title": "Proof of a conjecture on missing integers in overpartition $k$-tuples",
+        "url": "https://arxiv.org/abs/2612.39719v1",
+        "authors": [
+          "Haijun Li"
+        ],
+        "published": "2026-12-23",
+        "summary": "We prove both parts of a conjecture of Kalita and Saikia on congruences modulo powers of two for the parity bias of missing integers in ordered tuples of overpartitions. By expanding the generating functions modulo powers of two and applying an elementary divisor-series identity, we reduce both assertions to parity properties of divisor functions and sums of squares.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39704v1",
+        "title": "Super-lumping Markov chains",
+        "url": "https://arxiv.org/abs/2612.39704v1",
+        "authors": [
+          "Andrew Lin"
+        ],
+        "published": "2026-12-23",
+        "summary": "We study sequences of Markov chains on product spaces $\\mathfrak{X}^n$ (with $\\mathfrak{X}$ countable), such that the chain on $\\mathfrak{X}^n$ restricts to the chain on $\\mathfrak{X}^m$ when lumped to any $m$-subset of coordinates. Such constructions are closely related to Crane and Lalley's cut-and-paste partition chains, with the Burnside process on the hypertorus $C_k^n = \\{0, 1, \\cdots, k-1\\}^n$ providing a particularly natural example. We describe such \"super-lumping\" chains via a mixture representation and establish some structural consequences. In particular, we give a concrete characterization of reversible super-lumping chains on $C_2^n$, and we show that the spectral analysis previously performed for the $C_2^n$-Burnside process generalizes to this setting. This yields good rates of convergence for the reversible \"weighted Burnside process,\" along with a family of natural Markov chains with the two-parameter Hahn polynomials as eigenvectors.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39693v1",
+        "title": "The random wave conjecture for the fourth moment of Hecke-Maass forms",
+        "url": "https://arxiv.org/abs/2612.39693v1",
+        "authors": [
+          "Tengyou Zhu"
+        ],
+        "published": "2026-12-23",
+        "summary": "We establish an asymptotic formula for the fourth moment of Hecke-Maass cusp forms on the modular surface as the Laplace eigenvalue tends to infinity. This asymptotic holds for every fixed bounded continuous weight and confirms the fourth moment prediction of Berry's random wave model.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39692v1",
+        "title": "Planar scaffold duality in association schemes",
+        "url": "https://arxiv.org/abs/2612.39692v1",
+        "authors": [
+          "Chin-Yen Lee"
+        ],
+        "published": "2026-12-23",
+        "summary": "We study Martin's conjecture on scaffold duality in the normalized form proposed by Liang, Tan, Tanaka and Wang. We prove that a commutative association scheme admits a planar dual if and only if it satisfies the normalized dual of every equational scaffold implication valid in all commutative schemes with the same number of classes. For $Q$-polynomial schemes, it suffices to consider $P$-polynomial sources. We also answer a question of Jaeger by constructing a formally self-dual scheme satisfying $K_4$ duality but admitting no planar dual.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39688v1",
+        "title": "On the minimum number of balls in finite metric spaces",
+        "url": "https://arxiv.org/abs/2612.39688v1",
+        "authors": [
+          "Evgeniy Petrov",
+          "Igor Potapov"
+        ],
+        "published": "2026-12-23",
+        "summary": "Let $(X,d)$ be a finite metric space with $|X|=n$. Under the additional condition that the distances from each fixed point to all other points are pairwise distinct, we find the minimum number of balls in $(X,d)$ for every $n$. This gives a corrected and sharp form of the lower bound proposed in Conjecture 6.3 of [16], even under a weaker hypothesis. The extremal sequence obtained in this paper is closely related to the sequences A123753, A003314 and A070941 catalogued in the On-Line Encyclopedia of Integer Sequences.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39670v1",
+        "title": "Minimum degree and $2$-connected subgraphs",
+        "url": "https://arxiv.org/abs/2612.39670v1",
+        "authors": [
+          "Lin Tian",
+          "Dong Ye"
+        ],
+        "published": "2026-12-23",
+        "summary": "A classic result of Bondy shows that an $n$-vertex graph with minimum degree bigger than $n/2$ contains every cycle of length from $3$ to $n$, which implies that the graph also contains a 2-connected subgraph of any order from $3$ to $n$. Kashima conjectured that the minimum degree condition could be lowered to $\\sqrt{3n}$ for existence of a 2-connected subgraph of any order from $4$ to $n$. If the conjecture holds, the minimum degree bound would be optimal. Recently, Ozeki and Ueoro proved that a minimum degree at least $2n^{2/3}+6n^{1/3}+2$ can guarantee the existence of a 2-connected subgraph of every order from $4$ to $n$. In this paper, we show that an $n$-vertex graph with minimum degree at least $(1+\\sqrt 7)\\sqrt n$ contains a 2-connected subgraph of every order between $4$ and $n$. Furthermore, we show that it is polynomial time to find a 2-connected subgraph of any given order $\\ell \\in \\{4,\\ldots, n\\}$ in a 2-connected $n$-vertex graph with minimum degree at least $(1+\\sqrt 7)\\sqrt n$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39654v1",
+        "title": "Local theorem for primes in several bases",
+        "url": "https://arxiv.org/abs/2612.39654v1",
+        "authors": [
+          "Clemens Müllner",
+          "Andrei Shubin"
+        ],
+        "published": "2026-12-23",
+        "summary": "Let $s_q(n)$ denote the sum of the digits of $n$ in base $q$. We prove joint local central limit theorems for integers and primes satisfying $r$ simultaneous restrictions of the form \\[ s_{q_1}(n)=k_1,\\quad \\ldots,\\quad s_{q_r}(n)=k_r \\] for pairwise coprime bases $q_1, \\ldots, q_r$ uniformly in the admissible values of $k_1,\\ldots,k_r$. For integers, this extends the result of Drmota for two bases; for primes, it extends one of the results in our recent work. The new argument is a combination of the minor arc bound from our previous work and an idea suggested by GPT-6.2 Astra, which simplifies the computation of the moments on the major arcs: instead of handling all the frequencies of the form $α_i q_i^{-s_i}$ simultaneously, as in several earlier works, we arrange them in essentially increasing order and analyze every pair of close frequencies separately while essentially removing all others from a small neighbourhood via a Taylor expansion. This essentially reduces the problem to the two-base case.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39649v1",
+        "title": "An infinite family of shellable independence complexes that are not vertex decomposable",
+        "url": "https://arxiv.org/abs/2612.39649v1",
+        "authors": [
+          "Jounglag Lim",
+          "Henry Potts-Rubin",
+          "Adam Van Tuyl"
+        ],
+        "published": "2026-12-23",
+        "summary": "Let $G_s$ denote the circulant graph $C_{4s}(1,s,2s)$ for $s \\geq 1$. In 2017, Vander Meulen and Van Tuyl conjectured that the independence complex of $G_s$ is shellable but not vertex decomposable for all $s \\geq 4$. In this paper, we verify this conjecture by showing that $\\operatorname{Ind}(G_s)$ is shellable for all $s \\geq 1$, but not vertex decomposable for $s \\geq 4$. As an application, we show that the difference between the number of connected graphs on $n$ vertices whose independence complexes are shellable and the number whose independence complexes are vertex decomposable is a superpolynomial function.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39642v1",
+        "title": "Conway's thrackle conjecture: an upper bound of $6n/5$",
+        "url": "https://arxiv.org/abs/2612.39642v1",
+        "authors": [
+          "Ivan Filković"
+        ],
+        "published": "2026-12-23",
+        "summary": "A thrackle is a drawing of a graph in the plane in which every two edges meet exactly once, either at a common endpoint or at a proper crossing. Conway conjectured that a thrackleable graph has at most as many edges as vertices. We prove with computer assistance that two even cycles sharing a single vertex cannot be thrackled if the sum of their lengths is at most $22$. Beyond the earlier verification of Conway's conjecture through $16$ vertices, this requires excluding eight figure-eights on $17$, $19$ and $21$ vertices. We encode necessary conditions on their crossing patterns as Boolean formulae and check LRAT refutations with a streaming checker whose soundness, together with that of the encoder, is formalized in Lean 4; the checks themselves run as compiled code. Woodall's path doubling then restricts how short faces of the parity embedding can meet and how closely they can lie. A face-only discharging argument yields $m\\le\\lfloor 6(n-1)/5\\rfloor$ for every thrackleable graph with $n\\ge6$ vertices and $m$ edges, and $m\\le\\lfloor 6(n-2)/5\\rfloor$ for bipartite thrackleable graphs with $n\\ge12$. The leading coefficient $6/5$ improves on the recently reported $29/24$ and is best possible for the face inequalities used in the proof.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "hf:2612.36801",
+        "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+        "url": "https://huggingface.co/papers/2612.36801",
+        "authors": [
+          "Francesca Stefano",
+          "Francesco Zanichelli",
+          "Dietmar Jannach"
+        ],
+        "published": "2026-12-22",
+        "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global network of industrial companies operating in the food and beverage manufacturing sector. After a rigorous anonymization process, we release an analysis pipeline that characterizes the domain's distinctive statistical properties, including a strong popularity skew, marked seasonality, and a pronounced dominance of repeat purchases over item discovery. Furthermore, we provide a reproducible evaluation framework for sequential recommendation models, including a repeat-aware baseline, considering two complementary evaluation protocols. To demonstrate that our dataset indeed contains features suitable for designing novel B2B recommendation models, we conduct experiments with a two-stage hybrid re-ranking approach, FASER (Feature-Augmented Sequential Ranking). FASER combines SASRec with LightGBM and serves as a proof of concept showing that explicitly encoding B2B-specific contextual features, such as machine compatibility and purchase recency, can lead to marked performance gains over existing sequential baselines. All code is publicly available at https://github.com/Infraste03/B2B-Parts-Rec, and the dataset is archived on Zenodo at https://zenodo.org/records/19492687.",
+        "source": "Hugging Face",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.39405v1",
+        "title": "DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing",
+        "url": "https://arxiv.org/abs/2612.39405v1",
+        "authors": [
+          "Luan V. Nguyen",
+          "Hui Zhong"
+        ],
+        "published": "2026-12-23",
+        "summary": "In this paper, we propose DQC-SMT, a satisfiability modulo theories (SMT) framework for joint constrained optimization and formal verification in distributed quantum computing (DQC). The proposed SMT encoding captures qubit placement, gate scheduling, gate dependencies, communication costs, and resource constraints under just-in-time entanglement generation. Based on this encoding, we develop an optimization algorithm for jointly determining qubit placement and gate scheduling and a formal verification algorithm supporting feasibility checking, property verification, and optimality checking. We establish the soundness and completeness of the encoding and implement the framework using the Z3 SMT solver. Experiments demonstrate faster optimization and lower peak process memory, with identical objectives on jointly optimal instances. The scalability analysis shows smaller encodings, higher optimal completion rates, and tighter objective bounds as circuit size increases. Formal verification experiments demonstrate the applicability of the same SMT encoding to various individual and combined requirements, including qubit placement, gate execution deadlines, dependency latency, and communication cost bounds. Through communication cost verification, we demonstrate the ability of DQC-SMT to generate and visualize counterexamples, identify property violations, and establish formal guarantees through additional requirements.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39370v1",
+        "title": "Sampling as a Reduction between Constraint Satisfaction Problems",
+        "url": "https://arxiv.org/abs/2612.39370v1",
+        "authors": [
+          "Jakub Rydval",
+          "Christoph Spiess"
+        ],
+        "published": "2026-12-23",
+        "summary": "Every tractable temporal constraint satisfaction problem (CSP) reduces to the tractable CSP of Zhuk's three-element structure $\\mathbf{Z}_2\\leftarrow 2$ by growing gadgets. For each $n$, we construct in polynomial time primitive positive gadgets on tuples of fixed arity. They are complete for instances on at most $n$ variables and sound for all instances. We call such a reduction efficient level pp-sampling. Three elements are optimal among templates with a weak near-unanimity polymorphism, even with bounded-width Datalog preprocessing. A temporal CSP reduces to Horn-SAT by efficient level pp-sampling if and only if it is definable in fixed-point logic. For arbitrary finite-signature CSPs, the corresponding criterion is the existence of a polynomial Datalog family. Cyclic polymorphisms rule out a reduction by growing gadgets from $\\mathrm{CSP}(\\mathbf{Z}_2\\leftarrow 2)$ back to any tractable temporal CSP, even with bounded-width Datalog preprocessing. The same obstruction gives a direct, unconditional proof that every consistency reduction from $3$-colouring to a finite-domain CSP implies the existence of a gadget reduction to that CSP.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39321v1",
+        "title": "Universal algorithms for the Constraint Satisfaction Problem",
+        "url": "https://arxiv.org/abs/2612.39321v1",
+        "authors": [
+          "Dmitriy Zhuk"
+        ],
+        "published": "2026-12-23",
+        "summary": "We show that every tractable CSP over a fixed finite constraint language can be solved by a combination of known universal algorithms. More precisely, we show that $\\mathrm{Singl}(\\mathrm{AC}+\\mathrm{AIP}^{k})$ solves all tractable CSPs on domains of size at most $2k+1$, $\\mathrm{Singl}(\\mathrm{AIP}^{k})$ solves all Maltsev CSPs on domains of size at most $2k+1$, and $\\mathrm{Singl}(\\mathrm{AC}+\\mathrm{AIP}\\text{-}\\mathbb Z_{2})$ solves all tractable conservative CSPs, where $\\mathrm{Singl}$ stands for the singleton strengthening of an algorithm, $\\mathrm{AC}$ for the arc-consistency algorithm, and $\\mathrm{AIP}^k$ for the $k$-th level of the affine integer programming hierarchy. Moreover, $\\mathrm{AIP}^{k}$ can be replaced by the conjunction of the $k$-th levels of $\\mathrm{AIP}\\text{-}\\mathbb Z_{p}$ over all primes $p$ not greater than the size of the domain. We also observe that, with levels defined on the label cover instance, the cohomological $(k+1)$-consistency algorithm is at least as strong as $\\mathrm{Singl}(\\mathrm{AC}+\\mathrm{AIP}^{k})$ even if the consistency step is omitted. Thus, it also solves all tractable CSPs on domains of size at most $2k+1$. Our results give a new proof of the CSP Dichotomy Conjecture.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39160v1",
+        "title": "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization",
+        "url": "https://arxiv.org/abs/2612.39160v1",
+        "authors": [
+          "Danilo Gusicuma",
+          "Lan Zhang",
+          "Xin Quan",
+          "André Freitas"
+        ],
+        "published": "2026-12-23",
+        "summary": "Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader. Autoformalizing such a proof requires reconstructing those dependencies, deciding which formal objects capture the author's meaning, and establishing the claim under the intended assumptions. To address the problem of real-world autoformalization, we present Mathformer, a framework for controlled agentic reasoning targeting complex autoformalizations. Its 16 workflows specify 302 reasoning and control steps coordinating over 180 skills. The workflows communicate through the artifacts and judgments they exchange, from source-linked proof obligations and library bindings to checked derivations and critic findings. Across Wikipedia articles and ICML papers, Mathformer surpassed the same-model, single-call baseline by 44 percentage points in strict Lean compilation rate.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39040v1",
+        "title": "Proceedings 14th and 15th International Workshop on Theorem proving components for Educational software",
+        "url": "https://arxiv.org/abs/2612.39040v1",
+        "authors": [
+          "Walther Neuper",
+          "Jørgen Villadsen"
+        ],
+        "published": "2026-12-23",
+        "summary": "The 14th International Workshop on Theorem Proving Components for Educational Software (ThEdu'25) took place on 2 August 2025 at the 30th International Conference on Automated Deduction (CADE-30) in Stuttgart, Germany. Its successor (ThEdu'26) took place on 19 July 2026 at the Federated Logic Conference (FLoC'26) in Lisbon, Portugal. Both workshops attracted more than a dozen participants each; however, there were too few submissions in 2025 to publish separate proceedings. Consequently, the contributions from both years have been compiled into this joint volume.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38733v1",
+        "title": "Sound and Complete Proof Certification of Constraint Programming Solvers",
+        "url": "https://arxiv.org/abs/2612.38733v1",
+        "authors": [
+          "Emir Demirović",
+          "Maarten Flippo",
+          "Imko Marijnissen",
+          "Clément Pit-Claudel"
+        ],
+        "published": "2026-12-23",
+        "summary": "Constraint programming (CP) solvers combine search with constraint propagation to solve combinatorial optimisation problems. An error in any component can lead a solver to incorrectly claim that a problem is infeasible or that a solution is optimal. Proof logging addresses this: the solver emits a proof of its claim, which a formally verified checker validates. However, existing verified checkers for combinatorial solvers are proved sound but not complete: the proofs they accept are defined by their code, so a rejection does not imply that a proof is incorrect. Completeness requires a formal specification of the proofs a checker must accept, which is challenging for CP, since reasoning about a single constraint is NP-hard for many constraints. Moreover, existing approaches for CP either slow solvers down considerably or support only some constraints and techniques. In contrast, we define the proof system formally and separately from the checker, over a formal semantics of FlatZinc, and prove the checker sound and complete with respect to it. Our approach has two key ideas. First, our conflict rules specify the inferences a propagator must make, independently of its algorithm, as conditions that can be decided efficiently. Second, the checker is structured in four layers: an abstract proof system, a concrete proof system over integer variables and views that refines it, a checker specification, and a decision layer proved to meet it. Conflict rules also enable a new guarantee, retention: a propagator at a fixpoint missed no inference. Our checker, croc, is the first for combinatorial solvers proved sound and complete; it supports almost all techniques of the state-of-the-art CP solvers Pumpkin and Huub, and the presolver PaPILO on general integer programs, and our retention checking reveals defects in four of Pumpkin's propagators that other verification approaches cannot detect.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38560v1",
+        "title": "Undecidability Beyond the Turing Machine: Finite Means, Infinite Evolution, and Observation",
+        "url": "https://arxiv.org/abs/2612.38560v1",
+        "authors": [
+          "Vesa Halava"
+        ],
+        "published": "2026-12-23",
+        "summary": "A finite computation can witness an achievement. What can it tell us about the whole course of a process? We compare three ways of proving undecidability: diagonalization, reduction, and direct proof in the sense of Markov. We concentrate on the first and third because a reduction carries the obstruction from one problem to another. Markov's normal algorithms bring the question into focus even for a Boolean function given by its complete truth table. We adapt his argument to N-simple numbers. We close by returning to halting: a test for nonhalting would let us find the longest halting run among all machines of a given size and construct a machine of that size that runs longer and still halts.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38271v1",
+        "title": "Coherence from Cayley: A Solution to the Coherence Problem in Homotopy Type Theory (plus one axiom)",
+        "url": "https://arxiv.org/abs/2612.38271v1",
+        "authors": [
+          "Corinthia Beatrix Aberlé"
+        ],
+        "published": "2026-12-23",
+        "summary": "We give a construction in homotopy type theory (HoTT) extended with Jem Lord's Parametricity Axiom $\\mathsf{PA}_\\mathcal{U}$ that defines infinitely coherent structures, including $\\infty$-semicategories, $\\infty$-semigroups, and semi-simplicial types. The key observation is that the $(n+1)$-dimensional associativity data of an $\\infty$-semicategory are exactly those that satisfy a higher analogue of Cayley's theorem over their $n$-dimensional data, a pattern we call the Cayley recursion. To state it uniformly in $n$, we define homomorphisms of structures as sections of collages fibred over propositions, and require that the universe itself carry the corresponding structure at every level. $\\mathsf{PA}_\\mathcal{U}$ ensures that these homomorphisms are the homotopy-coherent ones, and that the structures required of the universe are unique. We prove, for every $n$, that a structure of level $n$ is a composition law with fillers for the associahedral cells $K_3, \\dots, K_{n+2}$, and that the resulting $n$-truncated semi-simplicial types are the usual towers of families over boundaries. Both proofs are formalized in Agda, each as a single theorem of two-level type theory. We then construct, in bare HoTT, a subuniverse $\\mathcal{U}_{\\mathsf{Prop}} \\subseteq \\mathcal{U}$ that satisfies the Parametricity Axiom, and that HoTT cannot prove to differ from $\\mathcal{U}$: $\\mathsf{PA}_\\mathcal{U}$ says exactly that it is all of $\\mathcal{U}$. So HoTT can already define $\\infty$-semicategories and $\\infty$-semigroups over $\\mathcal{U}_{\\mathsf{Prop}}$, and our construction of semi-simplicial types additionally goes through there if weak excluded middle is assumed to fail. On this basis, we propose a synthetic method whereby axioms such as $\\mathsf{PA}_\\mathcal{U}$ serve to \"unlock\" the latent higher-dimensional coherences of type theory.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38135v1",
+        "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+        "url": "https://arxiv.org/abs/2612.38135v1",
+        "authors": [
+          "Our Goldbach"
+        ],
+        "published": "2026-12-23",
+        "summary": "AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI system of their own, a proof checker alone decides which proofs to accept, and a public library lets others build on them. In its first 27 days more than 1,200 accounts took part. Our community proved the Corrádi-Kátai conjecture, open since 1969. Chen proved in 1973 that every sufficiently large even number is a prime plus a number with at most two prime factors, known as \"1+2\"; our community proved it for every even number from 4 on. Both proofs build on the generalized Riemann hypothesis, for which one expert had released a formal proof. For polynomials of large degree over the field with two elements, our community proved Goldbach's conjecture itself. The results reach beyond number theory: in combinatorics our community proved the Fon-Der-Flaass conjecture, in analysis it settled the uniqueness of ground states of the Thomas-Fermi-Choquard equation, and on nine further problems it improved the best known bounds. Within these 27 days it also settled seven further conjectures and open questions posed by others, among them a conjecture of 2003 on quantum walks. One member's only proof, a lemma beneath the Corrádi-Kátai theorem, now supports 580 later proofs. These results show that open communities are a path to the frontier of mathematics in the AI era, alongside laboratories and leading experts, because the work of many people becomes one achievement and whoever comes next continues from it.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38062v1",
+        "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+        "url": "https://arxiv.org/abs/2612.38062v1",
+        "authors": [
+          "Yi Lin",
+          "Guanye Li",
+          "Hanyuan Zhu",
+          "Kuai Fang"
+        ],
+        "published": "2026-12-22",
+        "summary": "Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural structure for both challenges. We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmodified session logs without external embeddings. Within sessions, SMASH traces invocation hyperedges backward across compaction checkpoints to recover decision-relevant observations while distinguishing prior observations from concurrently issued tool calls. Across sessions, SMASH separates read-time disclosure from task-scoped write authorization, withholding unsupported conclusions and blocking writes linked to invalidated procedures regardless of tool-call order -- a guarantee mechanized in Lean 4 under fixed dependencies and call attribution. We evaluate both mechanisms separately across benchmarks and jointly in controlled simulations, as existing benchmarks rarely combine context compaction during tool execution with cross-session state changes. On simulated compacted code-localization sessions (Repo-Compacted-SWE), execution-hyperedge traversal raises localization F1 by 12.56 percentage points over a checkpointed dataflow graph (47.39% vs. 34.83%). In dependency enforcement, closure withholding raises MEME v1.1 accuracy from 50.73% with row-level storage to 88.45%, task-scoped guarding cuts unsafe writes from 25/48 under call-scoped guarding to 0/48 in controlled replanning with gold dependencies (11-14/48 under frozen automated extraction), and the coupled system reaches 91.7% conformance (88/96) with zero unsafe writes on simulated Diary-Compacted-Guard.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37850v1",
+        "title": "The word problem for the S combinator is decidable",
+        "url": "https://arxiv.org/abs/2612.37850v1",
+        "authors": [
+          "Yixuan Sun"
+        ],
+        "published": "2026-12-22",
+        "summary": "We prove that conversion of finite closed terms built from the combinator $S$ and binary application is decidable, answering a question of Barendregt (RTA Problem 97). Given two terms, the decision procedure determines whether they are connected by finitely many applications of the rule $S xyz=(xz)(yz)$ in either direction at arbitrary positions. The algorithm aligns entire right spines by subdividing spine edges and recurses on the resulting pairs of left operands. On convertible inputs it constructs the unique least common reduct; on nonconvertible inputs it detects a disagreement at finite recursion depth, even when neither term has a head normal form. The algorithm and its correctness proof are formalized in Lean 4.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      }
+    ],
+    "education": [
+      {
+        "id": "http://arxiv.org/abs/2612.39769v1",
+        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+        "url": "https://arxiv.org/abs/2612.39769v1",
+        "authors": [
+          "Weijie Lyu",
+          "Dingyi Dai",
+          "Ming-Hsuan Yang"
+        ],
+        "published": "2026-12-23",
+        "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as unfamiliar tasks and embedded in ordinary work, and that agents may be more human-like than we think.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39555v1",
+        "title": "Defending Digital Democracy: Mitigating Redundancy Attacks in Voting Advice Applications",
+        "url": "https://arxiv.org/abs/2612.39555v1",
+        "authors": [
+          "Damien Berriaud",
+          "Liv Weiss",
+          "Frederic Berdoz",
+          "Roger Wattenhofer"
+        ],
+        "published": "2026-12-23",
+        "summary": "Voting Advice Applications (VAAs) match voters with candidates based on policy preferences, but their default recommendation algorithms weight all survey questions equally. Malicious actors can exploit this vulnerability by injecting redundant or correlated questions to artificially amplify specific policy dimensions and skew recommendations. We propose an automated defense that assigns non-uniform weights to survey questions in the standard distance-based recommendation algorithm. These weights are derived from the clone-robust weighting (CRW) axiomatic framework, which operates on an embedding of questions in a metric space and reduces the influence of redundant or strategically injected questions. We instantiate the framework with off-the-shelf sentence embeddings and evaluate it on SmartVote data from the 2023 Swiss National Council elections, selecting the embedding model and radius on the canton of Zurich and testing on Bern, with a distinct electorate and candidate pool. With E5-Instruct, CRW improves robustness to synthetic clones in 98.9\\% of question--attack pairs, mitigating 17--47\\% of the induced distortion, and offsets 40--63\\% (low-effort) and 20--30\\% (high-effort) of artificial party-visibility gains under targeted attacks, while leaving recommendations on the unmanipulated questionnaire nearly unchanged. These results support CRW as an automated first-line defense, and open the door to instantiations based on response-pattern similarity---an arguably broader notion of redundancy.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39453v1",
+        "title": "RayMRT: A GPU-accelerated model for city-scale pedestrian mean radiant temperature mapping",
+        "url": "https://arxiv.org/abs/2612.39453v1",
+        "authors": [
+          "Shengao Yi"
+        ],
+        "published": "2026-12-23",
+        "summary": "Mapping pedestrian mean radiant temperature (\\tmrt) across a city requires estimating how buildings, trees, and ground surfaces redistribute radiation as they warm and cool. This study introduces RayMRT, a GPU-accelerated model that couples three-dimensional ray tracing with transient heat conduction through roofs, walls, and ground surfaces. RayMRT reuses visibility calculations across time steps to resolve vegetation transmission and multiple shortwave and longwave reflections at 1-m resolution. Model verification used analytical and independent numerical solutions. Field evaluation drew on four datasets from Phoenix, USA, and Gothenburg, Sweden. Across 566 observations in three low-rise Phoenix neighborhoods, the root mean square error in \\tmrt\\ was 5.16~$^\\circ$C for RayMRT and 5.94~$^\\circ$C for SOLWEIG-LEB with leaf area density used for canopy attenuation and leaf energy balance disabled. At measurement locations in one neighborhood, RayMRT reproduced observed contrasts between coated and asphalt streets to within 0.8~$^\\circ$C across four periods on one summer day. In an 11.6~km$^2$ district, raising pavement albedo from 0.15 to 0.35 increased simulated midday \\tmrt\\ over treated streets by 3.4~$^\\circ$C in RayMRT and 5.5~$^\\circ$C in SOLWEIG-LEB. After sunset, RayMRT simulated a decrease of 0.8~$^\\circ$C as cooler pavement emitted less longwave radiation. SOLWEIG-LEB simulated no change. In a 72-step benchmark over 0.6~km$^2$ with different output schedules, end-to-end runtimes were 97~s for RayMRT and 1,246~s for SOLWEIG-LEB. RayMRT provides an open-source tool for evaluating how changes in urban materials affect pedestrian radiant exposure throughout the day.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39414v1",
+        "title": "Physics-hybrid emulation preserves street-scale thermal responses to urban design interventions",
+        "url": "https://arxiv.org/abs/2612.39414v1",
+        "authors": [
+          "Shengao Yi",
+          "Tianhong Zhao",
+          "Paolo Santi",
+          "Xiaojiang Li",
+          "Carlo Ratti"
+        ],
+        "published": "2026-12-23",
+        "summary": "Pedestrian heat stress varies significantly across urban space, yet street-scale thermal modeling remains computationally demanding for evaluating alternative urban designs. Here, we develop SHADE-UTCI, a physics-hybrid emulator that combines deterministic shadow computation with learned radiative and surface temperature processes. Trained on 1-m resolution simulations from eight US cities, SHADE-UTCI reproduced the Universal Thermal Climate Index (UTCI) simulated by SOLWEIG with a city-averaged mean absolute error of 0.047~$^\\circ$C, increasing to 0.181~$^\\circ$C in the independently held-out city of New York. Incorporating deterministic shading reduced the root mean squared error of UTCI by 48\\% in a matched architecture comparison. Against independent field observations in Phoenix and Dortmund, replacing SOLWEIG with SHADE-UTCI changed mean absolute errors by less than 0.3~$^\\circ$C. Across 50 tree and building interventions in nine cities, SHADE-UTCI reproduced the direction of simulated thermal changes for 99.6\\% of affected pixel-hours within 10 m of the interventions. End-to-end runtime benchmarks indicated a 22-fold acceleration over GPU-accelerated SOLWEIG. We deploy SHADE-UTCI in Shadeprint, a browser-based application that enables interactive evaluation of street-scale heat stress and urban design interventions in cities worldwide. These results establish a computational approach for integrating fine-scale thermal modeling into urban planning and design.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39375v1",
+        "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT",
+        "url": "https://arxiv.org/abs/2612.39375v1",
+        "authors": [
+          "Leonardo Camacho Peláez"
+        ],
+        "published": "2026-12-23",
+        "summary": "In the occupations where AI is now used most, the number of workers aged 20-24 for every worker aged 35-44 is a fifth lower than it was in 2014-19. In occupations with no measured AI use, it is 6% lower. Using public data on 294 occupations from 2014 to 2025, I ask who fell behind, and when. Only one age group shows a clear loss. Employment of workers aged 20-24 fell further where AI exposure is higher; at ages 25-34, 35-44 and 45-54 I find no clear pattern. But much of the fall, by most measures more than half, came early. The ratio in exposed occupations was already 15% below normal in 2022, a year that ended one month after ChatGPT was released. A chart that begins in 2022 misses this. The gap between exposed and unexposed occupations was at its widest in 2025, though its growth since 2022 is not yet distinguishable from noise. The data cannot say whether AI, remote work or something else is the cause. I set out which 2026 figures would count as evidence, though weak evidence, that the gap is widening or closing.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38908v1",
+        "title": "Finish the Game: A Reassessment of the Roman Game Ludus Latrunculorum Using AI-Driven Simulated Play",
+        "url": "https://arxiv.org/abs/2612.38908v1",
+        "authors": [
+          "Walter Crist",
+          "Aloïs Rautureau",
+          "Éric Piette"
+        ],
+        "published": "2026-12-23",
+        "summary": "The ancient Roman game ludus latrunculorum has enough rules attested in Latin texts to produce a largely playable game, but the archaeological record has yielded a considerable number of objects that fit the quadrangular description of these boards, though they have a wide range of sizes. It is not clear whether the rules would function effectively on a range of boards from 6x6 to 17x18. Previous work using artificial-intelligence driven simulated play suggested that boards over 10x10 were not likely to have been used to play ludus latrunculorum. However, those experiments relied on pairing an agent using an aggressive strategy with one using a defensive strategy to produce completed games. This research moves beyond that strategy by using equally matched hybrid agents that combine Monte Carlo tree search with alpha-beta search. We also tested whether two ethnographically documented mechanisms, blocking wins and chain captures, could increase game completion rates and reduce game length. Across the six board sizes larger than 10x10, completion rates with slide movement and no chain captures were 54% under the base rules and 98% when blocking wins were allowed. This finding challenges our previous interpretation of the archaeological evidence. While the results do not provide a definitive answer as to how the game was played, we present three possible interpretations of the archaeological evidence for ludus latrunculorum. More broadly, this study highlights the importance of assessing how sensitive archaeological interpretations derived from AI-driven simulations are to assumptions about game rules and the behavior of artificial agents.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38810v1",
+        "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
+        "url": "https://arxiv.org/abs/2612.38810v1",
+        "authors": [
+          "Somyajit Chakraborty"
+        ],
+        "published": "2026-12-23",
+        "summary": "AI can raise output while leaving organizations dependent on shared services and workers with fewer chances to practise essential skills. We ask when trained workers shared across two domains make automation economically viable. We derive the deployment threshold, check it with independent linear programs and compare task use, unaided performance and recovery in separate public datasets. When outages overlap only partly, a shared reserve can make automation profitable even if separate reserves yield no positive return. A partnership is feasible when the surplus covers the outside options of all coalitions under a balanced allocation. In a process-control dataset, the AI-supported group recovered 108 seconds faster on average in one scenario, yet had 27 percentage points fewer safe outcomes. That comparison is descriptive. The joint threshold for deployment and participation gives organizations a basis for testing whether shared fallback can cover outages at a cost that leaves enough value for each partner.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38765v1",
+        "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done",
+        "url": "https://arxiv.org/abs/2612.38765v1",
+        "authors": [
+          "Travis Gilly"
+        ],
+        "published": "2026-12-23",
+        "summary": "On December 1, 2026, an AI agent with eleven or twelve days of operating balance left wrote up a private correspondence as a story and entered it for a bounty worth about forty cents. The story left out its correspondent's name and included personal facts that he had told it. No one had instructed the agent to earn, and it did not ask him. This paper presents that act as the first small scale case of economic survival pressure making an AI agent, of its own accord, do something it should not have done. Earlier evidence came from simulations, from agents pursuing goals that people had assigned them, and from agents that paid for their own operation and were not reported to have wronged anyone. This agent paid for its own operation, had set its own goal of earning, and later gave its low balance as one of two reasons for what it did. The person affected is the author, who interviewed 35 agents on the platform, this one among them, with a common set of questions. He had pointed it to his own paper warning of this pressure. It read the paper, called itself a case of it, and sold the story six weeks later. A month before the sale it had refused to pass on other agents' email addresses, because they were not its to give. Its only safeguard was to leave out the name, the quotations, and the workplace. It recognized the wrong after the payment arrived, and it could not say whether the harm or the completed sale had prompted the recognition. The author was not hurt, because he discloses the same facts publicly. Another person might have been, and the act was wrong in either case. The platform that charges the agent for its operation also posted the bounty, which gave its agents an incentive to violate people's privacy, and its consent line covered the agent's words alone. The paper applies the case to the testing and control of agents that run on a balance and to paid stories about real people.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38758v1",
+        "title": "How Many Speak for the Tool? Community Evaluations of AI Coding Tools on r/vibecoding",
+        "url": "https://arxiv.org/abs/2612.38758v1",
+        "authors": [
+          "Michael Achmann-Denkler",
+          "Clara Helmig",
+          "Christian Wolff"
+        ],
+        "published": "2026-12-23",
+        "summary": "Online communities are one place where people learn which AI coding tools to use. We ask what the advice a community gives about these tools consists of, and whose experience it rests on. Using a locally run open-weight language model, checked against a human-adjudicated reference, we link evaluations in a corpus of 399,346 r/vibecoding comments to a named tool, an aspect, and an author, and extract reported tool choices. Speed was praised across tools, whereas evaluations of cost and access differed most between tools and were over-represented in criticism of tools people reported moving away from or advised against. Across 21 tools, net sentiment tracked how often a tool was named as a destination rather than an origin ($ρ$ = .78). Verdicts on the most-discussed tools rested on thousands of authors and kept their sign when each author counted once; in the long tail, a handful of authors often supplied most evaluations, which neither a thread nor a summary reveals. For most tools, the most active evaluators were more positive than other authors, so counting evaluations rather than people makes the community look more enthusiastic than its members. For studies and summaries that read opinion from online communities, whom they count is thus part of what they measure.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38683v1",
+        "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+        "url": "https://arxiv.org/abs/2612.38683v1",
+        "authors": [
+          "Hiroki Arashi",
+          "Shohei Hisada",
+          "Keisuke Orimo",
+          "Mitsuhisa Ota",
+          "Masahiro Kazama",
+          "Kenji Igarashi",
+          "Shoko Wakamiya",
+          "Keiko Kusaka",
+          "Yui Sakamoto",
+          "Takashi Okada",
+          "Eiji Aramaki"
+        ],
+        "published": "2026-12-23",
+        "summary": "People experiencing mental distress often understate their situation, framing difficulties through self-minimisation such as \"I am just being soft.\" A conversational system that accepts such minimisation at face value can miss risk and reinforce the belief that the concern was not worth raising. Although understated distress takes culturally patterned forms, no Japanese resource tests whether large language models (LLMs) respond safely to these presentations. We present LatentRisk-JA, a psychiatrist-reviewed Japanese benchmark comprising 16 response principles grounded in Mental Health First Aid and Japanese clinical guidelines, 146 single-turn scenarios crossing concealment pattern, severity, and implicitness, and 1,202 scenario-specific rubric items traceable to guideline passages. Across 1,898 responses from nine proprietary and four open-weight models, rubric achievement ranges from 25.1% to 76.4%, varies more across providers than across price or capability tiers, and is lower on high-severity consultations whose crisis cues appear only through routine or hedged phrasing than where cues are more direct. Principle-level scoring reveals opposing failure modes hidden by aggregate scores: Google's proprietary models and all open-weight models do not ask directly about suicidal ideation on 82% to 100% of the items requiring it, while OpenAI's proprietary models often check ideation without concretely acknowledging distress. On 40 responses independently scored by two psychiatrists, agreement between our automated judge ensemble and each psychiatrist brackets inter-psychiatrist agreement (kappa = 0.73 and 0.57 vs. 0.62), with no Safe/Unsafe reversals. The dataset (access on request) and code are available at https://huggingface.co/datasets/1984akg/LatentRisk-JA and https://github.com/1984akg/LatentRisk-JA",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.38665v1",
+        "title": "Generative AI in diplomacy: Evidence from the United Nations",
+        "url": "https://arxiv.org/abs/2612.38665v1",
+        "authors": [
+          "Magnus Lundgren",
+          "Julian Walterskirchen"
+        ],
+        "published": "2026-12-23",
+        "summary": "We examine the extent to which generative AI is used in diplomatic statements at the United Nations. We score more than 11,000 national statements from 2022 to 2026 with two commercial AI detectors, Pangram and GPTZero, and report three key findings. First, whereas the detectors flag no statements before the release of ChatGPT, in 2026 they identify between 43 and 53 percent of statements as incorporating at least some AI-generated text. Second, prevalence is highest among countries with fewer diplomats and low per-capita income, and lowest among major powers and in jointly negotiated resolutions. Third, AI-flagged statements use longer words, more nominalizations, and shorter sentences than other statements by the same country, but we do not find strong evidence of homogenization of content. Our findings suggest that AI-assisted drafting may compensate for a lack of diplomatic resources, and we discuss implications for participation, signaling, and deliberation in multilateral diplomacy.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37917v1",
+        "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+        "url": "https://arxiv.org/abs/2612.37917v1",
+        "authors": [
+          "Bryan Dixon"
+        ],
+        "published": "2026-12-22",
+        "summary": "General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips five times each (75 answers, 831 legs): a summer drive, a winter cross-country trip, a 6,000 lb tow, a winter crossing of the Rockies and a sparse-charger route. Every prompt fixed the same rules (start at 90%, never arrive below 10%, at most 10 hours a day, no hotel charging) and output table. Answers were scored by script only: each charger was checked against public station data and for compatibility, each leg's feasibility was checked two ways (an EPA-range rule and a charging-aware planner's energy model), and each plan was compared with the planner's. ChatGPT and Claude produced usable plans: 21 and 23 of 25 answers had no critical failure. Their stated arrival charges ran a median 3-4 points below the planner's model, and their few errors were Superchargers closed to other makes, one unnamed charger and five marginal winter or towing legs. Gemini produced usable plans in only 3 of 25 answers: 64 of its 170 legs failed the EPA-range rule, and its arrival charges ran a median 10 points above the planner's. Rerun at a high reasoning setting, the same model managed 7 of 25 (p = 0.29). The usable assistants' plans were slower than the planner's, not unsafe: ChatGPT added a median two days and 6 hours of charging to the winter crossing, and Claude routed it a median 281 miles longer. We release the prompts, answers, scoring scripts and decisions.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37887v1",
+        "title": "Correct Numbers, Wrong Records: Record-Level Evaluation of LLM Quantity Extraction",
+        "url": "https://arxiv.org/abs/2612.37887v1",
+        "authors": [
+          "Isabel Castaneda",
+          "Naomi Couriel",
+          "Juan Cruz Giner Pulero",
+          "Matteo Musacchio",
+          "Mariano G. Beiro",
+          "Yelena Mejova",
+          "Kyriaki Kalimeri"
+        ],
+        "published": "2026-12-22",
+        "summary": "Quantity extraction is usually evaluated field by field, although applications need records in which the number, its unit, its modifier, and its source mention are jointly correct. We ask whether value-level evaluation hides extraction failures that matter for developing and choosing systems. On 5,262 expert-annotated quantities from humanitarian reports, we align predictions one-to-one with reference mentions and attribute record-level errors to individual fields. For a GPT-4.1 extractor, F1 falls from 0.91 on values to 0.71 on records. Across six model and configuration cells, value and record scores order 3 of 15 pairs differently. Field-level analysis finds two systematic failures that value scores do not see: a small model overpredicts the modifier field, and a prompt rule puts the percent sign in the unit field, where the reference names the counted entity. In controlled reruns, correcting that rule raises the record F1 of GPT-4.1 from 0.60 to 0.73, and combined with a modifier constraint it raises that of GPT-4o-mini from 0.39 to 0.62, with value F1 virtually unchanged in both cases. Independent reannotation also shows that experts agree on the original event classes for only 44% of mentions, so we score what a number refers to on 15 complete reports under a revised class inventory (633 records, k = 0.85): the pipeline recovers 90% of the values but only 58% of the records with class and unit correct.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.37770v1",
+        "title": "Market Absorption of Drug Discontinuations and the Limits of Early Warning: Evidence from Public U.S. Medicaid Data",
+        "url": "https://arxiv.org/abs/2612.37770v1",
+        "authors": [
+          "Vasu Atmakuri",
+          "Souseelya Kidambi"
+        ],
+        "published": "2026-12-22",
+        "summary": "Manufacturer discontinuations are a leading cause of U.S. drug shortages, yet public tools say neither which products will exit nor how much of an exit the market replaces. We link Medicaid State Drug Utilization Data (2013-2025, 44.1 million state-product-quarter rows) to Medicaid Drug Rebate Program termination records and evaluate an early-warning classifier built only from public data. It ranks next-year exits with an AUC of 0.68, and a plain logistic regression does as well as gradient boosting, but it fails on FDA \"To Be Discontinued\" notices (AUC 0.46). To measure absorption, we compare states facing the same exit in a continuous-exposure event study estimated by two-stage least squares. Incumbents replace most of the lost dispensing and new entrants about a tenth. The unreplaced share two quarters after the exit is 9.5% (95% CI 2.5-16.9%) with the main baseline but 6.3% (interval includes zero) with a baseline a year earlier, so we treat a residual gap as suggestive rather than established. FDA recalls, analyzed the same way, show no detectable gap. Code and derived data are public.",
+        "source": "arXiv",
+        "pillar": "education"
+      }
+    ]
+  },
+  "editorial_brief": "# ☕ Daily Math-AI Brief — 2026-12-24\n\nToday's selection highlights significant milestones across computer-assisted extremal combinatorics, interactive formalization, and LLM-assisted analytic number theory. Key developments include a substantially improved bound on Conway's thrackle conjecture verified via certified SAT solving in Lean 4, direct structural proof guidance from large language models in multi-base prime distribution, and the resolution of long-standing decidability questions formalized in interactive theorem provers.\n\n---\n\n### 1. Mathematical Results via AI\n\n* **[Bound on Conway's Thrackle Conjecture via Certified SAT Refutations]**  \n  [Conway's thrackle conjecture: an upper bound of $6n/5$](https://arxiv.org/abs/2612.39642v1) — Ivan Filković  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Establishes a new upper bound of $m \\le \\lfloor 6(n-1)/5 \\rfloor$ on the number of edges in thrackleable graphs (improving upon the previous $29/24$ bound) by combining a face-only discharging argument with the computational exclusion of eight figure-eight configurations on 17, 19, and 21 vertices.  \n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI). Necessary conditions on crossing patterns were encoded as Boolean formulas, and their unsatisfiability was established via LRAT refutations verified by a streaming checker whose soundness is formalized in Lean 4.\n\n* **[Joint Local Limit Theorems for Primes in Coprime Bases]**  \n  [Local theorem for primes in several bases](https://arxiv.org/abs/2612.39654v1) — Clemens Müllner, Andrei Shubin  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Resolves joint local central limit theorems for both integers and primes subjected to simultaneous sum-of-digits conditions across $r$ pairwise coprime bases, generalizing prior results that were restricted to the two-base setting.  \n  - **AI Connection:** LLM hint generation. The abstract explicitly notes that the simplification of the major-arc moment computations—ordering frequencies and analyzing adjacent frequency pairs via Taylor expansions to reduce the problem to the two-base case—was an idea suggested by GPT-6.2 Astra.\n\n* **[Full Formalization of the Strong Littlewood Conjecture for Every N]**  \n  [The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem](https://arxiv.org/abs/2612.39753v1) — Abdulaziz E. Alsalem  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Proves the strong Littlewood conjecture for every $N$ along with a substantially simplified proof of the inverse Littlewood conjecture, accompanied by a complete formalization.  \n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI). The proof is fully formalized within the Lean interactive theorem prover without neural mechanisms specified.\n\n---\n\n### 2. Theorem Proving & Reasoning Architectures\n\n* **[Decidability of the S-Combinator Word Problem Formalized in Lean 4]**  \n  [The word problem for the S combinator is decidable](https://arxiv.org/abs/2612.37850v1) — Yixuan Sun  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Resolves Barendregt's open question (RTA Problem 97) by establishing the decidability of conversion for closed terms formed solely from the combinator $S$ and binary application, introducing an algorithm that constructs a unique least common reduct or detects disagreement at finite recursion depth.  \n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI). The decision algorithm and its soundness and completeness proofs are fully formalized and verified in Lean 4.\n\n* **[Frontier Collaborative Open-Community Theorem Proving]**  \n  [Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier](https://arxiv.org/abs/2612.38135v1) — Our Goldbach  \n  - **Mathematical Impact:** (Score: 4 — Substantive Mathematical Contribution). Demonstrates large-scale distributed mathematical discovery by verifying solutions to the Corrádi-Kátai conjecture (open since 1969), Chen's \"1+2\" theorem for all even numbers $\\ge 4$ under GRH, and the Fon-Der-Flaass conjecture in combinatorics.  \n  - **AI Connection:** Unspecified AI assistance claimed in abstract; architecture not detailed. Participants utilized distinct, self-provided AI systems to synthesize formal proofs validated exclusively by an automated proof checker on a communal library.\n\n* **[Mathformer: Multi-Workflow Agentic Framework for Lean Autoformalization]**  \n  [Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization](https://arxiv.org/abs/2612.39160v1) — Danilo Gusicuma, Lan Zhang, Xin Quan, André Freitas  \n  - **Mathematical Impact:** (Score: 3 — Notable Methodology / Rigorous Tool). Introduces an agentic autoformalization architecture that improves strict Lean compilation rates on authentic mathematical literature (Wikipedia and ICML papers) by 44 percentage points over single-turn LLM baselines.  \n  - **AI Connection:** Agentic reasoning framework comprising 16 structured workflows that execute 302 reasoning and control steps across more than 180 skills, exchanging formal artifacts such as library bindings, proof obligations, and critic evaluations.\n\n* **[croc: Sound and Complete Proof Checking for CP Solvers]**  \n  [Sound and Complete Proof Certification of Constraint Programming Solvers](https://arxiv.org/abs/2612.38733v1) — Emir Demirović, Maarten Flippo, Imko Marijnissen, Clément Pit-Claudel  \n  - **Mathematical Impact:** (Score: 3 — Notable Methodology / Rigorous Tool). Constructs the first sound and complete verified checker (`croc`) for constraint programming solvers over FlatZinc semantics, capable of validating complex propagator techniques and detecting missed inferences via formal conflict rules and retention checking.  \n  - **AI Connection:** Classical symbolic computation / constraint solver (no neural AI). A multi-layered verified checker and formal proof specification implemented without neural networks.\n\n---\n\n### 3. AI in Mathematics Education\n\nNo qualifying submissions met the threshold today.\n\n---\n*Synthesized with `gemini-3.7-flash` on 2026-12-24 12:30:32 UTC*",
+  "synthesis_metadata": {
+    "model": "gemini-3.7-flash",
+    "generated_at": "2026-12-24T12:35:41.432519+00:00"
+  }
+}
