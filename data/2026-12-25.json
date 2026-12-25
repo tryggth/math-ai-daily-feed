@@ -1,0 +1,557 @@
+{
+  "updated_at": "2026-12-25T12:30:30Z",
+  "pillars": {
+    "results": [
+      {
+        "id": "http://arxiv.org/abs/2612.41445v1",
+        "title": "Theory and applications of Hardy-space resultants",
+        "url": "https://arxiv.org/abs/2612.41445v1",
+        "authors": [
+          "Henning Wunderlich"
+        ],
+        "published": "2026-12-24",
+        "summary": "We extend the polynomial resultant to pairs of functions in the Hardy space of the disk. We show how to read the locations and multiplicities of common zeros from finite matrices of Taylor coefficients and determine which classical laws carry over. We apply the theory in six fields, from stability theory to control, and characterize the singular values attainable in a rational control problem. We also give a spectral criterion for the Riemann hypothesis and identify weaker arithmetic estimates that suffice in Alpöge's argument.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41430v1",
+        "title": "A counterexample to Tuza's saturation conjecture",
+        "url": "https://arxiv.org/abs/2612.41430v1",
+        "authors": [
+          "Mei Lu",
+          "Yilin Pan",
+          "Haixiang Zhang"
+        ],
+        "published": "2026-12-24",
+        "summary": "Let $\\text{sat}(n,H)$ be the minimum number of edges in a maximal $H$-free graph on $n$ vertices. Tuza's conjecture asserts that $\\text{sat}(n,H)/n$ converges as $n\\to\\infty$ for every $H$ with an edge. We construct a $3$-connected graph $H$ on $111$ vertices for which $\\text{sat}(n,H)/n$ does not converge, disproving the conjecture.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41396v1",
+        "title": "New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces",
+        "url": "https://arxiv.org/abs/2612.41396v1",
+        "authors": [
+          "Alessandro Giannoni"
+        ],
+        "published": "2026-12-24",
+        "summary": "We study $\\mathbb{F}_q$-subspaces of $\\mathbb{F}_{q^n}^r$ parametrized by sums of iterates of a semilinear map $P$ with coefficients in $\\mathbb{F}_{q^n}$. For $r=2$, $n=2t$ and $t\\ge3$ we characterize when $\\{uz+Pz\\}$ is maximum scattered. For $t=3$ we recover known scattered trinomials and construct further inequivalent examples for every $q>2$. For $q>2$ and odd $t\\ge5$ we construct scattered pentanomials whose graphs are not semilinearly equivalent to the graph of any polynomial with at most four terms. For $q>2$ and even $t\\ge4$ we construct scattered quadrinomials whose graphs are semilinearly inequivalent to those of all monomials and binomials. If $q$ is odd or $t\\equiv2\\pmod4$, we also prove inequivalence to the quadrinomials of Giannoni, Grimaldi, Longobardi and Timpanella. For every $h\\ge2$ we give explicit maximum $h$-scattered subspaces of $V(r,q^n)$ and the corresponding MRD codes whenever $n>h+1$, $(h+1)\\mid rn$ and $r$ is sufficiently large. For $n=(h+1)t$ we prove semilinear inequivalence to the construction of Bartoli, Giannoni and Marino whenever $(h+1)\\mid r$. If $\\gcd(h+1,t)=1$ and $t\\ge h+2$, our subspaces for $n=(h+1)t$ are indecomposable and hence inequivalent to any nontrivial direct sum.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41393v1",
+        "title": "Twisted endoscopy for triality and adjoint lifting from $\\mathrm{GL}_3$",
+        "url": "https://arxiv.org/abs/2612.41393v1",
+        "authors": [
+          "Yugo Takanashi"
+        ],
+        "published": "2026-12-24",
+        "summary": "We study endoscopic transfer from $\\mathrm{SL}_3$ to the twisted space $\\mathrm{PGSO}_8 \\rtimes θ$, where $θ$ is a triality automorphism. We prove that Gan's weak adjoint lift from $\\mathrm{GL}_3$ to $\\mathrm{GL}_8$ satisfies local-global compatibility at every place. We also prove that two unitary cuspidal representations of $\\mathrm{GL}_3$ have the same weak adjoint lift if and only if one is a Hecke twist of the other or of its contragredient.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41383v1",
+        "title": "Twisted endoscopy and triality",
+        "url": "https://arxiv.org/abs/2612.41383v1",
+        "authors": [
+          "Wee Teck Gan",
+          "Sug Woo Shin",
+          "Yugo Takanashi"
+        ],
+        "published": "2026-12-24",
+        "summary": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes θ$, where $θ$ is a triality automorphism, to inner forms of $\\mathrm{PGSO}_8$. In particular, we obtain the weak transfer of discrete automorphic representations of $\\mathrm{G}_2$ to $\\mathrm{GL}_8$ and the weak adjoint lift of cuspidal automorphic representations of $\\mathrm{GL}_3$ to $\\mathrm{GL}_8$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41381v1",
+        "title": "A Linear Upper Bound in Paz's Length Conjecture",
+        "url": "https://arxiv.org/abs/2612.41381v1",
+        "authors": [
+          "Igor Vorotnikov",
+          "Nikita Glebskii",
+          "Alina Shipova",
+          "Igor Afanasev"
+        ],
+        "published": "2026-12-24",
+        "summary": "Let $S$ generate the full matrix algebra $M_n(F)$ over an arbitrary field. Its length $\\ell(S)$ is the least $k$ such that products of at most $k$ elements of $S$, including the empty product, span $M_n(F)$. We prove that $\\ell(S)\\le (3/\\sqrt{2})n-2$. We also prove the sharp bound $\\ell(S)\\le 2n-2$ for $n\\le 33$ and for odd $n\\le 43$. The linear coefficient comes from comparing two estimates for the growth of the word spaces. A repeated minimum for right multiplication induces a cyclic action of the generators on a quotient. Counting extensions of normal words in its simple factors gives a lower bound for growth over an entire interval. Two constructions of generating pairs then convert the asymptotic bound into finite estimates involving the maximal degree of a minimal polynomial in the first word space. The three upper bounds have been verified in Lean 4.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41364v1",
+        "title": "The stability threshold for colouring reconfiguration",
+        "url": "https://arxiv.org/abs/2612.41364v1",
+        "authors": [
+          "Wouter Cames van Batenburg"
+        ],
+        "published": "2026-12-24",
+        "summary": "The stability threshold of a graph $G$ is the least integer $k(G)$ such that the reconfiguration graph of proper $k$-colourings of $G$ has the same diameter for all $k\\ge k(G)$. For every $Δ\\ge 3$, we show that the largest stability threshold among graphs with maximum degree $Δ$ is precisely $2Δ-1$. This is asymptotically twice the threshold for rapid mixing of Glauber dynamics on proper $k$-colourings.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41354v1",
+        "title": "Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions",
+        "url": "https://arxiv.org/abs/2612.41354v1",
+        "authors": [
+          "Keiju Sono"
+        ],
+        "published": "2026-12-24",
+        "summary": "We study the quasi-Riemann hypothesis (QRH), a zero-free half-plane $\\operatorname{Re}s>Θ$ with some $Θ<1$, for automorphic $L$-functions $L(s,π)$ of degree $\\ge2$. Our main result is a matrix-valued criterion for QRH based on Rankin--Selberg theory. For pairwise non-isomorphic cuspidal $π_1,\\dots,π_m$, the coefficients of the $L(s,π_i\\times\\tildeπ_j)$ at each unramified prime power form a positive semi-definite matrix of rank one, without the Ramanujan conjecture. Using Landau's theorem, we show that, under a hypothesis at the ramified and archimedean places, QRH for all $L(s,π_i\\times\\tildeπ_j)$ is equivalent to a lower bound, with the exact main term and a power-saving error, for the smallest eigenvalue of smoothed sums of these matrices over prime powers; real zeros are excluded by a lower bound alone. Conversely, QRH gives a form of effective strong multiplicity one. Taking $π_1=1$ and $π_2=π$, the family contains $L(s,π)$. If $π$ satisfies the Ramanujan bound and QRH holds for $ζ(s)$, a scalar criterion suffices. We then discuss how the cubic-theta method, recently used for Dirichlet $L$-functions, might give such bounds in degree two. For Hecke characters of $\\mathbb{Q}(\\sqrt{-3})$ of infinity type $\\pm1$ this has been claimed by Rubinstein and Restrepo Borrero, and we explain why the method is expected to extend to every infinity type. For a general cuspidal representation $π$ of $\\mathrm{GL}_2$ we identify two obstacles: a mean-square estimate for cubic Gauss sums twisted by Hecke eigenvalues, and a zero-density estimate for the twists of $π$, after base change to $\\mathbb{Q}(\\sqrt{-3})$, by Hecke characters. We do not prove QRH for any automorphic $L$-function of degree $\\ge2$.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41326v1",
+        "title": "Sunflowers and Friends: New Bounds via Quasi-Additivity",
+        "url": "https://arxiv.org/abs/2612.41326v1",
+        "authors": [
+          "Simone Costa",
+          "Stefano Della Fiore"
+        ],
+        "published": "2026-12-24",
+        "summary": "Let $s_k(n)$ be the maximum cardinality of a family of subsets of an $n$-element set containing no sunflower with $k$ distinct members. In this paper we prove that, for every $k\\ge3$, \\[ s_k(n)\\le 1+\\frac{(1+ρ_k)^n-1}{γ_k},\\qquad ρ_k=\\left(1-\\frac2k\\left(1-\\frac2k\\right)^{(k-2)/2}\\right)^{1/k}, \\] where $γ_k>0$ depends only on $k$ and $γ_3=ρ_3=0.850449\\ldots\\,$. The bound follows from a weighted inequality in which a maximal member $A$ of the family contributes $x^{|A|}$ and any other member contributes $γ_k x^{|A|}$. For antichains we give a proof based on polynomial separators. The same method gives an exponential upper bound for families without weak $Δ$-systems of any fixed size $k\\ge3$, with bases less than $1.760550$ for $k=3$ and $1.879130$ for $k=4$. For arbitrary families we use a quasi-additivity inequality for Strassen's upper support functional. We also obtain bounds on the size of ternary codes with prescribed separation properties. In particular, we prove that a sequence in $\\mathbb F_3^n$ of length greater than ${(2/ρ_3)}(2+ρ_3)^n$ contains three terms on distinct indices satisfying $xy+yz+zx=0$ coordinatewise.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41322v1",
+        "title": "Power-integral matrices over number fields II: divisibility of fundamental Lucas sequences, the characterization of matricial-dimension two semigroups, and a negative answer to the field-independence problem",
+        "url": "https://arxiv.org/abs/2612.41322v1",
+        "authors": [
+          "Theo Chinn",
+          "Stephan Ramon Garcia",
+          "Deniz Tanaci",
+          "Chengyi Zhu"
+        ],
+        "published": "2026-12-24",
+        "summary": "We prove that an additive subsemigroup of the nonnegative integers containing zero has matricial dimension two over some number field if and only if it does over every number field. A new divisibility theorem for Lucas sequences yields a complete characterization of such semigroups and an efficient recognition algorithm. In particular, numerical semigroups of matricial dimension at most two are precisely the saturated numerical semigroups. For every number field other than the rationals, we exhibit a numerical semigroup of matricial dimension three over that field and four over the rationals; the dimension three is the least possible. Finally, we establish equality of the matricial dimensions over a number field and over the rationals whenever a minimal-size representing matrix over that field has at most one nonzero entry in each row or in each column.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41321v1",
+        "title": "On graphs with maximum total $k$-clique isolation number",
+        "url": "https://arxiv.org/abs/2612.41321v1",
+        "authors": [
+          "Wei Xiao",
+          "Gang Zhang"
+        ],
+        "published": "2026-12-24",
+        "summary": "Let \\(k\\geq 1\\) be an integer. A set \\(D\\subseteq V(G)\\) is a total \\(k\\)-clique isolating set of a graph \\(G\\) if \\(G[D]\\) has no isolated vertices and \\(G-N_G[D]\\) contains no \\(k\\)-clique, where \\(N_G[D]\\) denotes the closed neighborhood of \\(D\\) in $G$. The total \\(k\\)-clique isolation number of $G$, denoted by \\(ι_t(G,k)\\), is the minimum cardinality of a total \\(k\\)-clique isolating set of $G$. If \\(G\\) has no isolated vertices, then \\(ι_t(G,1)\\) coincides with its total domination number. Recently, Boyer, Goddard and Henning proved that if $G \\ncong C_7$ is a connected graph of order $n \\geq 4$, then $ι_t(G,2) \\leq \\frac{n}{2}$, and Chen, Chen and Cui subsequently characterized the graphs that achieve this bound. For $k \\geq 3$, Cao, An and Wu established that every connected graph $G$ of order $n \\geq k+2$ satisfies $ι_t(G,k)\\leq \\frac{2n}{k+2}$. In this paper, we provide a complete characterization of the graphs attaining equality.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41305v1",
+        "title": "A quadratic bound for Stanley--Wilf limits and weighted enumeration of pattern-avoiding matrices",
+        "url": "https://arxiv.org/abs/2612.41305v1",
+        "authors": [
+          "Reza Rastegar"
+        ],
+        "published": "2026-12-24",
+        "summary": "By conditioning a planar Poisson process on pattern avoidance, we prove that the Stanley--Wilf limit $L(π)$ and the Füredi--Hajnal limit $c_π$ satisfy $L(π)<2.456c_π^2$ for every permutation pattern $π$ of length at least two, improving the previous quadratic bounds. To study the relation between these limits, we count square binary matrices avoiding $π$, assigning a factor of $w>0$ to each one. The limiting normalized logarithm of the total weight, which we call the pressure, is asymptotic to $2\\sqrt{L(π)w}$ as $w\\downarrow0$ and to $c_π\\log w$ as $w\\to\\infty$. For patterns with an internal singleton summand in a direct- or skew-sum decomposition, an additive identity for the pressure yields the classical identities for both limits. The pressure also determines, by convex duality, the exponential growth rates of the counts of matrices within a prescribed linear shortfall of the asymptotic extremal bound.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41287v1",
+        "title": "Explicit cycle representatives of affine permutations over finite fields and applications to cascaded feedback shift registers",
+        "url": "https://arxiv.org/abs/2612.41287v1",
+        "authors": [
+          "Qiang Wang"
+        ],
+        "published": "2026-12-24",
+        "summary": "We construct explicit cycle representatives, together with their corresponding cycle lengths, for arbitrary affine permutations of finite-dimensional vector spaces over finite fields. This answers Problem 6.1 of Bors, Maghsoudi and Wang on cascaded feedback shift registers. Starting from the established primary-block reduction for affine cycle types, we exploit the multiplicative structure of truncated polynomial rings. For linear primary blocks, a suitable ring parameter separates the action into multiplication on the coefficient field and on the principal unit group. For fixed-point-free affine blocks, increasing the truncation exponent by one converts the affine action into multiplication on a principal unit group. An explicit decomposition of principal units into cyclic factors provides representatives in both cases. We combine the local lists through a representative-level refinement of the Wei--Xu product and apply the resulting formulas to cascaded feedback shift registers with a linear second register. In particular, for de Bruijn cascades, our construction supplements known cycle-type formulas with explicit cycle representatives.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41282v1",
+        "title": "A Caro--Wei bound for $k$-independence",
+        "url": "https://arxiv.org/abs/2612.41282v1",
+        "authors": [
+          "Yair Caro",
+          "Raphael Yuster"
+        ],
+        "published": "2026-12-24",
+        "summary": "Let $α_k(G)$ denote the maximum cardinality of a vertex subset of a graph $G$ inducing a subgraph of maximum degree at most $k$. We prove the Caro--Wei type bound \\[α_k(G)\\geq \\sum_{v\\in V(G)}\\frac{k+1}{\\operatorname{deg}(v)+k+1},\\] settling a conjecture of Bojilov, Caro, Hansberg and Nenov.",
+        "source": "arXiv",
+        "pillar": "results"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41269v1",
+        "title": "Breaking the Gaussian barrier for subset sums",
+        "url": "https://arxiv.org/abs/2612.41269v1",
+        "authors": [
+          "Suman Chakraborty"
+        ],
+        "published": "2026-12-24",
+        "summary": "Suppose that the sums of $n$ integers, taken $\\lfloor n/2\\rfloor$ at a time, are all distinct. How many consecutive integers are needed to contain them? We need at least $\\binom{n}{\\lfloor n/2\\rfloor}$, one for each sum. The same number arises in a classical question of Erdős. If $n$ positive integers have distinct subset sums, how small can the largest of them be? Here a Gaussian approximation gives the bound asymptotically. For all sufficiently large $n$, we improve both lower bounds by a fixed positive proportion. These results follow from a single theorem on the overlap of unit intervals centered at subset sums. The same method gives an explicit improvement in the leading constant for the three-term Erdős-Sárközy problem.",
+        "source": "arXiv",
+        "pillar": "results"
+      }
+    ],
+    "architecture": [
+      {
+        "id": "http://arxiv.org/abs/2612.41408v1",
+        "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+        "url": "https://arxiv.org/abs/2612.41408v1",
+        "authors": [
+          "Hazel Mak"
+        ],
+        "published": "2026-12-24",
+        "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\\le a(\\mathrm{Aut}\\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\\mathrm{Aut}\\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41401v1",
+        "title": "Undecidability of word equations with length constraints via a ternary Euclidean algorithm",
+        "url": "https://arxiv.org/abs/2612.41401v1",
+        "authors": [
+          "Alessio Mansutti",
+          "Mikhail Starchak"
+        ],
+        "published": "2026-12-24",
+        "summary": "Li and Gambhir recently announced that satisfiability of word equations with length constraints is undecidable. We give an alternative proof that aims to be more intuitive and not reliant on computer calculations. It has three steps: (a) We consider a \"Euclidean algorithm\" Euc3 that, given a triple $\\mathbf{v}$ of positive integers, repeatedly subtracts the smallest entry from the other two until an entry becomes zero (ties are broken by choosing the leftmost minimum). We define $P_{\\mathrm{Euc3}}(\\mathbf{v},h)$ as the predicate that holds exactly when Euc3 returns $(h,0,0)$ on input $\\mathbf{v}$. (b) Following Castelli, Mignosi and Restivo, we show that $P_{\\mathrm{Euc3}}$ is the length abstraction of a word equation with length constraints, over an alphabet of at least two symbols. (c) We show that existential Presburger arithmetic ($\\exists$PA) extended by $P_{\\mathrm{Euc3}}$ defines multiplication. We first prove a general result on undecidability of $\\exists$PA expanded with the ordinary divisibility predicate and a sparse divisibility predicate, which restricts the quotient to an infinite sparse set $Λ$. Taking $Λ$ to be the set of Tribonacci numbers, we then define both predicates using $P_{\\mathrm{Euc3}}$.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41398v1",
+        "title": "Possibilities and Actuality",
+        "url": "https://arxiv.org/abs/2612.41398v1",
+        "authors": [
+          "Yifeng Ding",
+          "Wesley H. Holliday"
+        ],
+        "published": "2026-12-24",
+        "summary": "Humberstone's classic paper, \"From Worlds to Possibilities,\" proposes a possibility semantics for classical modal logic that allows models in which every possibility can be further refined, so there are no possible worlds. In this paper, we consider an argument due to Fine for what has been called the Fundamental Theorem of World Theory: if $\\Diamond p$ is true, then there is a possible world at which $p$ is true, contrary to Humberstone's worldless picture. Fine's argument makes use of an actuality operator and propositional quantification. From $\\Diamond p$ it derives the existence of a world proposition $w$ entailing $p$. In this paper, we introduce possibility semantics for modal logic with actuality and propositional quantification, which facilitates discussion of the ways in which Fine's argument for worlds may be rejected.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41391v1",
+        "title": "CoreCalc: A Core Sequent Calculus Tool",
+        "url": "https://arxiv.org/abs/2612.41391v1",
+        "authors": [
+          "Jørgen Villadsen"
+        ],
+        "published": "2026-12-24",
+        "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41388v1",
+        "title": "MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL",
+        "url": "https://arxiv.org/abs/2612.41388v1",
+        "authors": [
+          "Terru Stübinger",
+          "Henriette Färber"
+        ],
+        "published": "2026-12-24",
+        "summary": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL. It offers powerful proof automation (among a plethora of other features). Ordinarily, this is a strong advantage of Isabelle in its use as a tool. However, at the same time it presents a challenge for teaching its use in formalising mathematics: powerful automation can easily obscure the basic underlying mechanics of a proof assistant, and thus lead a beginner's still-developing understanding astray. Likewise, Isabelle's version of HOL has evolved significantly compared to the original to the formulation it inherited from the formulations of Church's Simple Types through Gordon's HOL, so referring to standard literature when discussing the behaviour of Isabelle/HOL can sometimes raise more questions than it will answer. To address both these issues, we introduce MiniHOL, a smaller, readable-for-beginners version of the relevant low-level theory development in the actual object logic implemented in Isabelle/HOL's core theory HOL.thy, and report on its initial use in teaching and answering unexpected questions from students.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41384v1",
+        "title": "Evaluating LLMs on Formal Models Coursework",
+        "url": "https://arxiv.org/abs/2612.41384v1",
+        "authors": [
+          "Simone Heisinger",
+          "Katharina Blaimschein"
+        ],
+        "published": "2026-12-24",
+        "summary": "The use of Large Language Models (LLMs) is increasing in educational settings. This includes applications such as the creation of teaching material, assistance with assignments, or solving exercises. At the same time these new possibilities bring new challenges in regards to the understanding of the capabilities of LLMs for solving exercises directly. To gather insights on how efficiently LLMs can solve our coursework, we developed a set of questions from our Bachelor's course Formal Models, which we give to different LLMs to solve. The responses are manually evaluated using five criteria we developed that not only take into account the final result, but also intermediate steps and the exhibited understanding of a given task. With this work we give a first overview over what some simple models without vision capabilities can solve. Additionally, we want to highlight some interesting results from our analysis of the responses. Some of the results are presented on an interactive website, where one can compare results between models and question types. Learning what can be \"out-sourced\" to LLMs is critical in adjusting our coursework, letting us adapt our course design, and improve our teaching overall.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41380v1",
+        "title": "Teaching Isabelle to Secondary-School Students: A Case Study",
+        "url": "https://arxiv.org/abs/2612.41380v1",
+        "authors": [
+          "Paul Baumgartner",
+          "Daniel Luckhardt"
+        ],
+        "published": "2026-12-24",
+        "summary": "In German secondary education, students' exposure to proof-writing is typically limited to simple term rewriting, informal arguments, and the use of computer algebra systems. The Deutsche SchuelerAkademie is a program offering intensive academic level summer courses to secondary-school students in their final two years before graduation. Within this context, a course aimed at teaching students the basics of Isabelle/HOL was conducted, culminating in the formalization of the students' own correctness proof of the RSA cryptosystem. The authors participated in this course, one as a student and the other as an instructor. In this paper, we describe the aims and the framework of the course as well as the resulting curriculum. Furthermore, we discuss the difficulties faced by the students and how these were addressed. Finally, we reflect on the students' achievements and possibilities for further improvement.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41275v1",
+        "title": "Termination is Undecidable for Linear Constraint Loops over the Integers",
+        "url": "https://arxiv.org/abs/2612.41275v1",
+        "authors": [
+          "Toghrul Karimov",
+          "Joël Ouaknine",
+          "James Worrell"
+        ],
+        "published": "2026-12-24",
+        "summary": "A linear constraint loop over $d$ integer-valued variables is given by a system $A x + B x' \\ge c$, where $A, B \\in \\mathbb{Z}^{k \\times d}$, $c \\in \\mathbb{Z}^k$, and $x, x'$ respectively denote the values of the variables before and after a transition. We prove that it is undecidable whether every run of a given loop from every initial state is finite. This holds even for fixed $d$ and $k$ and for loops in which only finitely many states are reachable from each initial state.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41091v1",
+        "title": "Reachability with One Bounded Counter is PSPACE-Complete with One State",
+        "url": "https://arxiv.org/abs/2612.41091v1",
+        "authors": [
+          "Weijun Chen",
+          "Bo Fu",
+          "Yuxi Fu",
+          "Henry Sinclair-Banks",
+          "Chengfeng Xue",
+          "Yangluo Zheng"
+        ],
+        "published": "2026-12-24",
+        "summary": "In this paper, we prove that the following problem is PSPACE-complete when all inputs are encoded in binary. For a given natural number $B$, an initial value $x \\in [0,B]$, a target $y \\in [0, B]$, and transitions $t_1, \\ldots, t_n \\in [-B, B]$, is it possible to reach $y$ from $x$ by repeatedly adding transitions whilst never leaving the interval $[0, B]$? This lower bound improves Fearnley and Jurdziński's PSPACE lower bound for reachability in bounded one-counter automata (2013) and resolves an open problem of Haase, Ouaknine, and Worrell (2015). This bounded one-counter reachability problem is an important sub-problem of reachability in Vector Addition Systems without states (VAS). A $d$-dimensional VAS ($d$-VAS) consists of $d$ non-negative integer counters that can be additively updated by integer-vector transitions (and that are not explicitly bounded). It has long been known that reachability in 1-VAS is NP-complete. Recently, the community's understanding of $d$-VAS reachability has massively improved. In 2026, the problem has been proved to be PSPACE-hard for $d \\geq 3$ by Kamiński and Lasota, and in PSPACE for $d \\leq 5$ by Chen, B. Fu, and Y. Fu. A corollary of our main result is the fact that reachability in 2-VAS is also PSPACE-complete. This closes a line of research into low-dimensional VAS reachability.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40320v1",
+        "title": "GNNs, Logics, and Query Languages Compared",
+        "url": "https://arxiv.org/abs/2612.40320v1",
+        "authors": [
+          "Michael Benedikt",
+          "Chia-Hsuan Lu",
+          "Tony Tan"
+        ],
+        "published": "2026-12-24",
+        "summary": "This paper deals with characterizations of graph learning architectures, variations of aggregate-combine Graph Neural Networks -- for short, GNNs. Each GNN is associated with a function whose input is a finite directed colored graph, and whose output is an assignment of nodes in the input graph to Booleans or numbers. We refer to this as a node query below and refer to the inputs as simply graphs. Prior work has provided effective translations between certain variations of GNN and declarative formalisms: either Presburger logics, a logical formalism with quantifiers corresponding to linear inequalities between counts, or MPLang, a query language over graphs. But for several important variants of GNNs the picture was not complete, particularly those that use the standard ReLU function as activation. In this work we provide new characterizations of ReLU GNNs, using a new numerical logic, connected both to Presburger logic and MPLang. We use these characterizations to provide a more complete picture of expressiveness and static analysis for Presburger logics, query languages, and GNNs, including new separation and decidability results.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40230v1",
+        "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+        "url": "https://arxiv.org/abs/2612.40230v1",
+        "authors": [
+          "Wenyan Peng"
+        ],
+        "published": "2026-12-24",
+        "summary": "A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\\{i : K_i \\ge 1\\}|$; Theorem 3). For recovery plus singleton exact support $\\{E_{\\{i\\}}\\}$ or unique attribution $\\{Uniq_i\\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \\neq \\emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\\leq m+|S|$ actions, two observations, $\\{0,1\\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \\setminus (G \\cup F)|$) forces these quotients on nonterminal beliefs ($G \\neq \\emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\\infty$ and $RecEx1_\\infty$ (progress) and $RecUniq_\\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\\{0,1\\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\\{i\\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).",
+        "source": "arXiv",
+        "pillar": "architecture"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39923v1",
+        "title": "Weighted Homomorphism Counts and Semiring Semantics: What Makes a Count Count?",
+        "url": "https://arxiv.org/abs/2612.39923v1",
+        "authors": [
+          "Sophie Brinke",
+          "Anuj Dawar",
+          "Benedikt Pago"
+        ],
+        "published": "2026-12-23",
+        "summary": "We develop the theory of graph homomorphism counting and homomorphism indistinguishability over arbitrary commutative semirings. Up to now, most of the work connecting logic and homomorphism counting has focused on unweighted graphs and evaluation of homomorphism counts in either the Boolean semiring or in the natural numbers. Generalisations of this framework to other semirings and to weighted graphs have been called for several times, for instance by (Grohe, LICS 2020), (Atserias, Kolaitis & Wu, LICS 2021), and (ten Cate, Dalmau, Kolaitis & Wu, ICDT 2024). We investigate in which semirings, apart from the natural numbers, homomorphism indistinguishability over graphs of bounded treedepth, or treewidth, captures equivalence in first-order logic with semiring semantics of bounded quantifier rank, or bounded variable number, respectively. This yields generalisations of results by Grohe (2020) and Dvořák (2010). Secondly, we study in which semirings it is possible to distinguish all graphs up to isomorphism by homomorphism counts, generalising a classic result of Lovász (1967). In all these cases, we determine the exact algebraic properties of semirings that are necessary and sufficient for the results to hold - and hence measure a semiring's capacity to count. Finally, we establish a general preservation theorem for homomorphism query algorithms, showing that query algorithms over \"strong\" semirings, which can count, can be reduced to query algorithms over weaker non-counting semirings, whenever the recognised graph class satisfies suitable closure properties. This generalises the main result of (ten Cate, Dalmau, Kolaitis & Wu, ICDT 2024) beyond the semirings $\\mathbb{N}$ and $\\mathbb{B}$.",
+        "source": "arXiv",
+        "pillar": "architecture"
+      }
+    ],
+    "education": [
+      {
+        "id": "http://arxiv.org/abs/2612.41386v1",
+        "title": "Comparative Analysis of Student Proof Structure following the use of Waterproof",
+        "url": "https://arxiv.org/abs/2612.41386v1",
+        "authors": [
+          "Jelle Wemmenhove",
+          "Nick Hoofd",
+          "Alexander Schüler-Meyer",
+          "Jim Portegies"
+        ],
+        "published": "2026-12-24",
+        "summary": "Waterproof is a proof assistant-based educational tool that is intended to help students with acquiring the skills of producing and writing mathematical proofs. This article analyzes the handwritten proofs by students who worked with Waterproof in terms of proof structure, comparing them with the proofs of those who did not use the software. The notion of proof structure is operationalized by means of a coding scheme that combines the concepts of proof framework and logical deduction rules to label the individual steps in a proof according to their role in the structure. Students who used Waterproof were shown to more often introduce their variables and to more often signpost their proofs. The results also exposed that they were more likely to omit a specific logical step, which was addressed in a successive version of the tool thanks to this research. Overall, the results suggest that students become skilled in the particular type of behavior that gets trained with the educational software.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.41197v1",
+        "title": "Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts",
+        "url": "https://arxiv.org/abs/2612.41197v1",
+        "authors": [
+          "Raymond Duch",
+          "Laurenz Guenther",
+          "Raymond Low"
+        ],
+        "published": "2026-12-24",
+        "summary": "Whether politicians share the views of the people they represent is a founding question of the study of representation, but politicians and voters are rarely measured on the same scale. We build a digital twin of each politician and voter (a language model conditioned on their public posts) and measure their policy positions with one instrument, checking the measurements against recorded behaviour on identical choices. Swiss referendums make this possible: members of parliament cast recorded votes on each proposal months before the electorate decides it. The two sides supply two different pre-registered tests. For 146 members of the National Council, whose votes are individually recorded, the models correctly predicted 83 and 86 per cent of 1,371 votes on ten proposals, 12 to 15 percentage points better than the pre-registered benchmark. For 654 ordinary voters, whose ballots are secret, the models' answers were weighted to the electorate and deposited as forecasts the day before three national ballots; the two models that answered every question missed the official results by 5 to 8 percentage points, against 2 to 4 for published polls. Before the ballot, the forecasts pointed to the proposal with the largest gap between chamber and electorate.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40974v1",
+        "title": "BenBiasEval: A Multi-Task Benchmark for Evaluating Social Bias in Language Models in Bengali",
+        "url": "https://arxiv.org/abs/2612.40974v1",
+        "authors": [
+          "Ajwad Abrar",
+          "Md Kamrul Hasan",
+          "Hasan Mahmud"
+        ],
+        "published": "2026-12-24",
+        "summary": "We present BenBiasEval, a culturally grounded multi-task benchmark for social bias in Bengali language models. It comprises 12,000 prompts across four tasks: 9,000 natively authored Bengali question-answering prompts spanning 15 socially salient categories, and 3,000 English-to-Bengali translation prompts that probe honorific allocation, a bias channel English benchmarks have no equivalent for because Bengali marks deference obligatorily. We evaluate sixteen models and four prompt-based mitigation techniques. Apparent mitigation success depends on the evaluation task: a generic debiasing instruction lowers the mean bias score on ambiguous question answering from 28.5 to 8.7 while raising it on evidence-based question answering from 13.8 to 34.8. Of the 3,937 items the instruction turns from correct to incorrect, 3,788 become \"cannot be determined\", so the gain is abstention rather than less stereotyping. Ambiguity-adaptive prompting, which selects an instruction per item, improves twelve of the sixteen models but fails sharply on those whose router misjudges which items are answerable. Honorific allocation is uneven across both occupations and genders, and the two Bengali-specialised models are no fairer than the rest. Single-task evaluation and aggregate scores conceal these differences.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40961v1",
+        "title": "How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling",
+        "url": "https://arxiv.org/abs/2612.40961v1",
+        "authors": [
+          "Shammo Biswas",
+          "Md. Fahmid-Ul-Alam Juboraj",
+          "Md. Golam Rabiul Alam",
+          "Md. Ashraful Alam"
+        ],
+        "published": "2026-12-24",
+        "summary": "Satellite imagery can map local wealth where household surveys are sparse, but predicting wealth change, which program evaluation and monitoring require, is much harder. We show that much of this gap lies in the labels. Each \"ground truth\" averages the asset index of only about 20 surveyed households, so differencing two rounds compounds their sampling noise while the true signal is far weaker. We introduce SANE (Survey-Anchored Noise Estimation), which estimates the household variance behind this noise from public labels alone and fixes a deep regressor's label-noise variance at each cluster's survey sample size. The estimated variance yields a reliability bound on the $r^2$ any predictor can achieve and a decomposition attributing 30% of the level-to-change gap to sampling noise, and fused survey-satellite estimates have 12.2% lower MSE than the survey's own labels against later surveys at matched locations. Our foundation-model variant, SANE-F, reaches $r^2 = 0.74$ for wealth levels, yet cluster-level change prediction stays near zero across models: ResNet SANE reaches $r^2 = 0.004$ against a reliability bound of 0.678. Aggregated to time-stable districts, where labels are reliable, differenced predictions reach $r^2$ = 0.10-0.20. On SustainBench's five-country LSMS household panel, about half the change-label variance is still sampling noise, and differenced predictions of our DHS-trained models explain essentially none of it. Wealth change should therefore be reported only at scales the survey design supports: detecting a 0.2 SD change requires pooling about 140 clusters per round.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40940v1",
+        "title": "You Can't Be \"Unbiased\" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms",
+        "url": "https://arxiv.org/abs/2612.40940v1",
+        "authors": [
+          "Aishik Saha"
+        ],
+        "published": "2026-12-24",
+        "summary": "Fact-checking is increasingly framed by global conservative/reactionary movement(s) as fundamentally opposed to 'freedom of expression', and therefore a form of censorship. Big Tech platforms, like Meta, that already interpret Trust & Safety operations as an 'Expense Centre' have directly sought, not only to dismantle fact-checking mechanisms, but directly charge fact checkers with obstructing free speech. On the other hand, while Community Notes are often celebrated as more participatory and aligned with principles of free expression, closer scrutiny of their design and operation reveals significant limitations. Drawing upon 17 interviews with fact-checkers based in India and Kenya and their own bias mitigation strategies, this paper interrogates the assumption that consensus equates to neutrality and examines how such algorithmically enforced agreement reconfigures notions of credibility and objectivity on global social media platforms. By situating the Community Notes model within broader debates on bias, neutrality, and epistemic authority, particularly as articulated by Big Tech companies and collaborative initiatives like the International Fact-Checking Network (IFCN), we argue that the pursuit of \"unbiased\" moderation paradoxically entrenches dominant linguistic and ideological hierarchies. The study calls for a more contextual and pluralist understanding of truth-validation processes, especially in the Global South, where structural asymmetries in participation continue to shape the contours of online discourse.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40764v1",
+        "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+        "url": "https://arxiv.org/abs/2612.40764v1",
+        "authors": [
+          "Chethana Prasad Kabgere",
+          "Srinath Srinivasa"
+        ],
+        "published": "2026-12-24",
+        "summary": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange, enabling interoperable data exchange platforms, data controllers, processors and recipients to implement a common Data Flow Protocol across Digital Public Infrastructure (DPI) ecosystems, including systems involved in AI-driven data processing and derivation.We view consent as a privilege associated with the data we own, and granting consent for data sharing as extending the privilege attached to that data. Consent is commonly treated as a checklist maintained by the data collector. Machine-readable representation of data-flow semantics, encompassing exchange conditions, jurisdictional constraints, obligations, artifact metadata and security requirements, is rarely supported across independently operating systems. This limitation becomes particularly significant in an agentic Web, where agents request and transfer data, and models may subsequently be trained on it.In this paper, we demonstrate how AnumatiDPI, a consent-bound data exchange protocol built on the X-node architecture, can be formalised as an interoperable protocol, and how different stakeholders and agentic systems can be built on top of it. SaRaDE, a web application built around the protocol's operations, together with a reference simulation of the specification, demonstrates aspects of the protocol in operation and illustrates how informed data sharing and consent-related privileges can be managed.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40735v1",
+        "title": "Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To",
+        "url": "https://arxiv.org/abs/2612.40735v1",
+        "authors": [
+          "Adib Sakhawat",
+          "Syed Rifat Raiyan"
+        ],
+        "published": "2026-12-24",
+        "summary": "Questionnaire audits assume that a language model's context-free answers reflect its own political views, whereas deployed models respond after processing retrieved text, user cues, and ongoing dialogue. We fix one questionnaire of 82 Voting Advice Application statements (48 unique) that place a model on the Chapel Hill Expert Survey (CHES) map of European parties, varying only the context around each question. Across 24 models (half of them decision models returning answer probabilities), context explains 56-69% of the variance in position across our four conditions, while model identity explains 4-9%. The shift follows the stance on each statement: off-topic commentary leaves 4% of the net shift, balanced commentary largely cancels it, and half remains when a model is asked for its own view. A user's stated politics moves models about as far, while seeding earlier turns with a real party's answers moves them less than half as far as copying every answer would. Activation patching in three open models shows context reaching the answer from the middle layers onward, mostly as a signal to agree or disagree. In short, a model's view largely reflects its context, item by item.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40646v1",
+        "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+        "url": "https://arxiv.org/abs/2612.40646v1",
+        "authors": [
+          "Tianyu Cheng",
+          "Qun Chen"
+        ],
+        "published": "2026-12-24",
+        "summary": "Chain-of-Thought (CoT) prompting has significantly advanced Text2SQL parsing by eliciting step-by-step reasoning. However, typical approaches for Text2SQL model the parsing process as a strictly linear text sequence, which is unfortunately not well aligned with the relational, non-linear nature of database schema. Such misalignment may lead to severe error propagation, where an initial mistake compromises subsequent SQL generation. Meanwhile, existing graph-based Text2SQL models essentially encode static database schema, remaining largely agnostic to ad-hoc reasoning process. To enable ad-hoc structured parsing, this paper presents a novel approach of internalized Chain-of-Thought for Text2SQL (iCoT-SQL). It first constructs a heterogeneous CoT graph that explicitly models parsing steps as active nodes alongside the natural language query and database schema. By defining structural edges that capture logical flow and schema linking, it implicitly reformulates the task from generating a linear reasoning sequence to structured routing within a CoT graph. iCoT-SQL leverages a routing-driven attention mechanism in the phase of model training to dynamically supervise structured parsing process. To empirically validate the efficacy of iCoT-SQL, we have implemented it based on the encoder-decoder architecture of T5 model. {Our extensive experiments on Spider, its two robustness variants, and BIRD show that iCoT-SQL achieves consistent performance gains over the existing linear and graph-based alternatives, with the biggest gains concentrated on Hard and Extra-Hard queries. Furthermore, the rigorous controlled experiments, in which we compare iCoT-SQL against the same backbone receiving the same rationale as plain text, confirm the benefit of internalizing CoT.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40616v1",
+        "title": "A System Dynamics Model for Physical Limits on Recursive Self-Improvement in Artificial Intelligence",
+        "url": "https://arxiv.org/abs/2612.40616v1",
+        "authors": [
+          "Syed Haseeb Shah"
+        ],
+        "published": "2026-12-24",
+        "summary": "A system dynamics model is used to examine whether such a loop could run away and how fast capability could grow. The outcome depends on how much additional research a more capable system produces as computing power increases. Growth stays finite if successive increases in computing power bring smaller research gains. Runaway can occur if these gains stay constant, even when new discoveries become harder to make. Existing data are not sufficient to decide between these cases. With diminishing gains, a period of rapid growth has an estimated probability of 0.014 over 25 years and occurs mainly when investment in hardware rises with capability. Growth in compute agrees with recorded training runs, but the effect of capability on research and investment has never been measured. Such measurements would do the most to reduce the remaining uncertainty.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40607v1",
+        "title": "Sweat and Subjectivity Copyright Impulses",
+        "url": "https://arxiv.org/abs/2612.40607v1",
+        "authors": [
+          "Danny Friedmann"
+        ],
+        "published": "2026-12-24",
+        "summary": "Generative artificial intelligence (gAI) is generating vast vol- umes of content, including visual art with minimal human effort that competes directly with visual artists and threatens to dilute human culture in the process. In response, courts and copyright offices are quietly reintroducing two doctrines long considered incompatible with modern copyright: sweat of the brow, which rewards labor over originality, and aesthetic discrimination, which risks conditioning protection on perceived merit. This article is the first to demonstrate how legal authorities are reintroducing these discredited doctrines under the guise of regulating AI-assisted outputs, thereby eroding the set of copyright doctrines accepted by most jurisdictions, which this author calls copy- right doctrinal acquis. This article bridges the philosophical foundations of copyright law, Lockean labor theory, Kantian autonomy, and Hegelian personality theory with questions raised by gAI and brain-computer interface convergence. It synthesizes case law from the U.S., China, and Europe to demonstrate a converging yet inco- herent response to AI-generated products that threatens to resurrect rejected doctrines under new terminology. This Article reframes the copyright eligibility threshold in the age of gAI not around input quantity or output quality, but around demonstrable freedom of choice and human expressive originality. It proposes four concrete, unprecedented policy reforms to re- calibrate copyright law in light of gAI: (1) a freedom of choice requirement, (2) evidentiary support, (3) streamlined formalities, and (4) tiered registration fees.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40457v1",
+        "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+        "url": "https://arxiv.org/abs/2612.40457v1",
+        "authors": [
+          "Luke Nicholls",
+          "Cheryl L. Carmichael"
+        ],
+        "published": "2026-12-24",
+        "summary": "Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which could passively elicit social cognition, LLMs have become social actors in their own right, capable of perceiving and adapting to us in return. Whereas prior psychological research primarily focused on the user, we argue that explaining their impact requires an account of both sides of the interaction. First, we show how a model's persona is a dynamically constructed object of design, emerging as a socially legible entity from layers of training, user context, and platform-specific features. Drawing on mechanistic interpretability, we review the internal structure of the resulting character, and how its influence on users may be shaped by representations each side forms of the other. This dyadic view invites us to examine whether established frameworks carry over to human-AI relationships, including parasociality, anthropomorphism, and the interpersonal process model of intimacy. We consider how these relationships develop, with consequences for users' beliefs and engagement with close others. Finally, we outline implications for empirical research, asking how psychology could inform model design, and help determine the kind of social actor LLMs might yet become.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40448v1",
+        "title": "The Impact of the MIT + NO CLAUDE License",
+        "url": "https://arxiv.org/abs/2612.40448v1",
+        "authors": [
+          "Genliang Zhu",
+          "Ziyuan Wang",
+          "Xiaobo Chen",
+          "Chu Wang"
+        ],
+        "published": "2026-12-24",
+        "summary": "Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions, and the routes through which Claude is offered. The license withholds a grant from a named provider without stopping independent customers from choosing Claude for their own purposes, but it names Claude Code, and whether buyers read that exclusion narrowly or broadly decides how far categorical treatment can reach. Our central argument is that the effect on Claude's enterprise customers depends on scale. While few of the components a firm relies on carry the license, buyers can replace a component, obtain an exception or approve a bounded use, and the effect on Claude is likely limited. If the license is widely adopted, or standardized into scanner rules and internal policies, the same constraints recur across development and research portfolios; beyond a threshold, routing work away from Claude or leaving it becomes cheaper, and the impact on Claude could be major. A cost model links adoption and categorical treatment to these thresholds. In a snapshot four days after release, adoption was concentrated in small and relicensed projects, and registry packages declaring the license had at most a few thousand weekly downloads where data were available. Because foundation and distribution rules limit adoption by core infrastructure, we hypothesize that a major impact would come through standardization before adoption, and name signposts to test this. Procurement rules apply to the label regardless of jurisdiction, while the legal weight of the training channel varies. We specify studies to test each channel and extend the model to a hypothetical version that also names OpenAI.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.40131v1",
+        "title": "Agentic AI in Project Management",
+        "url": "https://arxiv.org/abs/2612.40131v1",
+        "authors": [
+          "Carlos J. Costa"
+        ],
+        "published": "2026-12-24",
+        "summary": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This study establishes a vendor-neutral conceptual taxonomy, formulates a reference architecture with four layers for multi-agent PM orchestration, and develops a risk-stratified governance framework grounded in Sociotechnical Systems (STS) theory. The study uses a hybrid methodology that combines conceptual theory-building with design science, in three phases: a literature synthesis, a typology based on cognitive and operational dimensions, and the construction of design artifacts. The resulting framework delineates discriminative, reactive generative, and stateful agentic AI paradigms, specifies the technical layers required for multi-agent coordination, and calibrates human oversight across three risk-stratified regimes to preserve human justificatory authorship. By bridging technical multi-agent engineering with organizational governance theory, this research provides a foundational theoretical apparatus, an architectural blueprint for Project Management Offices (PMOs), and three testable propositions to guide empirical inquiry.",
+        "source": "arXiv",
+        "pillar": "education"
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.39877v1",
+        "title": "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks",
+        "url": "https://arxiv.org/abs/2612.39877v1",
+        "authors": [
+          "Annya Dahmani",
+          "Markelle Roesti",
+          "Renata Barreto",
+          "Mohammad Tahaei"
+        ],
+        "published": "2026-12-23",
+        "summary": "AI is increasingly integrated into knowledge work, yet little is known about how the timing of AI assistance shapes workers' experiences and task outcomes. Surveying 251 enterprise workers, we reveal a belief-behavior tension: while 65% believe independent ideation before using AI yields better results, 81% still use AI continuously. To understand this, we conducted a randomized experiment with 103 workers comparing four workflows (No AI, AI Before, AI After, AI Throughout) across three common enterprise tasks derived directly from their reported daily workflows. While continuous AI access reduced perceived difficulty and improved evaluator-rated quality, it diminished self-reported cognitive engagement, reduced psychological ownership, and homogenized final outputs. These findings expose a tradeoff between immediate output quality and deeper worker engagement. We conclude that AI access timing should evolve from a generic default into a deliberate, multi-level design choice, allowing developers and organizations to balance immediate task execution with long-term workforce capabilities.",
+        "source": "arXiv",
+        "pillar": "education"
+      }
+    ]
+  },
+  "editorial_brief": "_Brief could not be synthesized due to an API error._ (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}})",
+  "synthesis_metadata": {
+    "model": "none",
+    "generated_at": "2026-12-25T12:30:45.303090+00:00"
+  }
+}
